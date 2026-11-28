@@ -42,6 +42,7 @@ __pycache__/
 **/*.ppm
 **/*.bmp
 **/*.png
+!/assets/terry-a-davis.png
 **/*.wav
 **/*.zip
 **/*.Z
