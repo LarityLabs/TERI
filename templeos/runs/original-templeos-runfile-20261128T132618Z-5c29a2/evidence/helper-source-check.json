@@ -1,0 +1,5 @@
+{
+  "Size": 1524,
+  "FirstChars": "U0 IsoProbe()\n{\n  CDrv *dv=Let2Drv('U');\n  U8 *dir=CAlloc(2048),*data=CAlloc(512);\n  I64 off,rec_len,name_len,i,extent=0",
+  "StartsCorrectly": true
+}

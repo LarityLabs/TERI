@@ -1,0 +1,27 @@
+﻿[
+    {
+        "path":  "D:\\TERI\\templeos\\iso\\TempleOS_v5-03.ISO",
+        "size":  17346560,
+        "sha256":  "3C68CA395D0B64F779F1FFA330E2685798B17862E3C36AE4E349537FD676B40B"
+    },
+    {
+        "path":  "D:\\TERI\\templeos\\runs\\original-templeos-rootblk-payload-check-20261128T155434Z-82ac91\\teri-imapi-joliet.iso",
+        "size":  53248,
+        "sha256":  "5F14D4BA3358EE465949F5F900491F78AA28814B0344B12FFA24A57F40DE4675"
+    },
+    {
+        "path":  "D:\\TERI\\templeos\\runs\\original-templeos-blkread-joliet-probe-20261128T074146-e70db2\\helper-fat32.raw",
+        "size":  67108864,
+        "sha256":  "7D9407DB8FEDF1A4518568663DF2C9A49EC01F6133748543D9D1C78B12FA4695"
+    },
+    {
+        "path":  "D:\\TERI\\templeos\\runs\\original-templeos-rootblk-payload-check-20261128T155434Z-82ac91\\ISOPROBE.HC",
+        "size":  1463,
+        "sha256":  "2255295D1DD8DB4A7A7BB8BF63A655ABB92BF70C1A3B2760EB2D6291690C6A2C"
+    },
+    {
+        "path":  "D:\\TERI\\templeos\\runs\\original-templeos-rootblk-payload-check-20261128T155434Z-82ac91\\helper-fat32-overlay.qcow2",
+        "size":  393216,
+        "sha256":  "747E18CB180B2AEA507912C07B4B53A7C804422B93DEDA28B20037BDDD298B8E"
+    }
+]

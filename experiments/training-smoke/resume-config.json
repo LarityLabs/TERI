@@ -1,0 +1,30 @@
+{
+  "model": {
+    "vocab_size": 128,
+    "embed_dim": 8,
+    "context_len": 16,
+    "ff_dim": 12,
+    "tokenizer_code": 1
+  },
+  "dataset_manifest": "dataset.json",
+  "output_checkpoint": "checkpoint-10.pt",
+  "resume_checkpoint": "checkpoint-8.pt",
+  "metrics_log": "metrics-resume.jsonl",
+  "training": {
+    "steps": 2,
+    "batch_size": 2,
+    "learning_rate": 0.002,
+    "minimum_learning_rate": 0.0002,
+    "weight_decay": 0.0,
+    "gradient_clip": 1.0,
+    "seed": 20261128,
+    "device": "cpu",
+    "threads": 1,
+    "schedule": "cosine",
+    "schedule_total_steps": 10,
+    "warmup_steps": 1,
+    "checkpoint_interval": 2,
+    "evaluation_interval": 2,
+    "evaluation_batches": 2
+  }
+}

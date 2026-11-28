@@ -1,0 +1,6 @@
+QEMU version: 11.1.3
+Executable: D:\TERI\toolchain\msys64\ucrt64\bin\qemu-system-x86_64.exe
+Arguments are preserved exactly in qemu-args.json.
+Storage: helper-fat32-overlay.qcow2 as IDE index 0, writable fresh QCOW2 overlay; TempleOS_v5-03.ISO as IDE index 2 CD-ROM with readonly=on.
+Acceleration: TCG (-accel tcg); memory 768 MiB; 1 vCPU; network disabled (-net none); QEMU display SDL; HMP monitor TCP 127.0.0.1:4554.
+Guest interaction: booted original TempleOS 5.03; answered n to hard-drive install and n to tour; invoked Mount; selected C, partition 1, probed ATA, selected device 1 at I/O Port Base0; Mount displayed C FAT32. Returned to T:/Home>.

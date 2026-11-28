@@ -1,0 +1,1 @@
+I64 n=0;U8 *p=FileRead("C:/ISOPROBE.HC",&n);if(p&&n==1273){*(p+13)=0;Print("SIZE=%d PREFIX=%s",n,p);}else Print("SIZE=%d PREFIX_TOO_SHORT",n);if(p)Free(p);

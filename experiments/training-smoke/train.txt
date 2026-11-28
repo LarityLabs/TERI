@@ -1,0 +1,96 @@
+TERI synthetic CPU training smoke.
+This generated fixture validates training and checkpoint mechanics only.
+ASCII bytes map directly to the documented tokenizer IDs.
+No language ability or model quality is being evaluated.
+TERI synthetic CPU training smoke.
+This generated fixture validates training and checkpoint mechanics only.
+ASCII bytes map directly to the documented tokenizer IDs.
+No language ability or model quality is being evaluated.
+TERI synthetic CPU training smoke.
+This generated fixture validates training and checkpoint mechanics only.
+ASCII bytes map directly to the documented tokenizer IDs.
+No language ability or model quality is being evaluated.
+TERI synthetic CPU training smoke.
+This generated fixture validates training and checkpoint mechanics only.
+ASCII bytes map directly to the documented tokenizer IDs.
+No language ability or model quality is being evaluated.
+TERI synthetic CPU training smoke.
+This generated fixture validates training and checkpoint mechanics only.
+ASCII bytes map directly to the documented tokenizer IDs.
+No language ability or model quality is being evaluated.
+TERI synthetic CPU training smoke.
+This generated fixture validates training and checkpoint mechanics only.
+ASCII bytes map directly to the documented tokenizer IDs.
+No language ability or model quality is being evaluated.
+TERI synthetic CPU training smoke.
+This generated fixture validates training and checkpoint mechanics only.
+ASCII bytes map directly to the documented tokenizer IDs.
+No language ability or model quality is being evaluated.
+TERI synthetic CPU training smoke.
+This generated fixture validates training and checkpoint mechanics only.
+ASCII bytes map directly to the documented tokenizer IDs.
+No language ability or model quality is being evaluated.
+TERI synthetic CPU training smoke.
+This generated fixture validates training and checkpoint mechanics only.
+ASCII bytes map directly to the documented tokenizer IDs.
+No language ability or model quality is being evaluated.
+TERI synthetic CPU training smoke.
+This generated fixture validates training and checkpoint mechanics only.
+ASCII bytes map directly to the documented tokenizer IDs.
+No language ability or model quality is being evaluated.
+TERI synthetic CPU training smoke.
+This generated fixture validates training and checkpoint mechanics only.
+ASCII bytes map directly to the documented tokenizer IDs.
+No language ability or model quality is being evaluated.
+TERI synthetic CPU training smoke.
+This generated fixture validates training and checkpoint mechanics only.
+ASCII bytes map directly to the documented tokenizer IDs.
+No language ability or model quality is being evaluated.
+TERI synthetic CPU training smoke.
+This generated fixture validates training and checkpoint mechanics only.
+ASCII bytes map directly to the documented tokenizer IDs.
+No language ability or model quality is being evaluated.
+TERI synthetic CPU training smoke.
+This generated fixture validates training and checkpoint mechanics only.
+ASCII bytes map directly to the documented tokenizer IDs.
+No language ability or model quality is being evaluated.
+TERI synthetic CPU training smoke.
+This generated fixture validates training and checkpoint mechanics only.
+ASCII bytes map directly to the documented tokenizer IDs.
+No language ability or model quality is being evaluated.
+TERI synthetic CPU training smoke.
+This generated fixture validates training and checkpoint mechanics only.
+ASCII bytes map directly to the documented tokenizer IDs.
+No language ability or model quality is being evaluated.
+TERI synthetic CPU training smoke.
+This generated fixture validates training and checkpoint mechanics only.
+ASCII bytes map directly to the documented tokenizer IDs.
+No language ability or model quality is being evaluated.
+TERI synthetic CPU training smoke.
+This generated fixture validates training and checkpoint mechanics only.
+ASCII bytes map directly to the documented tokenizer IDs.
+No language ability or model quality is being evaluated.
+TERI synthetic CPU training smoke.
+This generated fixture validates training and checkpoint mechanics only.
+ASCII bytes map directly to the documented tokenizer IDs.
+No language ability or model quality is being evaluated.
+TERI synthetic CPU training smoke.
+This generated fixture validates training and checkpoint mechanics only.
+ASCII bytes map directly to the documented tokenizer IDs.
+No language ability or model quality is being evaluated.
+TERI synthetic CPU training smoke.
+This generated fixture validates training and checkpoint mechanics only.
+ASCII bytes map directly to the documented tokenizer IDs.
+No language ability or model quality is being evaluated.
+TERI synthetic CPU training smoke.
+This generated fixture validates training and checkpoint mechanics only.
+ASCII bytes map directly to the documented tokenizer IDs.
+No language ability or model quality is being evaluated.
+TERI synthetic CPU training smoke.
+This generated fixture validates training and checkpoint mechanics only.
+ASCII bytes map directly to the documented tokenizer IDs.
+No language ability or model quality is being evaluated.
+TERI synthetic CPU training smoke.
+This generated fixture validates training and checkpoint mechanics only.
+ASCII bytes map directly to the documented tokenizer IDs.
+No language ability or model quality is being evaluated.

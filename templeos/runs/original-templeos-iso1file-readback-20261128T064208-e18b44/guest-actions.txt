@@ -1,0 +1,5 @@
+Observed initial prompt: `Install onto hard drive (y or n)?`; sent `n`, captured `install-no.png`; sent Return only after observing that response.
+Observed `Take Tour(y or n)?`; sent `n`, captured `tour-no.png`; guest then displayed `T:/Home>`.
+Typed `Mount;` at the guest shell and captured `mount-typed-final.png` before Return.
+After Return, guest displayed `ERROR: Undefined identifier at ";"` and a compiler exception trace. Captured `mount-error.ppm`, `mount-error.png`, and `mount-error-zoom.png`; stopped guest interaction.
+QEMU HMP `info block` showed `ide1-cd0` and `ide1-cd1` read-only; issued HMP `quit` and confirmed QEMU PID exited.

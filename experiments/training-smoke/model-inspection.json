@@ -1,0 +1,25 @@
+{
+  "model": {
+    "architecture": "single-layer-single-head-decoder-transformer-v1",
+    "architecture_code": 1,
+    "context_len": 16,
+    "dtype": "fp32",
+    "dtype_code": 1,
+    "dtype_encoding": "IEEE-754 binary32 little-endian",
+    "embed_dim": 8,
+    "ff_dim": 12,
+    "file_bytes": 11168,
+    "file_sha256": "46CE0E7CC6B611FBCC4AD59111648FDAC4843681ED9C1EAA977BBB5E0921697C",
+    "format": "TERIModel",
+    "header_bytes": 80,
+    "integrity": "verified",
+    "parameter_count": 2772,
+    "payload_bytes": 11088,
+    "payload_sha256": "B8223E6E05B56CE73F0137818AA7354012780938F611A0E079046C2B2E1A6208",
+    "tokenizer": "ascii128-nonascii-to-question-mark-v1",
+    "tokenizer_code": 1,
+    "version": 1,
+    "vocab_size": 128
+  },
+  "operation": "inspect"
+}

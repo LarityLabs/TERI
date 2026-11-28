@@ -1,0 +1,38 @@
+{
+  "checks": {
+    "model_container_integrity": true,
+    "runtime_did_not_reject_model": true,
+    "runtime_logit_indices_complete": true,
+    "runtime_logits_finite": true,
+    "runtime_logits_within_tolerance": true,
+    "runtime_model_metadata_matches_file": true,
+    "runtime_process_exit_code_zero": true,
+    "runtime_token_count_matches": true,
+    "runtime_token_ids_match": true
+  },
+  "comparison": {
+    "absolute_tolerance": 5e-06,
+    "actual_logit_count": 128,
+    "actual_token_count": 64,
+    "dtype": "fp32",
+    "expected_logit_count": 128,
+    "expected_token_count": 64,
+    "matching_token_count": 64,
+    "max_absolute_logit_error": 2.6424943850855698e-06,
+    "max_relative_logit_error": 1.135743864617532e-05,
+    "model_file_sha256": "66380B5E8EBF28134A3D18D602EB029F5E9FFFBA47872C6E8F8EE6FE8AFF4CE6",
+    "relative_tolerance": 1e-06
+  },
+  "inputs": {
+    "log": "D:\\TERI\\experiments\\m1-format-smoke\\aiwnios-fp32-a-final.log",
+    "log_sha256": "0B13424F1A1A246B242B8AC2B1C2F73EB5C3622007E3D9B88651F860806EEA41",
+    "model": "D:\\TERI\\experiments\\m1-format-smoke\\TERRY-v003-fp32.teri",
+    "reference": "D:\\TERI\\baseline\\TERRY-v003\\reference.json",
+    "reference_sha256": "0A6D2F1F89DB2C933C30F2595FBB57EDC0B643A5738796F1CF77575F8C527B91",
+    "runtime_exit_code": 0
+  },
+  "schema_version": 1,
+  "status": "pass",
+  "historical_execution_workspace": "D:\\Lari-workspace\\TERI",
+  "current_artifact_workspace": "D:\\TERI"
+}

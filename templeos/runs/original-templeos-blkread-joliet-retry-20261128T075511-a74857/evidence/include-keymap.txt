@@ -1,0 +1,2 @@
+chars=25
+keys=shift-3 i n c l u d e spc shift-apostrophe shift-c shift-semicolon slash shift-i shift-s shift-o shift-p shift-r shift-o shift-b shift-e dot shift-h shift-c shift-apostrophe

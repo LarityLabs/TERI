@@ -1,0 +1,1 @@
+TCG; -net none; TempleOS ISO readonly=on; Joliet ISO readonly=on; only fresh disposable QCOW2 overlay writable; no -snapshot

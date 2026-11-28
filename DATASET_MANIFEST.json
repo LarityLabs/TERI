@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "project": "TERI",
+  "datasets": [
+    {
+      "id": "TERRY-v0.0.3-aiwnios-source",
+      "status": "historical_unreviewed",
+      "source_archive": "baseline/Aiwnios-main.zip",
+      "source_archive_sha256": "CD7DEF3296819E49C5E013A83342DE7AA04E664AC1F54837A24D93D6AB3D2181",
+      "included_extensions": [".HC", ".HH"],
+      "exact_deduplication": "SHA-256 over raw file bytes",
+      "non_ascii_transform": "map each byte >= 128 to byte 63",
+      "split": "first eight hex digits of SHA-256 modulo 10, assigned by source file",
+      "training_files": 508,
+      "heldout_files": 50,
+      "manifest_file_count": 558,
+      "manifest_root_prefixes": ["Aiwnios-main"],
+      "extension_counts": {".HC": 553, ".HH": 5},
+      "total_raw_source_bytes": 5733113,
+      "training_raw_source_bytes": 5465455,
+      "heldout_raw_source_bytes": 267658,
+      "upstream_commit": "not recorded in supplied source archive",
+      "near_duplicate_audit": "not performed",
+      "untouched_final_split": false,
+      "license_audit": "incomplete: Aiwnios root BSD 3-Clause text found; source-level TempleOS lineage and credited third-party material not fully audited",
+      "redistribution_cleared": false,
+      "source_manifest": "baseline/TERRY-v003/manifest.json"
+    },
+    {
+      "id": "TempleOS-v5.03-kernel-pilot-candidate",
+      "status": "locally_extracted_hash_verified_pending_rights_review",
+      "source_repository": "https://github.com/cia-foundation/TempleOS",
+      "source_release": "TempleOS V5.03 Nightly (final update)",
+      "source_tag": "final",
+      "source_revision": "c26482bb6ad3f80106d28504ec5db3c6a360732c",
+      "source_files": [
+        {
+          "path": "Kernel/KDataTypes.HC",
+          "url": "https://raw.githubusercontent.com/cia-foundation/TempleOS/c26482bb6ad3f80106d28504ec5db3c6a360732c/Kernel/KDataTypes.HC",
+          "raw_bytes": 5693,
+          "sha256": "a88b8218e220a3f2c19cab276a75d22db209c861a51c3645c6ef5359ffe27c80"
+        },
+        {
+          "path": "Kernel/KDate.HC",
+          "url": "https://raw.githubusercontent.com/cia-foundation/TempleOS/c26482bb6ad3f80106d28504ec5db3c6a360732c/Kernel/KDate.HC",
+          "raw_bytes": 3943,
+          "sha256": "6271be9167b30d2fc96ed011ed20c2bb16a3c2918c0a27ac4035d9b9ac0edbf8"
+        },
+        {
+          "path": "Kernel/KMathA.HC",
+          "url": "https://raw.githubusercontent.com/cia-foundation/TempleOS/c26482bb6ad3f80106d28504ec5db3c6a360732c/Kernel/KMathA.HC",
+          "raw_bytes": 10729,
+          "sha256": "0d123c8ab3ad60be4d6c8b7a56a14ee7bd86f9f449c42dde01710f145d0560ab"
+        },
+        {
+          "path": "Kernel/KMathB.HC",
+          "url": "https://raw.githubusercontent.com/cia-foundation/TempleOS/c26482bb6ad3f80106d28504ec5db3c6a360732c/Kernel/KMathB.HC",
+          "raw_bytes": 3078,
+          "sha256": "c7614bd3b5d0d479f38de1ef2a7bef9551c8e716a3fa58b6e8a94b86633da094"
+        },
+        {
+          "path": "Kernel/KUtils.HC",
+          "url": "https://raw.githubusercontent.com/cia-foundation/TempleOS/c26482bb6ad3f80106d28504ec5db3c6a360732c/Kernel/KUtils.HC",
+          "raw_bytes": 6678,
+          "sha256": "0372304b077110f40b13883af21aa5365b57ddfcb8572e0f75cb40af5a65131a"
+        }
+      ],
+      "source_file_count": 5,
+      "total_raw_source_bytes": 30121,
+      "coverage": ["data types", "date and time", "mathematics", "utilities"],
+      "license_evidence": "TempleOS website states TempleOS-related material should be considered public domain; author credits state public domain and identify third-party inclusions and adaptations",
+      "license_caveat": "candidate filenames are not among the specific exceptions named in the credits; per-file source lineage and archive content remain to be checked locally",
+      "redistribution_cleared": false,
+      "local_payload_present": true,
+      "local_payload_path": "datasets/candidates/templeos-v5.03-kernel-pilot",
+      "local_extraction": {
+        "source_iso_path": "templeos/iso/TempleOS_v5-03.ISO",
+        "source_iso_bytes": 17346560,
+        "source_iso_sha256": "3c68ca395d0b64f779f1ffa330e2685798b17862e3c36ae4e349537fd676b40b",
+        "source_iso_md5": "bc0a9310776e536ad52c68df558cfdc1",
+        "official_download_name": "TOS_Distro.ISO",
+        "official_download_size_bytes": 17346560,
+        "official_download_md5_match": true,
+        "filesystem": "TempleOS RedSea",
+        "redsea_boot_sector_512b_index": 88,
+        "redsea_root_cluster": 98,
+        "iso_members": [
+          {"name": "Kernel/KDataTypes.HC.Z", "sector_512b": 29533, "compressed_bytes": 2515, "expanded_bytes": 5693, "compression_type": 2},
+          {"name": "Kernel/KDate.HC.Z", "sector_512b": 29538, "compressed_bytes": 2080, "expanded_bytes": 3943, "compression_type": 2},
+          {"name": "Kernel/KMathA.HC.Z", "sector_512b": 29609, "compressed_bytes": 2995, "expanded_bytes": 10729, "compression_type": 2},
+          {"name": "Kernel/KMathB.HC.Z", "sector_512b": 29615, "compressed_bytes": 1541, "expanded_bytes": 3078, "compression_type": 3},
+          {"name": "Kernel/KUtils.HC.Z", "sector_512b": 29655, "compressed_bytes": 2260, "expanded_bytes": 6678, "compression_type": 2}
+        ],
+        "extractor_source": "https://raw.githubusercontent.com/cia-foundation/TempleOS/c26482bb6ad3f80106d28504ec5db3c6a360732c/Linux/TOSZ.CPP",
+        "extractor_source_sha256": "719054ff8e28bbbcfd82c339b0c92da3f10a45fab7bfb3052cf73dabe9fd79608",
+        "extractor_compile": "MSYS2 MinGW-w64 GCC/G++ 16.2.0; g++ -include string.h -w -O2 TOSZ.CPP -o TOSZ.exe -lm",
+        "extractor_sha256": "97d2ceb50460de80a06453f5e4a899dda3cc97139407a586f6f71c83cb0c4b6e",
+        "ascii_conversion": false,
+        "verified_file_count": 5,
+        "verified_raw_source_bytes": 30121,
+        "pinned_manifest_size_and_sha256_matches": 5,
+        "training_used": false
+      },
+      "notes": "Five source files were extracted from the local official-checksum-matching ISO and their exact lengths and SHA-256 values match the pinned GitHub revision. They remain a research candidate only: not trained on and not cleared for redistribution."
+    }
+  ]
+}

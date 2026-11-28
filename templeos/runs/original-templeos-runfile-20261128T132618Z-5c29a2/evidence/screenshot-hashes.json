@@ -1,0 +1,127 @@
+[
+  {
+    "file": "ata-probe-next.png",
+    "sha256": "62C2CF05D3F1078C225E9B38FDA8D784FC44D20CFE7725022CB2B39335428B3D",
+    "bytes": 15584
+  },
+  {
+    "file": "atapi-device-3-staged.png",
+    "sha256": "F1F272CD580EED09A929775EA41599CD4D7554EAF2687AF56D24E55CA0020F3C",
+    "bytes": 19030
+  },
+  {
+    "file": "atapi-device-list.png",
+    "sha256": "6AB22FC6923F740B240B05C133133C16CF6C527C82A74FE8F9D4A25DA6983A00",
+    "bytes": 20424
+  },
+  {
+    "file": "drive-letter-c.png",
+    "sha256": "6539A1587B842457DA219D7E93CE6A62260203C7ABC341558C86181103811170",
+    "bytes": 14705
+  },
+  {
+    "file": "drive-letter-u.png",
+    "sha256": "E5DB499EF91419626EBF5210BF5BD003AEDE4A0DFD2113FBE56A426061D5B71E",
+    "bytes": 20039
+  },
+  {
+    "file": "filecheck-corrected-staged-zoom.png",
+    "sha256": "F023DE936941E344CB0E05BBC3C83EDD60B85C042AC2E395FD9F0A222DE4A5DB",
+    "bytes": 73817
+  },
+  {
+    "file": "filecheck-corrected-staged.png",
+    "sha256": "221715FAB3A68228FA03BB8796A52D4121FF09E91C48D2C2AF21D2AD2414BD81",
+    "bytes": 21153
+  },
+  {
+    "file": "filecheck-partial-current.png",
+    "sha256": "5614AD1FD253043446A1DF845C7B662FDC33B1575C8119F285BA541F0CF31492",
+    "bytes": 20773
+  },
+  {
+    "file": "filecheck-result-zoom.png",
+    "sha256": "5AC8801AAD6A6F5A1A2CACC18FE0907F8292686872D4DA0104522F25AFF50FA7",
+    "bytes": 69526
+  },
+  {
+    "file": "filecheck-result.png",
+    "sha256": "E4C9260A15D6E1F5FEDC6A36AB2660C49658D20686EAD468CC2B5812DF356AEF",
+    "bytes": 21071
+  },
+  {
+    "file": "filecheck-staged.png",
+    "sha256": "049A92C4F24AA5C4CABA29441C1793D60178DE49CFE093DB0FDF7ED5970F1E12",
+    "bytes": 20743
+  },
+  {
+    "file": "helper-device-entered.png",
+    "sha256": "47785E04D9AC3431861BEB29CE6595D3B98C5D0121C922EA184E1164DB0E371D",
+    "bytes": 20135
+  },
+  {
+    "file": "joliet-device-entered.png",
+    "sha256": "377BB260B0878A7D54B19B2457C3DFE0B7FAFB87F3CCF68FAB07DC17462DDDB8",
+    "bytes": 20047
+  },
+  {
+    "file": "mount-returned.png",
+    "sha256": "99C7A4607D8CA650F6673197FD3FA3C43773675556D17B615DD1ABDC43E16999",
+    "bytes": 19919
+  },
+  {
+    "file": "mount-staged.png",
+    "sha256": "84CE0EC6906B71A7A39842268ACED8D4234491DC453FBED322E3D244599A5C5A",
+    "bytes": 11756
+  },
+  {
+    "file": "mount-started.png",
+    "sha256": "2D58DCD065B77023851E1A6530B8E07E31A612E3F5B4F619EF8881AB2104E98D",
+    "bytes": 14459
+  },
+  {
+    "file": "partition-one-staged.png",
+    "sha256": "0EBD3EC44CF8152A38881F5F70DBF4B9C06A881CD9F2E02F58E29A9718EF1B0E",
+    "bytes": 12898
+  },
+  {
+    "file": "post-escape.png",
+    "sha256": "61D9A6788F29F783952E1699C0749C1E68C6CBCC60EBE9A0E80D9ABD8EFB5CD5",
+    "bytes": 11732
+  },
+  {
+    "file": "probe-command.png",
+    "sha256": "E5FE3CACA46E9DF71DFFC66E2123C2B18A683C5AD0A67114F38994DA6821A141",
+    "bytes": 19020
+  },
+  {
+    "file": "prompt-after-draft-clear.png",
+    "sha256": "223A242B5F52299374ACA98592E214192D032D6E98327CC826E2FC4E3B1B6901",
+    "bytes": 19960
+  },
+  {
+    "file": "runfile-result-zoom.png",
+    "sha256": "6DF16A66108C6522F1D5C0ED6672B5F2E27E8F4B35CAC8FF6826079584B55496",
+    "bytes": 72910
+  },
+  {
+    "file": "runfile-result.png",
+    "sha256": "47B4D73AD611005B0F9EA1BA499CD29F43C22517B34F9492858463758998991D",
+    "bytes": 21495
+  },
+  {
+    "file": "runfile-staged.png",
+    "sha256": "831AC3DB5939FDED6FE7BD9FF8AD8BEB0F3F608DE1CCAE221CD787C245D1CEA9",
+    "bytes": 21197
+  },
+  {
+    "file": "select-helper-device.png",
+    "sha256": "FB8CB6D54F06B42CCE83C1BA97A63BA24BBFB004051C4A6AA0FDC29F49A2ADCB",
+    "bytes": 17361
+  },
+  {
+    "file": "tour-prompt.png",
+    "sha256": "9BC2C4BFF7EAB9CB142CB750FEFDEE732834F4DEA75054EA5777612E31278ED5",
+    "bytes": 11713
+  }
+]

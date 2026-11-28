@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "baseline_id": "TERRY-v0.0.3-preserved",
+  "checkpoint": {
+    "sha256": "CC6FEB44131FD265A7A0BC12217827A4876D2C5E3557160CF7CC7D9F8EFF4591",
+    "size_bytes": 2091189,
+    "step": 1000,
+    "parameter_count": 172544,
+    "dimensions": {
+      "vocabulary_size": 128,
+      "embedding_size": 128,
+      "context_length": 64,
+      "feed_forward_size": 256
+    },
+    "tensor_shapes": {
+      "e": [128, 128],
+      "pos": [64, 128],
+      "q.weight": [128, 128],
+      "k.weight": [128, 128],
+      "v.weight": [128, 128],
+      "o.weight": [128, 128],
+      "f.weight": [256, 128],
+      "f.bias": [256],
+      "g.weight": [128, 256],
+      "g.bias": [128],
+      "out.weight": [128, 128],
+      "out.bias": [128]
+    }
+  },
+  "weights": {
+    "sha256": "F36D3E4103188FF78F34B4605F23AC928E9353265315009EA7B637E0FA076F96",
+    "size_bytes": 1380352,
+    "parameter_count": 172544,
+    "bytes_per_parameter": 8,
+    "encoding": "IEEE-754 binary64, little-endian"
+  },
+  "reference": {
+    "sha256": "0A6D2F1F89DB2C933C30F2595FBB57EDC0B643A5738796F1CF77575F8C527B91",
+    "token_count": 64,
+    "vocabulary_size": 128
+  },
+  "runtime_output": {
+    "weight_bytes": 1380352,
+    "logit_count": 128
+  }
+}

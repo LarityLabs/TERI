@@ -1,0 +1,20 @@
+[KernelA.HH]
+2423:class CPalindromeU16
+2428:class CPalindromeU32
+2471:  CPalindromeU32 loc;
+2481:  CPalindromeU32 vol_space_size;
+2483:  CPalindromeU16 vol_set_size;
+2484:  CPalindromeU16 vol_seq_num;
+2485:  CPalindromeU16 log_block_size;
+[KernelB.HH]
+NO_MATCH
+[KernelC.HH]
+NO_MATCH
+[FileSysISO.HC]
+1:U0 Date2ISO1(CISO1Date *dst,CDate cdt)
+5:  dst->year=ds.year-ISO1_BASE_YEAR;
+14:CDate ISO1DateStruct2CDate(CISO1Date *dt)
+20:  ds.year=dt->year+ISO1_BASE_YEAR;
+56:Bool ISO1CDirFill(CDirEntry *tmpde,CISO1DirEntry *de)
+73:  CISO1DirEntry *isoptr,*buf;
+177:  CISO1DirEntry *buf,*buf2,*isoptr;

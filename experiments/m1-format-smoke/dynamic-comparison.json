@@ -1,0 +1,38 @@
+{
+  "checks": {
+    "model_container_integrity": true,
+    "runtime_did_not_reject_model": true,
+    "runtime_logit_indices_complete": true,
+    "runtime_logits_finite": true,
+    "runtime_logits_within_tolerance": true,
+    "runtime_model_metadata_matches_file": true,
+    "runtime_process_exit_code_zero": true,
+    "runtime_token_count_matches": true,
+    "runtime_token_ids_match": true
+  },
+  "comparison": {
+    "absolute_tolerance": 5e-06,
+    "actual_logit_count": 7,
+    "actual_token_count": 5,
+    "dtype": "fp32",
+    "expected_logit_count": 7,
+    "expected_token_count": 5,
+    "matching_token_count": 5,
+    "max_absolute_logit_error": 5.5659161446453e-09,
+    "max_relative_logit_error": 1.3576180328777414e-07,
+    "model_file_sha256": "005CA5BC7CAD8778750377E7A1B2B74B09143F02AD1F3B228442BCD8F7B2C48D",
+    "relative_tolerance": 1e-06
+  },
+  "inputs": {
+    "log": "D:\\TERI\\experiments\\m1-format-smoke\\aiwnios-dynamic-final.log",
+    "log_sha256": "532921772DE686C2B3770F3524270D9FF7B8B80C45D65B6A8375A1DD4DB91619",
+    "model": "D:\\TERI\\experiments\\m1-format-smoke\\dynamic-fixture\\model.teri",
+    "reference": "D:\\TERI\\experiments\\m1-format-smoke\\dynamic-fixture\\reference.json",
+    "reference_sha256": "D716BC7898CFF7C64607C5F3AC08A7EF8C2495C759CFFAEF14CEF1F641C7CF5F",
+    "runtime_exit_code": 0
+  },
+  "schema_version": 1,
+  "status": "pass",
+  "historical_execution_workspace": "D:\\Lari-workspace\\TERI",
+  "current_artifact_workspace": "D:\\TERI"
+}

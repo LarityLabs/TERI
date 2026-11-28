@@ -1,0 +1,12 @@
+{
+  "snapshot": "omitted; helper raw base protected by QCOW2 overlay; both CD base images readonly=on",
+  "network": "-net none",
+  "command": null,
+  "iso": "D:\\TERI\\templeos\\iso\\TempleOS_v5-03.ISO",
+  "accel": "tcg",
+  "monitorPort": 4533,
+  "rawBacking": "D:\\TERI\\templeos\\runs\\original-templeos-blkread-joliet-probe-20261128T074146-e70db2\\helper-fat32.raw",
+  "overlay": "D:\\TERI\\templeos\\runs\\original-templeos-runfile-20261128T132618Z-5c29a2\\helper-fat32-overlay.qcow2",
+  "createdUtc": "2026-11-28T13:27:23.6288814Z",
+  "joliet": "D:\\TERI\\templeos\\runs\\original-templeos-runfile-20261128T132618Z-5c29a2\\teri-imapi-joliet.iso"
+}

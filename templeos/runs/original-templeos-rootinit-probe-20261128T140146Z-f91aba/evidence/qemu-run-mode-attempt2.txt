@@ -1,0 +1,1 @@
+QEMU 11.1.3; TCG; -net none; helper QCOW2 overlay writable, based on unchanged read-only raw FAT32 image; original TempleOS ISO readonly=on; Joliet ISO readonly=on; no -snapshot. No guest write/format/partition commands.

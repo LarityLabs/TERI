@@ -1,0 +1,5 @@
+Guest run outcome: stopped after the C FAT32 drive mounted and the shell returned to T:/Home>.
+A single CUA input attempt tried to stage this read-only size preflight:
+I64 a=0,b=0;U8 *x=FileRead("C:/TLMTEST.HC",&a),*y=FileRead("C:/MODEL.TER",&b);Print("BUNDLE_SIZE=%d MODEL_SIZE=%d",a,b);if(x)Free(x);if(y)Free(y);
+The Computer Use input call timed out before a screenshot/result was available ("input_required did not complete within 10 MRTR rounds"); the follow-up screenshot request timed out after 300 seconds. The command was not submitted with Return; partial keystrokes may have been staged, so the command buffer state is unknown. No guest size/hash result is established, and RunFile was not submitted.
+QEMU was cleanly quit through HMP on TCP 127.0.0.1:4554. HMP banner was captured in hmp-shutdown.txt; PID 26188 was absent after shutdown. qemu-img check reports no errors. ISO, raw FAT32 backing, QCOW2 overlay, bundle and model copy pre/post hashes match.

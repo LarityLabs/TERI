@@ -1,0 +1,11 @@
+Guest actions sent through QEMU HMP, in order:
+- sendkey n; sendkey ret (decline hard-drive install)
+- sendkey n (decline first-run tour)
+- type `Mount;`; sendkey ret
+- sendkey u (choose ATAPI letter U)
+- sendkey p (probe hardware)
+- sendkey 2; sendkey ret (choose secondary IDE ATAPI unit 1 / secondary-slave CD)
+- sendkey ret (exit Mount drive-letter prompt)
+- type `Dir("U:/");`; sendkey ret
+
+No file-open, source include, compile, or run command was sent after the Dir exception.

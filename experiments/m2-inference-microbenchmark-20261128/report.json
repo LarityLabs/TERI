@@ -1,0 +1,217 @@
+{
+  "artifacts": {
+    "D:\\TERI\\aiwnios\\worktree\\Aiwnios-main\\aiwnios.exe": "118A9855EE685DB040F19F388EEE99822038206C82B2A69929B963CD14CC0DC2",
+    "D:\\TERI\\experiments\\m2-inference-microbenchmark-20261128\\run\\HCRT2.BIN": "1E9A65399519C6FE1F0A82ED1F174DCE056E1867F8962F1D3D8E62D0D33DCEDD",
+    "D:\\TERI\\experiments\\m2-inference-microbenchmark-20261128\\run\\InferenceMicrobenchmark.HC": "2E8874217E72ADC7FBC569A66BDCA1A73EFFB20A67300B29A7037596C666D5E3",
+    "D:\\TERI\\experiments\\m2-inference-microbenchmark-20261128\\run\\Registry.HC.Z": "A38C4006E95F01D261C2DD8413958B53BC8AB0DDAA8D9CE0AB5B8920314D7431",
+    "D:\\TERI\\experiments\\m2-inference-microbenchmark-20261128\\run\\model.teri": "66380B5E8EBF28134A3D18D602EB029F5E9FFFBA47872C6E8F8EE6FE8AFF4CE6",
+    "D:\\TERI\\experiments\\m2-inference-microbenchmark-20261128\\run\\src\\TLMGeneration.HC": "98131803586CED4E6D01C1E1A36E7E426FC7C03802B0D9199E8A8B5B30CEC274",
+    "D:\\TERI\\experiments\\m2-inference-microbenchmark-20261128\\run\\src\\TLMModelV1.HC": "68CC2BC3433ECDFD897B0A05755262581F56F849F4765BA2B7D4FE12F980D0ED",
+    "D:\\TERI\\experiments\\m2-inference-microbenchmark-20261128\\run\\src\\TLMSha256.HC": "DD37073FBC2BEBEA2EE2D152405966DCB1AA6FED3D8769567C47439F536D0813",
+    "D:\\TERI\\experiments\\m2-inference-microbenchmark-20261128\\run_microbenchmark.py": "C18BC392240168BA9F2C2CA88DFF128DDBF824062F17FB54510CBDB4DDBC603E"
+  },
+  "command": [
+    "D:\\TERI\\aiwnios\\worktree\\Aiwnios-main\\aiwnios.exe",
+    "-t",
+    "D:/TERI/experiments/m2-inference-microbenchmark-20261128/run",
+    "-c",
+    "InferenceMicrobenchmark.HC"
+  ],
+  "experiment_id": "TERI-M2-AIWNIIOS-MICROBENCHMARK-20261128",
+  "limitations": [
+    "Across 3 runs, 947\u2013962 of 1000 immediate timer pairs were equal per run; the maximum observed delta was 1 us. Timer readings are integer microseconds, so durations below that granularity cannot be resolved.",
+    "The forward timer includes repeated TLMForwardLast calls, per-call success checks, and loop control; output comparison and checksum work occur after timing.",
+    "The sampling timer includes 200 TLMSampleToken calls, per-call success checks, and loop control; token range checks and summation occur after timing. Individual calls were not timed separately.",
+    "Forward uses one small synthetic fixture (vocab=128, embed=128, context=64, ff=256), a 12-token input and a single runtime/compiler configuration.",
+    "Load timing includes file read, SHA-256 verification, float32-to-float64 conversion, and allocation, but not process startup or Aiwnios boot.",
+    "No original TempleOS performance, production-scale model performance, memory peak, or concurrent load was measured."
+  ],
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.13.5 | packaged by Anaconda, Inc. | (main, Jun 12 2025, 16:37:03) [MSC v.1929 64 bit (AMD64)]",
+  "repetitions": 3,
+  "runs": [
+    {
+      "exit_code": 0,
+      "fixture_dimensions": {
+        "context": 64,
+        "dtype": 1,
+        "embed": 128,
+        "ff": 256,
+        "parameters": 172544,
+        "payload_bytes": 690176,
+        "vocab": 128
+      },
+      "forward": {
+        "context_tokens": 12,
+        "logit_checksum": -162.640985103,
+        "max_abs_diff_from_warmup": 0.0,
+        "mean_us": 1265,
+        "repetitions": 25,
+        "total_us": 31631
+      },
+      "index": 1,
+      "load": {
+        "mean_us": 33221,
+        "repetitions": 12,
+        "samples_us": [
+          35828,
+          35371,
+          33311,
+          32926,
+          33018,
+          33374,
+          34846,
+          33516,
+          32543,
+          31717,
+          33134,
+          29073
+        ],
+        "total_us": 398657
+      },
+      "log": "D:\\TERI\\experiments\\m2-inference-microbenchmark-20261128\\run-1.log",
+      "log_sha256": "15934E50543FF7EB9901E7765DAF79228B522D22D119742B08E33C89E0E1ACF0",
+      "passed": true,
+      "sampling": {
+        "final_rng_state": 2086146089,
+        "mean_us": 43,
+        "repetitions": 200,
+        "token_id_sum": 200,
+        "total_us": 8697
+      },
+      "sampling_parity": [
+        "77",
+        "9"
+      ],
+      "timer_resolution": {
+        "max_delta_us": 1,
+        "min_delta_us": 0,
+        "pairs": 1000,
+        "zero_deltas": 947
+      }
+    },
+    {
+      "exit_code": 0,
+      "fixture_dimensions": {
+        "context": 64,
+        "dtype": 1,
+        "embed": 128,
+        "ff": 256,
+        "parameters": 172544,
+        "payload_bytes": 690176,
+        "vocab": 128
+      },
+      "forward": {
+        "context_tokens": 12,
+        "logit_checksum": -162.640985103,
+        "max_abs_diff_from_warmup": 0.0,
+        "mean_us": 1349,
+        "repetitions": 25,
+        "total_us": 33728
+      },
+      "index": 2,
+      "load": {
+        "mean_us": 32093,
+        "repetitions": 12,
+        "samples_us": [
+          33985,
+          33257,
+          32494,
+          30726,
+          31397,
+          31569,
+          34388,
+          32563,
+          32053,
+          31498,
+          30244,
+          30953
+        ],
+        "total_us": 385127
+      },
+      "log": "D:\\TERI\\experiments\\m2-inference-microbenchmark-20261128\\run-2.log",
+      "log_sha256": "35A6B4BB6A896EE007C2CBC71ECA6EC83814D82FF754696C384BEB758C3CBBCE",
+      "passed": true,
+      "sampling": {
+        "final_rng_state": 2086146089,
+        "mean_us": 45,
+        "repetitions": 200,
+        "token_id_sum": 200,
+        "total_us": 9112
+      },
+      "sampling_parity": [
+        "77",
+        "9"
+      ],
+      "timer_resolution": {
+        "max_delta_us": 1,
+        "min_delta_us": 0,
+        "pairs": 1000,
+        "zero_deltas": 962
+      }
+    },
+    {
+      "exit_code": 0,
+      "fixture_dimensions": {
+        "context": 64,
+        "dtype": 1,
+        "embed": 128,
+        "ff": 256,
+        "parameters": 172544,
+        "payload_bytes": 690176,
+        "vocab": 128
+      },
+      "forward": {
+        "context_tokens": 12,
+        "logit_checksum": -162.640985103,
+        "max_abs_diff_from_warmup": 0.0,
+        "mean_us": 1272,
+        "repetitions": 25,
+        "total_us": 31824
+      },
+      "index": 3,
+      "load": {
+        "mean_us": 33670,
+        "repetitions": 12,
+        "samples_us": [
+          36142,
+          42892,
+          36865,
+          34542,
+          34488,
+          33189,
+          31058,
+          32224,
+          31180,
+          31891,
+          30016,
+          29554
+        ],
+        "total_us": 404041
+      },
+      "log": "D:\\TERI\\experiments\\m2-inference-microbenchmark-20261128\\run-3.log",
+      "log_sha256": "823553C3482E5387F43E9C374399040EDA9B67778F7386B4382FA125EA8E611C",
+      "passed": true,
+      "sampling": {
+        "final_rng_state": 2086146089,
+        "mean_us": 45,
+        "repetitions": 200,
+        "token_id_sum": 200,
+        "total_us": 9175
+      },
+      "sampling_parity": [
+        "77",
+        "9"
+      ],
+      "timer_resolution": {
+        "max_delta_us": 1,
+        "min_delta_us": 0,
+        "pairs": 1000,
+        "zero_deltas": 951
+      }
+    }
+  ],
+  "runtime": "Aiwnios on Windows; not original TempleOS",
+  "timer": "Aiwnios __GetTicksHP, Windows QueryPerformanceCounter converted to integer microseconds",
+  "working_directory": "D:\\TERI\\experiments\\m2-inference-microbenchmark-20261128\\run"
+}

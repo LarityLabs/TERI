@@ -1,0 +1,1 @@
+D:\TERI\toolchain\msys64\ucrt64\bin\qemu-system-x86_64.exe: Block node is read-only

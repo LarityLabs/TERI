@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "migration_date": "2026-11-28",
+  "original_project_name": "TERRY",
+  "official_project_name": "TERI — TempleOS Engine for Reasoning and Inference",
+  "inference_engine_name": "TempleLM",
+  "previous_version": "TERRY v0.0.3",
+  "new_version": "TERI v0.0.3 identity migration",
+  "original_archive": {
+    "source_path": "D:\\TERI\\TERRY-v003.zip",
+    "workspace_path": "baseline/TERRY-v003.zip",
+    "sha256": "C90DF4A66380398BB4A48D177054446151BEBD7BC9060463103AD6C327AEA6C5",
+    "matches_downloads_copy": true
+  },
+  "extracted_artifacts": [
+    {"path": "baseline/TERRY-v003/README.md", "sha256": "5C83CE36A714C35451E2CB2D07BEC8EA28C703DD18276C210400AAF926D6814D"},
+    {"path": "baseline/TERRY-v003/checkpoint.pt", "sha256": "CC6FEB44131FD265A7A0BC12217827A4876D2C5E3557160CF7CC7D9F8EFF4591"},
+    {"path": "baseline/TERRY-v003/export.py", "sha256": "29F708D51E5367F45C8B01903209FA48B15D681EF6253C8509C202E713806B27"},
+    {"path": "baseline/TERRY-v003/holyc.log", "sha256": "5F15B7D78B516DFC77F89187257CAD705737ED619D46C87EF9B0B45D96223DA1"},
+    {"path": "baseline/TERRY-v003/manifest.json", "sha256": "D20277852576BACAD2892E3F4E4B9E34B1824DC125A25A87AFEBD1F64A0C60D5"},
+    {"path": "baseline/TERRY-v003/metrics.json", "sha256": "0038AF123834BE12E25B8D5E17BBE9D0126B4AF718CB197E5810DC3F453189B7"},
+    {"path": "baseline/TERRY-v003/reference.json", "sha256": "0A6D2F1F89DB2C933C30F2595FBB57EDC0B643A5738796F1CF77575F8C527B91"},
+    {"path": "baseline/TERRY-v003/runtime_template.HC", "sha256": "0E68F98A2C7CCEC831FE03B39C5760E393B7AA0F9D96DD62FC1BC72153CE8103"},
+    {"path": "baseline/TERRY-v003/terry.bin", "sha256": "F36D3E4103188FF78F34B4605F23AC928E9353265315009EA7B637E0FA076F96"},
+    {"path": "baseline/TERRY-v003/Terry.HC", "sha256": "C0DE81C306CABB48B4B0F388831B0CB60810FC62494F3B0304CB7AA3760BE12B"},
+    {"path": "baseline/TERRY-v003/train.py", "sha256": "5DB7DEF2FF4A81578CD9763108C29E59DECE46E81C3DCF3B8102CDBD9AA9F67B"},
+    {"path": "baseline/TERRY-v003/verification.json", "sha256": "854921754D6A9A524DCB22D52422E6E71404E2BE58565787DEBBB7676C40EF3C"}
+  ],
+  "renamed_files": [],
+  "compatibility_changes": [],
+  "notes": "The original archive and extracted files retain their TERRY names and contents. New project documentation uses TERI. No runtime or checkpoint format conversion has been performed."
+}

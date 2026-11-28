@@ -1,0 +1,1597 @@
+{
+  "schema_version": 1,
+  "experiments": [
+    {
+      "id": "TERI-M0-ARCHIVE-INTAKE-20261128",
+      "question": "What does the supplied TERRY v0.0.3 checkpoint contain?",
+      "status": "archive_audited",
+      "architecture": "single-layer character transformer",
+      "parameters": 172544,
+      "dataset_version": "TERRY-v0.0.3-aiwnios-source",
+      "tokenizer_version": "128-value byte mapping; non-ASCII bytes mapped to '?'",
+      "starting_checkpoint": "baseline/TERRY-v003.zip",
+      "seed": 77,
+      "hardware": "historical CPU run; exact machine unknown",
+      "reported_steps": 1000,
+      "reported_input_positions": 1024000,
+      "reported_heldout_loss": 2.346084475517273,
+      "reported_token_match": "64/64",
+      "reported_max_logit_error": 2.6424943850855698e-06,
+      "fresh_run": false,
+      "limitations": [
+        "greedy generation collapses to whitespace",
+        "held-out data was repeatedly used for monitoring",
+        "no near-duplicate audit",
+        "no useful programming competence demonstrated",
+        "no original TempleOS execution evidence in the archive"
+      ]
+    },
+    {
+      "id": "TERI-M0-AIWNIOS-REPRO-20261128",
+      "question": "Can the supplied HolyC runtime reproduce the frozen Python logits and greedy tokens under a fresh local Aiwnios build?",
+      "hypothesis": "With the frozen weights and prompt, Aiwnios logits should agree within the archived tolerance and greedy token IDs should match.",
+      "status": "verified_with_runtime_diagnostics",
+      "architecture": "single-layer character transformer",
+      "parameters": 172544,
+      "dataset_version": "TERRY-v0.0.3-aiwnios-source",
+      "tokenizer_version": "128-value byte mapping; greedy argmax",
+      "training_configuration": "inference only; deterministic greedy decoding",
+      "random_seed": "not applicable; no sampling",
+      "hardware": "Windows 11 x64, AMD Ryzen 7 5700U, CPU inference under Aiwnios",
+      "execution_command": "aiwnios.exe -t <aiwnios-run-directory> -c Terry.HC",
+      "starting_checkpoint": "baseline/TERRY-v003/checkpoint.pt",
+      "resulting_checkpoint": null,
+      "artifact_hashes": {
+        "weights_sha256": "F36D3E4103188FF78F34B4605F23AC928E9353265315009EA7B637E0FA076F96",
+        "runtime_log_sha256": "C87571B4DC97EBE77DDC4A2EEDEE631FE14D2322C1A013C3A77C54BD06829466"
+      },
+      "baseline_results": {
+        "expected_tokens": 64,
+        "expected_first_logits": 128
+      },
+      "experimental_results": {
+        "matching_tokens": 64,
+        "maximum_absolute_logit_error": 2.6424943850855698e-06,
+        "loaded_weight_bytes_marker": 1380352,
+        "process_exit_code": 0
+      },
+      "resource_consumption": "3 measured process runs; median end-to-end wall time 1.8566518 s",
+      "failure_information": [
+        "Aiwnios logs missing T:/Headers.HH and God directory messages",
+        "Aiwnios reports legacy function signature warnings",
+        "current HolyC log records byte count but not a digest of bytes read"
+      ],
+      "limitations": [
+        "capture is produced by Aiwnios on Windows, not original TempleOS",
+        "runtime byte-count marker does not authenticate exact loaded weight contents",
+        "matched output is whitespace-heavy",
+        "model quality is not established"
+      ],
+      "promotion_decision": "M0 Aiwnios parity subgate passes; original TempleOS and model-quality gates remain open",
+      "reports": [
+        "experiments/m0-reproduction/m0-comparison.json",
+        "experiments/m0-reproduction/aiwnios-benchmark.json",
+        "toolchain/BUILD_RECORD.md"
+      ],
+      "historical_runtime_executable_path": "aiwnios/historical-build-20261128/aiwnios.exe",
+      "historical_runtime_executable_sha256": "A7FA3FB36C7E535313C966C6F8E39872376051F23167DA324188DAEFDD4ADF25",
+      "historical_hcrt2_path": "aiwnios/historical-build-20261128/HCRT2.BIN",
+      "historical_hcrt2_sha256": "1E9A65399519C6FE1F0A82ED1F174DCE056E1867F8962F1D3D8E62D0D33DCEDD",
+      "canonical_workspace_rebuild_exit_code": 0
+    },
+    {
+      "id": "TERI-M0-RESUME-100-20261128",
+      "question": "Does the historical training script resume from the isolated experiment checkpoint and advance its step counter?",
+      "hypothesis": "A short CPU continuation should advance 100 optimizer steps and write a separate step-1100 checkpoint.",
+      "status": "completed_resume_smoke_unqualified",
+      "architecture": "single-layer character transformer",
+      "parameters": 172544,
+      "dataset_version": "TERRY-v0.0.3-aiwnios-source",
+      "tokenizer_version": "128-value byte mapping",
+      "training_configuration": "python train.py 100; CPU PyTorch 2.7.1+cpu",
+      "random_seed": "resumed from checkpoint RNG state; no new seed override",
+      "hardware": "Windows 11 x64, AMD Ryzen 7 5700U, CPU-only",
+      "execution_command": "python train.py 100 (cwd: experiments/m0-reproduction/TERRY-v003)",
+      "starting_checkpoint": "separate experiment copy of TERRY v0.0.3 checkpoint; pre-run copy hash was not separately recorded",
+      "resulting_checkpoint": "experiments/m0-reproduction/TERRY-v003/checkpoint.pt",
+      "resulting_checkpoint_sha256": "284E9BF4152D76E0EBA8F5D0A9141BB2A7667BDE9ECA540DD605ED8C60CF2908",
+      "random_seeds": "checkpoint RNG state; archived training seed 77",
+      "baseline_results": {
+        "reported_step": 1000,
+        "reported_heldout_loss": 2.346084475517273
+      },
+      "experimental_results": {
+        "step": 1100,
+        "train_loss": 2.054971218109131,
+        "heldout_loss": 2.30957368016243
+      },
+      "resource_consumption": "14.78 seconds reported for 100 CPU steps; no billed compute",
+      "artifact_hashes": {
+        "result_checkpoint_sha256": "284E9BF4152D76E0EBA8F5D0A9141BB2A7667BDE9ECA540DD605ED8C60CF2908"
+      },
+      "limitations": [
+        "only a resume smoke, not a fresh random-initialization reproduction",
+        "pre-run experiment copy hash was not separately recorded",
+        "held-out split was repeatedly monitored and is not an untouched final test set",
+        "loss change does not establish useful model capability"
+      ],
+      "promotion_decision": "do not promote; retain as a local resume-validation artifact",
+      "reports": [
+        "experiments/m0-reproduction/resume-100-step.log"
+      ]
+    },
+    {
+      "id": "TERI-M1-V1-BASELINE-PARITY-20261128",
+      "question": "Can TERIModel v1 be loaded by the HolyC runtime and reproduce the frozen TERRY reference in both supported dtypes?",
+      "status": "verified_under_aiwnios",
+      "architecture": "architecture code 1: single-layer, single-head decoder transformer with learned positions and ReLU feed-forward block",
+      "parameters": 172544,
+      "dataset_version": "TERRY-v0.0.3-aiwnios-source historical checkpoint only",
+      "tokenizer_version": "code 1: ASCII-128 identity with non-ASCII bytes mapped to '?'",
+      "training_configuration": "inference-only, greedy generation, separate FP32 and FP64 TERIModel v1 exports",
+      "random_seed": "not applicable; deterministic greedy inference",
+      "hardware": "Windows x64, AMD Ryzen 7 5700U, CPU-only Aiwnios build",
+      "starting_checkpoint": "baseline/TERRY-v003/checkpoint.pt (step 1000)",
+      "resulting_checkpoint": null,
+      "artifact_hashes": {
+        "fp32_model_sha256": "66380B5E8EBF28134A3D18D602EB029F5E9FFFBA47872C6E8F8EE6FE8AFF4CE6",
+        "fp64_model_sha256": "03C692BDFB97CAE34B8B302EF009782E61765306BF033B3E8CE1633A609EB67C",
+        "fp32_log_sha256": "0B13424F1A1A246B242B8AC2B1C2F73EB5C3622007E3D9B88651F860806EEA41",
+        "fp64_log_sha256": "4D7E9D9C72AA735A9F9ACEF67AE8F17D7F85D98DC0A89523726698A28671DB2C"
+      },
+      "baseline_results": {
+        "expected_tokens": 64,
+        "expected_first_logits": 128,
+        "absolute_tolerance": 5e-06,
+        "relative_tolerance": 1e-06
+      },
+      "experimental_results": {
+        "fp32_matching_tokens": 64,
+        "fp64_matching_tokens": 64,
+        "fp32_max_absolute_logit_error": 2.6424943850855698e-06,
+        "fp64_max_absolute_logit_error": 2.6424943850855698e-06,
+        "fp32_process_exit_code": 0,
+        "fp64_process_exit_code": 0,
+        "repeated_fp32_process_logs_identical": true
+      },
+      "resource_consumption": "Local CPU inference only; no billed compute",
+      "limitations": [
+        "Aiwnios-on-Windows evidence only; original TempleOS not tested",
+        "baseline greedy output still collapses to whitespace",
+        "the model demonstrates no useful programming, reasoning, or general-language competence"
+      ],
+      "promotion_decision": "v1 container and Aiwnios inference subgate passes; do not promote TERI v0.0.4 or the model",
+      "reports": [
+        "experiments/m1-format-smoke/fp32-a-comparison.json",
+        "experiments/m1-format-smoke/fp64-comparison.json",
+        "experiments/m1-format-smoke/fp32-b-comparison.json"
+      ]
+    },
+    {
+      "id": "TERI-M1-DYNAMIC-FIXTURE-20261128",
+      "question": "Does the v1 reader and forward/generation path honor a second dimension set independently of TERRY's fixed baseline dimensions?",
+      "status": "verified_under_aiwnios_synthetic_fixture",
+      "architecture": "architecture code 1: single-layer, single-head decoder transformer",
+      "parameters": 197,
+      "model_dimensions": {
+        "vocabulary": 7,
+        "embedding": 4,
+        "context": 3,
+        "feed_forward": 6
+      },
+      "dataset_version": "deterministic synthetic unit fixture; not a language dataset",
+      "tokenizer_version": "code 0; test supplies integer token IDs directly",
+      "training_configuration": "no training; deterministic F64 weights packed as FP32",
+      "random_seed": 314159,
+      "hardware": "Windows x64, AMD Ryzen 7 5700U, CPU-only Aiwnios build",
+      "artifact_hashes": {
+        "model_sha256": "005CA5BC7CAD8778750377E7A1B2B74B09143F02AD1F3B228442BCD8F7B2C48D",
+        "runtime_log_sha256": "532921772DE686C2B3770F3524270D9FF7B8B80C45D65B6A8375A1DD4DB91619"
+      },
+      "experimental_results": {
+        "matching_logits": 7,
+        "max_absolute_logit_error": 5.5659161446453e-09,
+        "matching_generated_tokens": 5,
+        "runtime_process_exit_code": 0
+      },
+      "limitations": [
+        "synthetic fixture verifies arithmetic only and says nothing about model quality"
+      ],
+      "promotion_decision": "dynamic-dimension inference smoke passes under Aiwnios",
+      "reports": [
+        "experiments/m1-format-smoke/dynamic-comparison.json"
+      ]
+    },
+    {
+      "id": "TERI-M1-LOADER-GENERATION-20261128",
+      "question": "Does the HolyC runtime reject malformed or unstable model inputs and honor bounded tokenizer/sampler controls?",
+      "status": "runtime_smoke_passed_under_aiwnios",
+      "training_configuration": "no training; FP32 frozen baseline fixture",
+      "random_seed": 77,
+      "experimental_results": {
+        "python_model_format_tests_passed": 13,
+        "holyc_checksum_truncation_header_and_numeric_rejection_checks": "passed",
+        "tokenizer_mapping_and_ascii_roundtrip": "passed",
+        "sampler_repeated_seed_determinism": "passed",
+        "cold_reload_max_logit_difference": 0,
+        "context_capacity_stop_and_nan_parameter_checks": "passed",
+        "runtime_process_exit_code": 0
+      },
+      "limitations": [
+        "Aiwnios-only runtime check; no original TempleOS execution",
+        "small smoke cases are not a comprehensive adversarial security review",
+        "no interactive TempleOS application exists yet"
+      ],
+      "promotion_decision": "runtime safety and sampling primitives pass bounded local smoke; full v0.0.4 acceptance remains open",
+      "reports": [
+        "experiments/m1-format-smoke/aiwnios-generation-final.log",
+        "experiments/m1-format-smoke/aiwnios-reject-final.log",
+        "experiments/m1-format-smoke/fp32-checkpoint-verification.json",
+        "experiments/m1-format-smoke/fp64-checkpoint-verification.json"
+      ]
+    },
+    {
+      "id": "TERI-M1-TRAINING-SMOKE-20261128",
+      "question": "Can the manifest-checked TERI trainer initialize architecture 1 randomly, save and resume optimizer/RNG state, and export a verifier-matched TERIModel?",
+      "hypothesis": "A tiny generated-data CPU run should complete, resume with the same manifest binding, and pack an exact architecture/tokenizer-compatible model file.",
+      "status": "verified_training_mechanics_on_synthetic_data",
+      "architecture": "architecture code 1: single-layer, single-head decoder transformer with learned positions and ReLU feed-forward block",
+      "parameters": 2772,
+      "dataset_version": "TERI synthetic training smoke v1; generated ASCII fixtures only",
+      "dataset_manifest_sha256": "A81FA3DE1F794C2AAB6325C612797A12EF33FD4FE42AF882DF7AE09DD41890BB",
+      "dataset_files": {
+        "train_sha256": "A2070E89B884F919B280EBF2340E5DAF18422323128D6C87000F2E44A91C2B80",
+        "validation_sha256": "8B0E75C671BC5539E656822AAF2A4A2B4A6645AFDF1D26849D58FD420D05A8BC",
+        "bytes_total": 6888,
+        "source": "Original synthetic fixture generated within TERI; no external corpus"
+      },
+      "tokenizer_version": "code 1: ASCII-128 identity with non-ASCII bytes mapped to '?'",
+      "training_configuration": "random initialization; 8 CPU updates then 2 resumed updates; batch size 2; cosine schedule; seed 20261128",
+      "random_seed": 20261128,
+      "hardware": "Windows x64, AMD Ryzen 7 5700U, CPU-only PyTorch 2.7.1+cpu; CUDA unavailable",
+      "execution_commands": [
+        "python evaluation\\create_training_smoke_fixture.py",
+        "python tools\\teri_training.py --config experiments\\training-smoke\\config.json",
+        "python tools\\teri_training.py --config experiments\\training-smoke\\resume-config.json",
+        "python tools\\teri_model.py verify --model experiments\\training-smoke\\smoke.teri --checkpoint experiments\\training-smoke\\checkpoint-10.pt"
+      ],
+      "starting_checkpoint": "random initialization, seed 20261128",
+      "intermediate_checkpoint_sha256": "5593D90D8F18B6198E10A2813277F012AE28DD0D9827F5F640BBAE08F851D32A",
+      "resulting_checkpoint": "experiments/training-smoke/checkpoint-10.pt",
+      "resulting_checkpoint_sha256": "28730B29C862D38464E696D5EE7A107B652C3F94DE399FFE40529361528BF4CD",
+      "artifact_hashes": {
+        "exported_model_sha256": "46CE0E7CC6B611FBCC4AD59111648FDAC4843681ED9C1EAA977BBB5E0921697C",
+        "metrics_initial_sha256": "1B49559AD8C8598BCB472342E0BA1AA0AFBC70784803C6F51A4544C066E3C5C4",
+        "metrics_resume_sha256": "EF64AE3E59BFE75C4E458A4B11BE445195EBE907A617C22FC540D0ACCD3359A9",
+        "export_verification_report_sha256": "8AC5E29D1775F635CF8043F6709BC827EA9069A4BAA11FB2036949A8172520FA"
+      },
+      "experimental_results": {
+        "final_step": 10,
+        "input_token_positions": 320,
+        "final_train_loss": 4.735249042510986,
+        "final_validation_loss": 4.774085521697998,
+        "export_status": "verified",
+        "export_payload_matches_checkpoint": true,
+        "exported_bytes": 11168
+      },
+      "resource_consumption": "Bounded local CPU-only mechanics smoke; no billed compute; timing not treated as a throughput benchmark",
+      "limitations": [
+        "synthetic repetitive fixtures are not a language-training corpus",
+        "10 updates and 2772 parameters establish no useful language or reasoning capability",
+        "no real source corpus was used because rights/lineage clearance remains incomplete",
+        "GPU and ROCm paths were not exercised",
+        "no original TempleOS training or inference was performed"
+      ],
+      "promotion_decision": "training/checkpoint/export mechanics pass; candidate is not qualified or promoted",
+      "reports": [
+        "experiments/training-smoke/run-initial.json",
+        "experiments/training-smoke/run-resume.json",
+        "experiments/training-smoke/pack-verification.json",
+        "experiments/training-smoke/explicit-verification.json"
+      ]
+    },
+    {
+      "id": "TERI-M2-AIWNIOS-MICROBENCHMARK-20261128",
+      "question": "What are the separately measured model-load, forward-call, and sampler costs for the current small TERIModel v1 fixture under Aiwnios?",
+      "status": "bounded_aiwnios_fixture_microbenchmark_passed",
+      "architecture": "architecture code 1: single-layer, single-head decoder transformer",
+      "parameters": 172544,
+      "model_dimensions": {
+        "vocabulary": 128,
+        "embedding": 128,
+        "context": 64,
+        "feed_forward": 256
+      },
+      "dataset_version": "no training; frozen TERRY v0.0.3 weights repacked as FP32 fixture",
+      "training_configuration": "inference only; model loading, TLMForwardLast, TLMSampleToken",
+      "random_seed": 77,
+      "hardware": "Windows 11 x64, CPU execution under the canonical Aiwnios build",
+      "execution_command": "python experiments\\m2-inference-microbenchmark-20261128\\run_microbenchmark.py",
+      "artifact_hashes": {
+        "D:\\TERI\\aiwnios\\worktree\\Aiwnios-main\\aiwnios.exe": "118A9855EE685DB040F19F388EEE99822038206C82B2A69929B963CD14CC0DC2",
+        "D:\\TERI\\experiments\\m2-inference-microbenchmark-20261128\\run\\HCRT2.BIN": "1E9A65399519C6FE1F0A82ED1F174DCE056E1867F8962F1D3D8E62D0D33DCEDD",
+        "D:\\TERI\\experiments\\m2-inference-microbenchmark-20261128\\run\\InferenceMicrobenchmark.HC": "2E8874217E72ADC7FBC569A66BDCA1A73EFFB20A67300B29A7037596C666D5E3",
+        "D:\\TERI\\experiments\\m2-inference-microbenchmark-20261128\\run\\Registry.HC.Z": "A38C4006E95F01D261C2DD8413958B53BC8AB0DDAA8D9CE0AB5B8920314D7431",
+        "D:\\TERI\\experiments\\m2-inference-microbenchmark-20261128\\run\\model.teri": "66380B5E8EBF28134A3D18D602EB029F5E9FFFBA47872C6E8F8EE6FE8AFF4CE6",
+        "D:\\TERI\\experiments\\m2-inference-microbenchmark-20261128\\run\\src\\TLMGeneration.HC": "98131803586CED4E6D01C1E1A36E7E426FC7C03802B0D9199E8A8B5B30CEC274",
+        "D:\\TERI\\experiments\\m2-inference-microbenchmark-20261128\\run\\src\\TLMModelV1.HC": "68CC2BC3433ECDFD897B0A05755262581F56F849F4765BA2B7D4FE12F980D0ED",
+        "D:\\TERI\\experiments\\m2-inference-microbenchmark-20261128\\run\\src\\TLMSha256.HC": "DD37073FBC2BEBEA2EE2D152405966DCB1AA6FED3D8769567C47439F536D0813",
+        "D:\\TERI\\experiments\\m2-inference-microbenchmark-20261128\\run_microbenchmark.py": "C18BC392240168BA9F2C2CA88DFF128DDBF824062F17FB54510CBDB4DDBC603E"
+      },
+      "experimental_results": {
+        "process_runs": 3,
+        "all_exit_codes_zero": true,
+        "all_pass_markers": true,
+        "mean_load_us_per_run": [
+          33221,
+          32093,
+          33670
+        ],
+        "mean_forward_us_per_call": [
+          1265,
+          1349,
+          1272
+        ],
+        "mean_sampling_us_per_call_200_call_batch": [
+          43,
+          45,
+          45
+        ],
+        "forward_max_abs_diff_from_warmup": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "sampling_seed_77_token": [
+          9,
+          9,
+          9
+        ],
+        "timer_equal_read_pairs_per_1000": [
+          947,
+          962,
+          951
+        ],
+        "timer_max_delta_us": 1
+      },
+      "limitations": [
+        "Across 3 runs, 947–962 of 1000 immediate timer pairs were equal per run; the maximum observed delta was 1 us. Timer readings are integer microseconds, so durations below that granularity cannot be resolved.",
+        "The forward timer includes repeated TLMForwardLast calls, per-call success checks, and loop control; output comparison and checksum work occur after timing.",
+        "The sampling timer includes 200 TLMSampleToken calls, per-call success checks, and loop control; token range checks and summation occur after timing. Individual calls were not timed separately.",
+        "Forward uses one small synthetic fixture (vocab=128, embed=128, context=64, ff=256), a 12-token input and a single runtime/compiler configuration.",
+        "Load timing includes file read, SHA-256 verification, float32-to-float64 conversion, and allocation, but not process startup or Aiwnios boot.",
+        "No original TempleOS performance, production-scale model performance, memory peak, or concurrent load was measured."
+      ],
+      "promotion_decision": "Bounded fixture profiling passes; do not promote a performance claim for original TempleOS, production models, or model quality.",
+      "reports": [
+        "experiments/m2-inference-microbenchmark-20261128/README.md",
+        "experiments/m2-inference-microbenchmark-20261128/report.json",
+        "experiments/m2-inference-microbenchmark-20261128/run-1.log",
+        "experiments/m2-inference-microbenchmark-20261128/run-2.log",
+        "experiments/m2-inference-microbenchmark-20261128/run-3.log"
+      ]
+    },
+    {
+      "id": "TERI-M0-TEMPLEOS-HELLOWORLD-RETEST-20261128",
+      "question": "Can a harmless HolyC HelloWorld file be saved, compiled, and run inside the original TempleOS 5.03 live-CD guest?",
+      "status": "partial_shell_evaluation_file_compile_failed",
+      "runtime": "Original TempleOS 5.03 under QEMU 11.1.3 TCG; -snapshot; -net none",
+      "dataset_version": "not applicable; harmless inline source only",
+      "training_configuration": "no training or model inference",
+      "execution_command": "See templeos/runs/original-templeos-helloworld-retest-20261128T050150-938a90/command.txt",
+      "experimental_results": {
+        "quote_key_mapping": "HMP shift-apostrophe entered a double quote",
+        "editor_accepted_source": "Print(\"Hello, World!\");",
+        "file_save_compile_run": "failed with Drv:RedSeaAllocClus on the live-CD path",
+        "direct_shell_evaluation": "returned to shell; screenshot shows greeting prefix, remainder obscured by menu overlay",
+        "qemu_shutdown": "clean HMP quit"
+      },
+      "limitations": [
+        "No file-based compile or execution passed.",
+        "The direct shell capture is partial and does not qualify the full output string.",
+        "No TERI model file, loader, runtime, or inference was attempted.",
+        "No original TempleOS model compatibility or performance claim is supported."
+      ],
+      "promotion_decision": "No compatibility gate passed for file-based HolyC execution; next attempt requires a disposable writable guest disk.",
+      "reports": [
+        "templeos/runs/original-templeos-helloworld-retest-20261128T050150-938a90/RESULT.md",
+        "templeos/runs/original-templeos-helloworld-retest-20261128T050150-938a90/command.txt",
+        "templeos/runs/original-templeos-helloworld-retest-20261128T050150-938a90/keystrokes.txt",
+        "templeos/runs/original-templeos-helloworld-retest-20261128T050150-938a90/result.png"
+      ]
+    },
+    {
+      "id": "TERI-M1-TEMPLELM-CHAT-APP-SMOKE-20261128",
+      "question": "Can a bounded HolyC prompt/chat prototype compose the TERIModel v1 loader, tokenizer, generator, explicit exit, and generation controls?",
+      "status": "synthetic_reply_smoke_passed_under_aiwnios_interactive_ui_unverified",
+      "architecture": "architecture code 1: single-layer, single-head decoder transformer",
+      "parameters": 172544,
+      "model_dimensions": {
+        "vocabulary": 128,
+        "embedding": 128,
+        "context": 64,
+        "feed_forward": 256
+      },
+      "dataset_version": "no training; existing verified FP32 baseline fixture",
+      "tokenizer_version": "code 1: ASCII-128 identity, non-ASCII bytes map to ?",
+      "training_configuration": "inference-only UI prototype; six-token synthetic prompt",
+      "hardware": "Windows x64 CPU under canonical Aiwnios build; original TempleOS not tested",
+      "execution_command": "python experiments\\m1-templelm-chat-smoke-20261128\\run_smoke.py",
+      "starting_checkpoint": "not applicable; inference-only smoke fixture",
+      "resulting_checkpoint": null,
+      "artifact_hashes": {
+        "fixture_sha256": "66380B5E8EBF28134A3D18D602EB029F5E9FFFBA47872C6E8F8EE6FE8AFF4CE6",
+        "app_sha256": "473E739D0437F199E4BF76DA7A79CCE4FAF40B31F50257C2739D88EDD4E5041"
+      },
+      "experimental_results": {
+        "exit_code": 0,
+        "pass_marker": "APP_SMOKE_PASS",
+        "synthetic_prompt_function": "passed",
+        "bounded_context_rejection": "passed",
+        "explicit_exit_recognition": "passed",
+        "generated_bytes": 6
+      },
+      "limitations": [
+        "GetStr and numeric settings dialogs were compiled but not manually driven.",
+        "Only shared reply/bounds/exit functions were exercised with synthetic input.",
+        "Baseline output quality remains poor and whitespace-heavy.",
+        "Aiwnios does not establish original TempleOS compatibility."
+      ],
+      "promotion_decision": "Prompt/chat source prototype passes bounded Aiwnios function smoke; do not claim an interactive or original TempleOS app qualification.",
+      "reports": [
+        "templeos/apps/TempleLM.HC",
+        "experiments/m1-templelm-chat-smoke-20261128/README.md",
+        "experiments/m1-templelm-chat-smoke-20261128/report.json",
+        "experiments/m1-templelm-chat-smoke-20261128/aiwnios-run.log"
+      ]
+    },
+    {
+      "id": "TERI-M2-CORPUS-CROSS-SPLIT-NEARDUP-SCREEN-20261128",
+      "question": "Are any whole-file raw-byte similarities or exact duplicates present across the historical 508-file train and 50-file held-out split?",
+      "status": "bounded_exhaustive_cross_split_screen_complete",
+      "dataset_version": "historical TERRY v0.0.3 Aiwnios archive; archive upstream revision not recorded",
+      "method": "normalized Indel similarity on raw bytes, threshold 0.80 inclusive; exhaustive train-to-held-out pairs",
+      "experimental_results": {
+        "manifest_files_hash_size_verified": 558,
+        "train_files": 508,
+        "heldout_files": 50,
+        "cross_split_pairs_scored": 25400,
+        "exact_cross_split_hash_duplicates": 0,
+        "pairs_at_or_above_0_80": 4,
+        "candidate_template": "all four are short Load.HC wrappers against held-out Apps/Logic/Load.HC",
+        "independent_levenshtein_similarity_range": [
+          0.81690141,
+          0.85294118
+        ],
+        "independent_16_byte_shingle_jaccard_range": [
+          0.15957447,
+          0.16666667
+        ]
+      },
+      "limitations": [
+        "Whole-file similarity only; can miss copied fragments and within-split pairs.",
+        "Thresholded byte similarity does not establish semantic leakage.",
+        "The historical held-out split was repeatedly used and is not an untouched final test set.",
+        "This does not establish licensing or corpus rights."
+      ],
+      "promotion_decision": "No exact split duplicates found; retain the four wrapper pairs as documented candidates. The historical split remains unsuitable as untouched final evaluation.",
+      "reports": [
+        "research/corpus_near_duplicate_scan_2026-11-28/report.md",
+        "research/corpus_near_duplicate_scan_2026-11-28/scan.py",
+        "research/corpus_near_duplicate_scan_2026-11-28/high_similarity_pairs.csv"
+      ]
+    },
+    {
+      "id": "TERI-M0-TEMPLEOS-WRITABLE-DISK-PROBE-20261128",
+      "question": "Can original TempleOS 5.03 identify a disposable writable QEMU disk sufficiently to save and compile a harmless HolyC file?",
+      "status": "bounded_probe_stopped_before_partition_or_format",
+      "runtime": "Original TempleOS 5.03 under QEMU 11.1.3 TCG, -snapshot, -net none",
+      "execution_command": "See templeos/runs/original-templeos-writable-disk-20261128T052216-f6c2a1/command.txt",
+      "experimental_results": {
+        "qemu_info_block": "disposable image mapped as ide0-hd0; original ISO mapped as read-only ide1-cd0",
+        "guest_state": "Mount Drives screen appeared; selecting C returned to shell without clear ATA device/port prompt",
+        "disk_bytes": 134217728,
+        "pre_post_sha256": "254BCC3FC4F27172636DF4BF32DE9F107F620D559B20D760197E452B97453917",
+        "format_or_file_write": "none",
+        "qemu_shutdown": "clean"
+      },
+      "limitations": [
+        "No partitioning, formatting, file transfer, compile/run, model load, or inference occurred.",
+        "The guest-side ATA discovery or prompt behavior remains unresolved."
+      ],
+      "promotion_decision": "No native execution gate passed. Preserve disk unchanged and inspect drive discovery before another bounded attempt.",
+      "reports": [
+        "templeos/runs/original-templeos-writable-disk-20261128T052216-f6c2a1/REPORT.md",
+        "templeos/runs/original-templeos-writable-disk-20261128T052216-f6c2a1/hmp-device.txt",
+        "templeos/runs/original-templeos-writable-disk-20261128T052216-f6c2a1/end-state.png"
+      ]
+    },
+    {
+      "id": "TERI-M0-TEMPLEOS-WRITABLE-DISK-RETRY-20261128T054137",
+      "question": "Can original TempleOS 5.03 identify and format a disposable QEMU disk sufficiently to save and compile a harmless HolyC file?",
+      "status": "device_and_partition_confirmed_format_completion_unverified",
+      "runtime": "Original TempleOS 5.03 under QEMU 11.1.3 TCG, 768 MiB RAM, one CPU, -snapshot, -net none",
+      "dataset_version": "not applicable; no training",
+      "training_configuration": "no training or model inference",
+      "execution_command": "See templeos/runs/original-templeos-writable-disk-20261128T054137-c81b7e/command.txt",
+      "artifact_hashes": {
+        "report_sha256": "5CB4CF061948C8D752B3A968E74E1B808A49E1DBD1629D24D4EC673D9BE736BE",
+        "command_sha256": "CE39A007025C26F442EF54B4F84D453DE7D872265A5BA6DF2F53B2DEFD0A8D93",
+        "partition_plan_capture_sha256": "423C40DC9853176FA5479956E74BF2AB99E5E07AE882021911A5BF996CC1A0FC",
+        "post_confirmation_capture_sha256": "CB00EC8CE4303FD0B156B1983140D0F4FFA1D80FAF7637ED792D639DEA083194",
+        "pre_run_disk_record_sha256": "CD0A53C4FAB0898750129CAD42464E6CFA75205F03442464448713D26D71875E",
+        "base_disk_sha256": "254BCC3FC4F27172636DF4BF32DE9F107F620D559B20D760197E452B97453917",
+        "shutdown_record_sha256": "FDC2A101A626D4484A0B75171D9E2B999162A8E19B1FCD5E5F6D5E5334858C7F"
+      },
+      "experimental_results": {
+        "qemu_info_block": "new disposable image identified as the sole ATA hard disk at ide0-hd0; original ISO remained on separate read-only ide1-cd0",
+        "ata_probe": "dev 1 Hard Drive ATA, Primary IDE Base0 0x01F0, Base1 0x03F6, Unit 0; dev 2 was the ATAPI CD/DVD",
+        "partition_plan": "single C: Primary partition, 0x0003EC10 blocks; confirmation accepted for this disposable disk only",
+        "format_and_mount": "format was initiated after confirmation, but the display changed to an unclear task/status pane; completion and mount were not verified",
+        "editor_and_compile": "Ed(\"C:/HelloWorld.HC\"); keys were staged but not submitted; no file saved and no compile/run attempted",
+        "disk_base": "134217728 bytes; pre/post base SHA-256 identical; snapshot overlay means this does not establish whether guest writes occurred",
+        "qemu_shutdown": "clean HMP quit; QEMU process and monitor port exited"
+      },
+      "resource_consumption": "One local QEMU TCG instance with 768 MiB guest RAM; no training, paid compute, or network access.",
+      "limitations": [
+        "Successful RedSea format and drive mount remain unverified.",
+        "No file transfer, HolyC compile/run, model load, or inference occurred.",
+        "Snapshot-mode base-image hash cannot establish the state of the temporary overlay."
+      ],
+      "promotion_decision": "No original TempleOS file-execution compatibility gate passed. Preserve this bounded evidence; continue with a redesigned guest-state check before another destructive confirmation.",
+      "reports": [
+        "templeos/runs/original-templeos-writable-disk-20261128T054137-c81b7e/REPORT.md",
+        "templeos/runs/original-templeos-writable-disk-20261128T054137-c81b7e/command.txt",
+        "templeos/runs/original-templeos-writable-disk-20261128T054137-c81b7e/hmp-device-1.txt",
+        "templeos/runs/original-templeos-writable-disk-20261128T054137-c81b7e/hmp-partition-plan.txt",
+        "templeos/runs/original-templeos-writable-disk-20261128T054137-c81b7e/hmp-format-completion.txt",
+        "templeos/runs/original-templeos-writable-disk-20261128T054137-c81b7e/hmp-ed-command-typed.txt",
+        "templeos/runs/original-templeos-writable-disk-20261128T054137-c81b7e/shutdown.txt"
+      ]
+    },
+    {
+      "id": "TERI-M0-TEMPLEOS-READONLY-ISO-TRANSFER-20261128T060641",
+      "question": "Can original TempleOS 5.03 read a harmless HolyC source from a separately attached read-only ISO9660 ATAPI CD?",
+      "status": "atapi_mount_succeeded_iso_directory_init_exception_custom_minimal_image",
+      "runtime": "Original TempleOS 5.03 under QEMU 11.1.3 TCG, 768 MiB RAM, one CPU, -snapshot, -net none",
+      "dataset_version": "not applicable; harmless 25-byte source only",
+      "training_configuration": "no training or model inference",
+      "execution_command": "See templeos/runs/original-templeos-readonly-iso-20261128T060641-4e81d2/command.txt",
+      "artifact_hashes": {
+        "report_sha256": "89E20C1542C3DF216DB30A1DFD72D057E8BC9CEC9D8303C0F72BADA7D5201E83",
+        "builder_sha256": "98883B203453A5EB4AAE8D3DB0024D956544D686707D5117C3604120CF704414",
+        "source_sha256": "19DE815AD440C4521E7016127415BA6E248EA0726B9C4352D0A9895603163796",
+        "iso_sha256": "336485F73A56431D6FBAFD2D12AC13CE20C3F3116F2F0186D5CA7E3DA25CFE79",
+        "command_sha256": "93912A0D237C29F67EA499EC58E9215B8771453AF581A067C026D3E1ADB22F04",
+        "device_map_sha256": "FF8B6D0ACF3F8513577DF96E23FAA2BFCC515372DDEF671F9FFA251CA4994761",
+        "mount_transcript_sha256": "AC865BF2F77ECC79567EC19EEF4E3575FFA433633AE9C48152AD29D857534118",
+        "exception_transcript_sha256": "6DCF945350901499A1ED43C971C02F0B672CE54112CE813FBC93847B21CC857B",
+        "exception_capture_sha256": "F563A4B04FB6AF75FCABDAFCAEA688A624DAB2BFED3D1148CAB33F74193748B9",
+        "shutdown_sha256": "EA46BCCB4162C61C5C37389CA0B00CEC9D653D0FD2A107B4784BAF3B5244D2A1"
+      },
+      "experimental_results": {
+        "host_iso_validation": "minimal 22-sector ISO9660 image; Level 1 HELLO.HC;1 root entry, extent and source payload validated by builder assertions",
+        "qemu_info_block": "original ISO ide1-cd0 and generated transfer image ide1-cd1; both readonly",
+        "guest_mount": "Mount; probed ATARep; selected dev 2 and mounted as U ISO9660 ATAPI; original boot CD remained T",
+        "guest_file_listing": "Dir(\"u:/\"); raised Except:Drv:ISOInit...; no listing or file read verified",
+        "source_execution": "not attempted because file presence/readability failed; no file saved or compiled",
+        "original_iso_sha256": "3C68CA395D0B64F779F1FFA330E2685798B17862E3C36AE4E349537FD676B40B",
+        "qemu_shutdown": "clean HMP quit; process and monitor port exited"
+      },
+      "resource_consumption": "One local QEMU TCG instance with 768 MiB guest RAM; no training, network access, or paid compute.",
+      "limitations": [
+        "The handmade minimal ISO may not satisfy all requirements of the TempleOS ISO reader.",
+        "The exception cause is unresolved and does not establish a general ATAPI limitation.",
+        "No source file presence/read, HolyC compile/run, model load, or inference was demonstrated."
+      ],
+      "promotion_decision": "No native execution gate passed. Repeat with a Windows IMAPI2-generated ISO, verify its host-side contents, and only attempt guest source execution if TempleOS lists the file.",
+      "reports": [
+        "templeos/runs/original-templeos-readonly-iso-20261128T060641-4e81d2/REPORT.md",
+        "templeos/runs/original-templeos-readonly-iso-20261128T060641-4e81d2/build_iso9660.py",
+        "templeos/runs/original-templeos-readonly-iso-20261128T060641-4e81d2/command.txt",
+        "templeos/runs/original-templeos-readonly-iso-20261128T060641-4e81d2/hmp-blocks.txt",
+        "templeos/runs/original-templeos-readonly-iso-20261128T060641-4e81d2/hmp-atapi-mounted.txt",
+        "templeos/runs/original-templeos-readonly-iso-20261128T060641-4e81d2/hmp-dir-result.txt",
+        "templeos/runs/original-templeos-readonly-iso-20261128T060641-4e81d2/dir-result-zoom.png",
+        "templeos/runs/original-templeos-readonly-iso-20261128T060641-4e81d2/shutdown-and-hashes.txt"
+      ]
+    },
+    {
+      "id": "TERI-M0-TEMPLEOS-IMAPI2-ISO-TRANSFER-20261128T062114",
+      "question": "Does a standards-generated ISO9660 Level 1 image resolve the original TempleOS ATAPI read failure?",
+      "status": "host_iso_readback_passed_guest_iso_init_exception_svd_missing_likely",
+      "runtime": "Original TempleOS 5.03 under QEMU 11.1.3 TCG, 768 MiB RAM, one CPU, -snapshot, -net none",
+      "dataset_version": "not applicable; harmless 25-byte source only",
+      "training_configuration": "no training or model inference",
+      "execution_command": "See templeos/runs/original-templeos-imapi2fs-20261128T062114-a09d37/command.txt",
+      "artifact_hashes": {
+        "report_sha256": "66F154D20F800CF0C50C5081BFC51544EE0DE644CF9F81322DC6CF547AB37494",
+        "builder_sha256": "18B9234E0688FDE8A3128F2A95458C0BFB42149DE583BA9178FBB6E58D715EC7",
+        "builder_command_sha256": "63431E9E0528664FED7190CB3A6DB1592D6E4B713EFC1131AC209014FC5BCED3",
+        "host_validation_log_sha256": "1B754A6CF0D8B2192EAA42166AF28D4E2CE349115CF3295EC50E4F64885A105C",
+        "source_sha256": "19DE815AD440C4521E7016127415BA6E248EA0726B9C4352D0A9895603163796",
+        "iso_sha256": "3046E85F851BCD80E7FCB4CB492A449C8643C3ED921614F43B3F2127DECD34EE",
+        "qemu_command_sha256": "DB1E0C030FD8D8AB4567D9C02ABCBE39D7436E0AD95BB91F33DF9063CFF126AB",
+        "device_map_sha256": "5D43127A97F5B416E29A20A9B97154C44DCCA440D2AE410D0F53F0027FAA5257",
+        "guest_steps_sha256": "5BE02C23CCFEA17B6E101E6421EF5067654AD323E8B4590A1042ACF455915E9B",
+        "dir_exception_sha256": "BE22BD72E71571AC49C3221B6410A9562196E392ABB7AABE06218788B0248F07",
+        "shutdown_sha256": "F01F1AD96E3AD908FE824775AF84BF0ED401DB5554A782155D3A05FA6772616F"
+      },
+      "experimental_results": {
+        "iso_builder": "Windows IMAPI2FS, ISO9660 Level 1, one session, start block 0",
+        "host_validation": "Windows read-only CDFS mount listed HELLO.HC as 25 bytes; payload readback matched source byte-for-byte; image dismounted",
+        "qemu_info_block": "original ISO readonly as ide1-cd0; generated ISO readonly as ide1-cd1",
+        "guest_mount": "Mount; identified secondary ATAPI dev 2; registered as U ISO9660 ATAPI",
+        "guest_listing": "Dir(\"U:/\"); raised Except:Drv:ISOInit+0x027A with DskCacheInvalidate, BlkDevInit, and DskChg frames",
+        "source_code_diagnosis": "pinned V5.03 DskCDDVD.HC ISOInit has no primary-descriptor case, sets root_clus from supplementary descriptor type 2, and throws on terminator before one; ISO-only image had no supplementary descriptor",
+        "source_execution": "not attempted; guest did not list/read source",
+        "original_iso_sha256": "3C68CA395D0B64F779F1FFA330E2685798B17862E3C36AE4E349537FD676B40B",
+        "qemu_shutdown": "clean HMP quit"
+      },
+      "resource_consumption": "One local QEMU TCG instance with 768 MiB guest RAM; no training, paid compute, or network access.",
+      "limitations": [
+        "No guest file listing or source read passed.",
+        "No HolyC include, compile, or execution was attempted.",
+        "The source-code explanation predicts the ISO-only failure but Joliet supplementary descriptor compatibility remains to be tested."
+      ],
+      "promotion_decision": "No native execution gate passed. Test an IMAPI2 ISO9660+Joliet image; only continue to source execution if the guest lists and reads HELLO.HC.",
+      "reports": [
+        "templeos/runs/original-templeos-imapi2fs-20261128T062114-a09d37/REPORT.md",
+        "templeos/runs/original-templeos-imapi2fs-20261128T062114-a09d37/build_and_validate_imapi2fs.ps1",
+        "templeos/runs/original-templeos-imapi2fs-20261128T062114-a09d37/imapi-build-and-validation.log",
+        "templeos/runs/original-templeos-imapi2fs-20261128T062114-a09d37/command.txt",
+        "templeos/runs/original-templeos-imapi2fs-20261128T062114-a09d37/hmp-blocks.txt",
+        "templeos/runs/original-templeos-imapi2fs-20261128T062114-a09d37/guest-steps.txt",
+        "templeos/runs/original-templeos-imapi2fs-20261128T062114-a09d37/dir-result-zoom.png",
+        "templeos/runs/original-templeos-imapi2fs-20261128T062114-a09d37/shutdown-and-hashes.txt"
+      ]
+    },
+    {
+      "id": "TERI-M0-TEMPLEOS-IMAPI2-JOLIET-TRANSFER-20261128T063024",
+      "question": "Does an ISO9660+Joliet image let original TempleOS list a root source file?",
+      "status": "host_readback_passed_guest_generic_dispatch_unsupported",
+      "runtime": "Original TempleOS V5.03 under QEMU 11.1.3 TCG, 768 MiB RAM, one CPU, -net none; both CD images read-only",
+      "execution_command": "See templeos/runs/original-templeos-imapi2fs-joliet-20261128T063024-fc20e1/command.txt",
+      "experimental_results": {
+        "host_validation": "Windows CDFS listed HELLO.HC as 25 bytes and returned exact source bytes",
+        "guest_mount": "Mounted secondary Joliet CD as U ISO9660 ATAPI",
+        "guest_listing": "Dir(\"U:/\") returned File System Not Supported; no guest file read"
+      },
+      "limitations": [
+        "No guest file listing or read passed.",
+        "No source include, compile, or execution was attempted."
+      ],
+      "promotion_decision": "No native file-read gate passed; investigate the generic ISO dispatcher.",
+      "reports": [
+        "templeos/runs/original-templeos-imapi2fs-joliet-20261128T063024-fc20e1/REPORT.md",
+        "templeos/runs/original-templeos-imapi2fs-joliet-20261128T063024-fc20e1/build_and_validate_imapi2fs_joliet.ps1",
+        "templeos/runs/original-templeos-imapi2fs-joliet-20261128T063024-fc20e1/imapi-build-and-validation.log",
+        "templeos/runs/original-templeos-imapi2fs-joliet-20261128T063024-fc20e1/command.txt",
+        "templeos/runs/original-templeos-imapi2fs-joliet-20261128T063024-fc20e1/guest-steps.txt",
+        "templeos/runs/original-templeos-imapi2fs-joliet-20261128T063024-fc20e1/dir-result-zoom.png"
+      ],
+      "artifact_hashes": {
+        "report_sha256": "C6C36C43481EDF1A3BAC00AF784BBBDA499ED3746372F87A4AA6613B63217EA3",
+        "iso_sha256": "5F14D4BA3358EE465949F5F900491F78AA28814B0344B12FFA24A57F40DE4675",
+        "source_sha256": "19DE815AD440C4521E7016127415BA6E248EA0726B9C4352D0A9895603163796"
+      },
+      "dataset_version": "not applicable; harmless 25-byte source only",
+      "training_configuration": "no training or model inference",
+      "resource_consumption": "One local QEMU TCG instance; no training, paid compute, or network access.",
+      "architecture": "not applicable; no model training or inference",
+      "parameters": null,
+      "tokenizer_version": "not applicable; no model inference",
+      "random_seeds": "not applicable; no stochastic training or sampling",
+      "starting_checkpoint": null,
+      "resulting_checkpoint": null,
+      "hardware": "Windows 11 x64 host; QEMU 11.1.3 TCG emulating x86_64, 768 MiB guest RAM, one vCPU"
+    },
+    {
+      "id": "TERI-M0-TEMPLEOS-ISO1-MOUNT-INPUT-ERROR-20261128T064208",
+      "question": "Can the mounted Joliet source be read by the pinned ISO1FileRead helper?",
+      "status": "command_entry_error_before_mount_or_read",
+      "runtime": "Original TempleOS V5.03 under QEMU 11.1.3 TCG, 768 MiB RAM, one CPU, -net none; original and Joliet CDs read-only",
+      "execution_command": "See templeos/runs/original-templeos-iso1file-readback-20261128T064208-e18b44/command.txt",
+      "experimental_results": {
+        "guest_command": "Lowercase mount; returned Undefined identifier at ; before mount selection",
+        "guest_read": "No ISO1FileRead call or file read occurred",
+        "shutdown": "Clean HMP quit; media hashes unchanged"
+      },
+      "limitations": [
+        "Command entry failed before the planned guest operation."
+      ],
+      "promotion_decision": "No read test occurred; retry only after correcting command capitalization.",
+      "reports": [
+        "templeos/runs/original-templeos-iso1file-readback-20261128T064208-e18b44/REPORT.md",
+        "templeos/runs/original-templeos-iso1file-readback-20261128T064208-e18b44/guest-actions.txt",
+        "templeos/runs/original-templeos-iso1file-readback-20261128T064208-e18b44/mount-error-zoom.png",
+        "templeos/runs/original-templeos-iso1file-readback-20261128T064208-e18b44/shutdown-and-hashes.txt"
+      ],
+      "artifact_hashes": {
+        "report_sha256": "CA86378BAD5B20A7D49D2D46D597CB158EA755BB7AD25EEDDFAAD6B5C3083777",
+        "iso_sha256": "5F14D4BA3358EE465949F5F900491F78AA28814B0344B12FFA24A57F40DE4675"
+      },
+      "dataset_version": "not applicable; harmless 25-byte source only",
+      "training_configuration": "no training or model inference",
+      "resource_consumption": "One local QEMU TCG instance; no training, paid compute, or network access.",
+      "architecture": "not applicable; no model training or inference",
+      "parameters": null,
+      "tokenizer_version": "not applicable; no model inference",
+      "random_seeds": "not applicable; no stochastic training or sampling",
+      "starting_checkpoint": null,
+      "resulting_checkpoint": null,
+      "hardware": "Windows 11 x64 host; QEMU 11.1.3 TCG emulating x86_64, 768 MiB guest RAM, one vCPU"
+    },
+    {
+      "id": "TERI-M0-TEMPLEOS-ISO1-HELPER-UNAVAILABLE-20261128T065050",
+      "question": "Does uppercase Mount followed by ISO1FileRead read the Joliet root file?",
+      "status": "guest_parser_rejected_unavailable_helper_symbol",
+      "runtime": "Original TempleOS V5.03 under QEMU 11.1.3 TCG, 768 MiB RAM, one CPU, -net none; original and Joliet CDs read-only",
+      "execution_command": "See templeos/runs/original-templeos-iso1file-readback-retry-20261128T065050-b62c91/command.txt",
+      "experimental_results": {
+        "guest_mount": "Mounted secondary Joliet CD as U ISO9660 ATAPI",
+        "guest_read": "ISO1FileRead expression produced Invalid val / Compiler Parse Error; no source bytes read",
+        "source_diagnosis": "Pinned MakeBlkDev.HC omits FileSysISO.HC; helper absent from stock session"
+      },
+      "limitations": [
+        "No source include or guest read passed."
+      ],
+      "promotion_decision": "No native file-read gate passed; stage and diagnose helper availability separately.",
+      "reports": [
+        "templeos/runs/original-templeos-iso1file-readback-retry-20261128T065050-b62c91/REPORT.md",
+        "templeos/runs/original-templeos-iso1file-readback-retry-20261128T065050-b62c91/guest-readback-command.txt",
+        "templeos/runs/original-templeos-iso1file-readback-retry-20261128T065050-b62c91/readback-error-zoom.png",
+        "templeos/runs/original-templeos-iso1file-readback-retry-20261128T065050-b62c91/shutdown-and-hashes.txt"
+      ],
+      "artifact_hashes": {
+        "report_sha256": "670C54F56182AA685C3967B2FE1D17DD31E71803FCF380449F423F321491D218",
+        "iso_sha256": "5F14D4BA3358EE465949F5F900491F78AA28814B0344B12FFA24A57F40DE4675",
+        "error_capture_sha256": "4C810AABFED0798118AF04E444034707C6AD8EB0775C5A66B84DF07AB256A9EF"
+      },
+      "dataset_version": "not applicable; harmless 25-byte source only",
+      "training_configuration": "no training or model inference",
+      "resource_consumption": "One local QEMU TCG instance; no training, paid compute, or network access.",
+      "architecture": "not applicable; no model training or inference",
+      "parameters": null,
+      "tokenizer_version": "not applicable; no model inference",
+      "random_seeds": "not applicable; no stochastic training or sampling",
+      "starting_checkpoint": null,
+      "resulting_checkpoint": null,
+      "hardware": "Windows 11 x64 host; QEMU 11.1.3 TCG emulating x86_64, 768 MiB guest RAM, one vCPU"
+    },
+    {
+      "id": "TERI-M0-TEMPLEOS-ISO1-SOURCE-PRESENCE-20261128T070322",
+      "question": "Is the omitted ISO helper source available on the TempleOS boot volume?",
+      "status": "helper_source_not_found_on_boot_volume",
+      "runtime": "Original TempleOS V5.03 under QEMU 11.1.3 TCG, 768 MiB RAM, one CPU, -net none; original boot CD read-only",
+      "execution_command": "See templeos/runs/original-templeos-inmemory-isofile-readback-20261128T070322-c71d3a/guest-source-presence-command.txt",
+      "experimental_results": {
+        "guest_result": "FileRead lookup for T:/Kernel/BlkDev/FileSysISO.HC returned File not found",
+        "read_scope": "No U-media read was attempted"
+      },
+      "limitations": [
+        "The source file was not available at the tested boot-volume path."
+      ],
+      "promotion_decision": "No guest source read passed; stage the pinned helper separately if needed.",
+      "reports": [
+        "templeos/runs/original-templeos-inmemory-isofile-readback-20261128T070322-c71d3a/REPORT.md",
+        "templeos/runs/original-templeos-inmemory-isofile-readback-20261128T070322-c71d3a/guest-source-presence-command.txt",
+        "templeos/runs/original-templeos-inmemory-isofile-readback-20261128T070322-c71d3a/source-presence-result-zoom.png",
+        "templeos/runs/original-templeos-inmemory-isofile-readback-20261128T070322-c71d3a/hashes-before.txt",
+        "templeos/runs/original-templeos-inmemory-isofile-readback-20261128T070322-c71d3a/hashes-after.txt"
+      ],
+      "artifact_hashes": {
+        "report_sha256": "866C714A7EE063E100EDBC8B9356B9EA8697642EE794128AD75510ACD09CC810",
+        "error_capture_sha256": "3416E5CB03E9893D0D27EFB21E9155374108EDD0917A1BE958A9C8D941B6868A"
+      },
+      "dataset_version": "not applicable; harmless 25-byte source only",
+      "training_configuration": "no training or model inference",
+      "resource_consumption": "One local QEMU TCG instance; no training, paid compute, or network access.",
+      "architecture": "not applicable; no model training or inference",
+      "parameters": null,
+      "tokenizer_version": "not applicable; no model inference",
+      "random_seeds": "not applicable; no stochastic training or sampling",
+      "starting_checkpoint": null,
+      "resulting_checkpoint": null,
+      "hardware": "Windows 11 x64 host; QEMU 11.1.3 TCG emulating x86_64, 768 MiB guest RAM, one vCPU"
+    },
+    {
+      "id": "TERI-M0-TEMPLEOS-FAT32-ISO-HELPER-INCLUDE-20261128T071709",
+      "question": "Can the pinned orphan ISO helper be included from a staged FAT32 image?",
+      "status": "include_failed_on_missing_private_iso_type",
+      "runtime": "Original TempleOS V5.03 under QEMU 11.1.3 TCG, 768 MiB RAM, one CPU, -net none; helper FAT32 raw base behind QCOW2 overlay; CDs read-only",
+      "execution_command": "See templeos/runs/original-templeos-fat32-helper-readback-20261128T071709-9bd174/command.txt",
+      "experimental_results": {
+        "guest_mount": "Helper partition mounted C; Joliet media mounted U",
+        "include": "Expecting type at CISO1Date; helper did not compile",
+        "guest_read": "No U-file read or source execution"
+      },
+      "limitations": [
+        "Pinned helper references private type declarations missing from headers checked.",
+        "No guest file read occurred."
+      ],
+      "promotion_decision": "No guest read gate passed; audit the missing types and ClusBlkRead dispatch.",
+      "reports": [
+        "templeos/runs/original-templeos-fat32-helper-readback-20261128T071709-9bd174/REPORT.md",
+        "templeos/runs/original-templeos-fat32-helper-readback-20261128T071709-9bd174/fat32-independent-validation.json",
+        "templeos/runs/original-templeos-fat32-helper-readback-20261128T071709-9bd174/include-result-zoom.png",
+        "templeos/runs/original-templeos-fat32-helper-readback-20261128T071709-9bd174/hashes-before-qemu.txt",
+        "templeos/runs/original-templeos-fat32-helper-readback-20261128T071709-9bd174/hashes-after-qemu-attempts.txt"
+      ],
+      "artifact_hashes": {
+        "report_sha256": "774885BB5C5C4E04CD842425073A5162AF18C3AC8E629B5966C835EE6FCE282C",
+        "helper_source_sha256": "B3BBC53EDAB277F779769A051BCA12439E7E7080D5915FA05551436DE666853E",
+        "raw_helper_sha256": "589424E5D0C1A6EAA6CCC16367DB99DD2B9190CF2DDA30C155D1F00B478EB6A4",
+        "error_capture_sha256": "23055654C875A2496B9226CA74BF42623F18BC3EA8920DD3F36A62170D0B7F77"
+      },
+      "dataset_version": "not applicable; harmless 25-byte source only",
+      "training_configuration": "no training or model inference",
+      "resource_consumption": "One local QEMU TCG instance; no training, paid compute, or network access.",
+      "architecture": "not applicable; no model training or inference",
+      "parameters": null,
+      "tokenizer_version": "not applicable; no model inference",
+      "random_seeds": "not applicable; no stochastic training or sampling",
+      "starting_checkpoint": null,
+      "resulting_checkpoint": null,
+      "hardware": "Windows 11 x64 host; QEMU 11.1.3 TCG emulating x86_64, 768 MiB guest RAM, one vCPU"
+    },
+    {
+      "id": "TERI-M0-TEMPLEOS-ISO1-PRIVATE-TYPE-AUDIT-20261128T073344",
+      "question": "Do pinned headers define the private types used by the orphan ISO1 reader?",
+      "status": "source_audit_types_absent_helper_read_path_incomplete",
+      "runtime": "Source-only audit of pinned TempleOS V5.03 commit c26482bb6ad3f80106d28504ec5db3c6a360732c; no QEMU",
+      "execution_command": "See templeos/runs/original-templeos-isowrapper-fat32-readback-20261128T073344-7e42ad/run-info.txt",
+      "experimental_results": {
+        "headers": "Checked KernelA.HH, KernelB.HH, KernelC.HH; CISO1Date, CISO1DirEntry, ISO1_BASE_YEAR absent",
+        "cluster_read": "Pinned DskClus.HC ClusBlkRead handles RedSea and FAT32, not ISO",
+        "guest_execution": "No QEMU run or guest I/O"
+      },
+      "limitations": [
+        "Source inspection does not test guest behavior."
+      ],
+      "promotion_decision": "Do not invent layouts; investigate raw BlkRead or another source-supported route.",
+      "reports": [
+        "templeos/runs/original-templeos-isowrapper-fat32-readback-20261128T073344-7e42ad/REPORT.md",
+        "templeos/runs/original-templeos-isowrapper-fat32-readback-20261128T073344-7e42ad/source-type-search.txt",
+        "templeos/runs/original-templeos-isowrapper-fat32-readback-20261128T073344-7e42ad/kernel-header-fetch.txt"
+      ],
+      "artifact_hashes": {
+        "report_sha256": "462E3F58CB8F7053EE0310EA93A3E82242F932840AA01047153EBAC42F0F7EFE",
+        "type_search_sha256": "A0DE9F4EF40453E899A4974656ED8EFA1E7850A75DBE5C47BDB45244A610C966",
+        "kernel_header_sha256": "1B4B6D8B6AEEAEDFD2B11536B84557D9D2EFC05FF38200020CD7A4A94DCD7D41"
+      },
+      "dataset_version": "not applicable; harmless 25-byte source only",
+      "training_configuration": "no training or model inference",
+      "resource_consumption": "One local QEMU TCG instance; no training, paid compute, or network access.",
+      "architecture": "not applicable; no model training or inference",
+      "parameters": null,
+      "tokenizer_version": "not applicable; no model inference",
+      "random_seeds": "not applicable; no stochastic training or sampling",
+      "starting_checkpoint": null,
+      "resulting_checkpoint": null,
+      "hardware": "Windows 11 x64; source-only audit, no QEMU guest"
+    },
+    {
+      "id": "TERI-M0-TEMPLEOS-JOLIET-RAW-BLKREAD-PROBE-20261128T074146",
+      "question": "Can a custom RAM-only BlkRead probe read the host-validated Joliet directory and file?",
+      "status": "host_parse_passed_guest_include_input_error_no_raw_read",
+      "runtime": "Original TempleOS V5.03 under QEMU 11.1.3 TCG, 768 MiB RAM, one CPU, -net none; original/Joliet CDs read-only, helper raw base behind QCOW2 overlay",
+      "execution_command": "See templeos/runs/original-templeos-blkread-joliet-probe-20261128T074146-e70db2/evidence/qemu-command.txt",
+      "experimental_results": {
+        "host_parse": "SVD sector 17; root extent 24/122 bytes; HELLO.HC;1 extent 25/25 bytes; expected FNV64 30222AA5770EABEE",
+        "guest": "Stray trailing C on include; IsoProbe undefined; no BlkRead or guest payload read"
+      },
+      "limitations": [
+        "Host parse success does not prove guest access.",
+        "No guest read, compile, or execution of the HELLO payload."
+      ],
+      "promotion_decision": "No raw-read or native filesystem gate passed.",
+      "reports": [
+        "templeos/runs/original-templeos-blkread-joliet-probe-20261128T074146-e70db2/REPORT.md",
+        "templeos/runs/original-templeos-blkread-joliet-probe-20261128T074146-e70db2/evidence/host-joliet-parse.json",
+        "templeos/runs/original-templeos-blkread-joliet-probe-20261128T074146-e70db2/ISOProbe.HC",
+        "templeos/runs/original-templeos-blkread-joliet-probe-20261128T074146-e70db2/evidence/input-hashes-before.txt",
+        "templeos/runs/original-templeos-blkread-joliet-probe-20261128T074146-e70db2/evidence/input-hashes-after.txt"
+      ],
+      "artifact_hashes": {
+        "report_sha256": "BE914CE9A398A58D8D319CAD86DDB8F1BCA32F1F6CEB6482EA7228648BD45267",
+        "parser_sha256": "80FE971CBE298CBBE62894CA0FDF1FFC6DA8075771911F8D9043B86752C352D8",
+        "host_parse_sha256": "AA41FBE942337A4B512CF5B1C4B5C0E34B7530EDAA9324C6FFFBD71F2B81C9BA",
+        "probe_sha256": "17AD6F40ADA591E84D76CEB71B00549521A8B94FA9BBBDFB4694C1D9080BE7A2",
+        "joliet_iso_sha256": "5F14D4BA3358EE465949F5F900491F78AA28814B0344B12FFA24A57F40DE4675",
+        "fat32_raw_sha256": "7D9407DB8FEDF1A4518568663DF2C9A49EC01F6133748543D9D1C78B12FA4695",
+        "error_capture_sha256": "FEFD23BA5A4F1C8C0725CD411C4E118E39A5B5C30D61A48F1C43D4D2B4BEB6E7"
+      },
+      "dataset_version": "not applicable; harmless 25-byte source only",
+      "training_configuration": "no training or model inference",
+      "resource_consumption": "One local QEMU TCG instance; no training, paid compute, or network access.",
+      "architecture": "not applicable; no model training or inference",
+      "parameters": null,
+      "tokenizer_version": "not applicable; no model inference",
+      "random_seeds": "not applicable; no stochastic training or sampling",
+      "starting_checkpoint": null,
+      "resulting_checkpoint": null,
+      "hardware": "Windows 11 x64 host; QEMU 11.1.3 TCG emulating x86_64, 768 MiB guest RAM, one vCPU"
+    },
+    {
+      "id": "TERI-M0-TEMPLEOS-JOLIET-RAW-BLKREAD-RETRY-20261128T075511",
+      "question": "Does a clean interactive include expose IsoProbe for a one-time Joliet raw read?",
+      "status": "host_parse_passed_clean_include_probe_symbol_undefined_no_raw_read",
+      "runtime": "Original TempleOS V5.03 under QEMU 11.1.3 TCG, 768 MiB RAM, one CPU, -net none; original/Joliet CDs read-only, fresh QCOW2 overlay on unchanged helper base",
+      "execution_command": "See templeos/runs/original-templeos-blkread-joliet-retry-20261128T075511-a74857/evidence/qemu-command.txt",
+      "experimental_results": {
+        "include": "Exact include without trailing character returned to prompt; no visible compiler error",
+        "guest": "IsoProbe remained undefined; no BlkRead or payload readback",
+        "shutdown": "Clean HMP quit; inputs and backing hashes unchanged"
+      },
+      "limitations": [
+        "No guest read or model execution."
+      ],
+      "promotion_decision": "No raw-read gate passed; inspect compiler/file-loading semantics before any next attempt.",
+      "reports": [
+        "templeos/runs/original-templeos-blkread-joliet-retry-20261128T075511-a74857/REPORT.md",
+        "templeos/runs/original-templeos-blkread-joliet-retry-20261128T075511-a74857/ISOPROBE.HC",
+        "templeos/runs/original-templeos-blkread-joliet-retry-20261128T075511-a74857/evidence/include-result.png",
+        "templeos/runs/original-templeos-blkread-joliet-retry-20261128T075511-a74857/evidence/probe-result-zoom.png",
+        "templeos/runs/original-templeos-blkread-joliet-retry-20261128T075511-a74857/evidence/input-hashes-before.txt",
+        "templeos/runs/original-templeos-blkread-joliet-retry-20261128T075511-a74857/evidence/input-hashes-after.txt"
+      ],
+      "artifact_hashes": {
+        "report_sha256": "A019D6A6DDB3B99F87DFA421EB5F6D56468045AFB5AEB7145E5F5379E2E78613",
+        "probe_sha256": "17AD6F40ADA591E84D76CEB71B00549521A8B94FA9BBBDFB4694C1D9080BE7A2",
+        "joliet_iso_sha256": "5F14D4BA3358EE465949F5F900491F78AA28814B0344B12FFA24A57F40DE4675",
+        "error_capture_sha256": "7BE74E5DB5CCFE658ED52F5D212BC2FA9036FDDB4C5D7CB8C4E9CED41E04FFED"
+      },
+      "dataset_version": "not applicable; harmless 25-byte source only",
+      "training_configuration": "no training or model inference",
+      "resource_consumption": "One local QEMU TCG instance; no training, paid compute, or network access.",
+      "architecture": "not applicable; no model training or inference",
+      "parameters": null,
+      "tokenizer_version": "not applicable; no model inference",
+      "random_seeds": "not applicable; no stochastic training or sampling",
+      "starting_checkpoint": null,
+      "resulting_checkpoint": null,
+      "hardware": "Windows 11 x64 host; QEMU 11.1.3 TCG emulating x86_64, 768 MiB guest RAM, one vCPU"
+    },
+    {
+      "id": "TERI-M0-TEMPLEOS-JOLIET-RAW-BLKREAD-FINAL-20261128T080420",
+      "question": "Does a semicolon-terminated interactive include expose IsoProbe for a one-time Joliet raw read?",
+      "status": "host_parse_passed_canonical_include_probe_symbol_undefined_no_raw_read",
+      "runtime": "Original TempleOS V5.03 under QEMU 11.1.3 TCG, 768 MiB RAM, one CPU, -net none; original/Joliet CDs read-only, fresh QCOW2 overlay on unchanged helper base",
+      "execution_command": "See templeos/runs/original-templeos-blkread-joliet-final-20261128T080420-cfb29d/evidence/qemu-command.txt",
+      "experimental_results": {
+        "include": "Semicolon-terminated include matching pinned ExeFile expansion returned cleanly",
+        "guest": "IsoProbe remained undefined; no BlkRead or payload readback",
+        "shutdown": "Clean HMP quit; inputs and backing hashes unchanged"
+      },
+      "limitations": [
+        "No guest read or model execution.",
+        "The exact reason for function nonavailability remains under source-level investigation."
+      ],
+      "promotion_decision": "No raw-read gate passed; audit interactive compiler and symbol visibility before another guest attempt.",
+      "reports": [
+        "templeos/runs/original-templeos-blkread-joliet-final-20261128T080420-cfb29d/REPORT.md",
+        "templeos/runs/original-templeos-blkread-joliet-final-20261128T080420-cfb29d/ISOPROBE.HC",
+        "templeos/runs/original-templeos-blkread-joliet-final-20261128T080420-cfb29d/evidence/include-result.png",
+        "templeos/runs/original-templeos-blkread-joliet-final-20261128T080420-cfb29d/evidence/probe-result-zoom.png",
+        "templeos/runs/original-templeos-blkread-joliet-final-20261128T080420-cfb29d/evidence/input-hashes-before.txt",
+        "templeos/runs/original-templeos-blkread-joliet-final-20261128T080420-cfb29d/evidence/input-hashes-after.txt"
+      ],
+      "artifact_hashes": {
+        "report_sha256": "601FC00D7E21E79C2B5D87431D2E7F9C4C6EB372FD3C49DBF5B459786F42FBED",
+        "probe_sha256": "17AD6F40ADA591E84D76CEB71B00549521A8B94FA9BBBDFB4694C1D9080BE7A2",
+        "joliet_iso_sha256": "5F14D4BA3358EE465949F5F900491F78AA28814B0344B12FFA24A57F40DE4675",
+        "error_capture_sha256": "5DA18E636228BCB6252A6D2393828AF59A3C06F957BD00FA076530784F0ADEED"
+      },
+      "dataset_version": "not applicable; harmless 25-byte source only",
+      "training_configuration": "no training or model inference",
+      "resource_consumption": "One local QEMU TCG instance; no training, paid compute, or network access.",
+      "architecture": "not applicable; no model training or inference",
+      "parameters": null,
+      "tokenizer_version": "not applicable; no model inference",
+      "random_seeds": "not applicable; no stochastic training or sampling",
+      "starting_checkpoint": null,
+      "resulting_checkpoint": null,
+      "hardware": "Windows 11 x64 host; QEMU 11.1.3 TCG emulating x86_64, 768 MiB guest RAM, one vCPU"
+    },
+    {
+      "id": "TERI-M0-TEMPLEOS-INCLUDE-RUNFILE-SOURCE-AUDIT-20261128T081617",
+      "question": "Why did a clean interactive include leave IsoProbe unavailable, and what invocation path is source-supported?",
+      "status": "pinned_source_audit_explains_candidate_failure_modes_guest_cause_unresolved",
+      "architecture": "not applicable; no model training or inference",
+      "parameters": null,
+      "dataset_version": "not applicable; source-only audit",
+      "tokenizer_version": "not applicable; no model inference",
+      "training_configuration": "no training or guest execution",
+      "random_seeds": "not applicable; no stochastic operation",
+      "hardware": "Windows 11 x64 host; source-only inspection, no QEMU",
+      "runtime": "Pinned TempleOS V5.03 source commit c26482bb6ad3f80106d28504ec5db3c6a360732c",
+      "execution_command": "Source review only; see templeos/research/interactive-compiler-include-audit-20261128T081617-1572df/report.md",
+      "starting_checkpoint": null,
+      "resulting_checkpoint": null,
+      "artifact_hashes": {
+        "report_sha256": "01D55BA036A6DFA3F3FF49080C1F2D127162DFBDB8938B0A500FE2672613523D",
+        "lex_source_sha256": "B130A7F3D9D3A99FDF46EE282F0A5BF5ECFC7A0767A324E4F46E9CCDCC7DA88C",
+        "file_read_source_sha256": "7673B8F8148C0E0789DE17BB9C272FDE8BCDF7C004780AB37C0A2AC17FB54607",
+        "compiler_main_sha256": "9E86387FAD9575217023C1F017D3857E022050E4530B58DC32A42D2D3CA50143",
+        "parser_statement_sha256": "385AD8D29BB304CAFE628273C0C8157E1EBE4F7A122FEEDA7B6EE263F32F55B4",
+        "task_loop_sha256": "AE707A0BFA193260B6AFD4043CBB09E10E1C8C792A3F2B105F125F7D113171BA"
+      },
+      "experimental_results": {
+        "include_path": "Lex uses FileRead and pushes its result into the include stream; a null/empty file can leave no function",
+        "compiler_error": "ExePutS catches Compiler and Break exceptions, so prompt return is not compilation proof",
+        "symbol_scope": "A successfully compiled same-task function should persist in the task hash table; public is not required by inspected path",
+        "invocation": "RunFile calls ExeFile then LastFun(argc,argv); candidate next path after a readback check",
+        "guest_result": "No QEMU run, guest file read, BlkRead, or probe execution in this audit"
+      },
+      "resource_consumption": "Read-only source inspection; no training, paid compute, network service, or QEMU.",
+      "limitations": [
+        "The audit cannot determine whether prior guest FileRead failed or a compiler exception was caught.",
+        "No runtime behavior was verified."
+      ],
+      "promotion_decision": "Perform a one-time helper size/prefix check, then use RunFile/LastFun only if the file matches; stop on any error.",
+      "reports": [
+        "templeos/research/interactive-compiler-include-audit-20261128T081617-1572df/report.md"
+      ]
+    },
+    {
+      "id": "TERI-M0-TEMPLEOS-RUNFILE-JOLIET-PROBE-20261128T132618Z",
+      "question": "Does a byte-verified helper invoked through RunFile read the host-validated Joliet root and harmless source payload?",
+      "status": "helper_readback_and_RunFile_passed_zero_CDrv_fields_searched_block0_no_payload",
+      "architecture": "not applicable; no model training or inference",
+      "parameters": null,
+      "dataset_version": "not applicable; Joliet ISO contains one harmless 25-byte source file",
+      "tokenizer_version": "not applicable; no model inference",
+      "starting_checkpoint": null,
+      "resulting_checkpoint": null,
+      "random_seeds": "not applicable; no stochastic training or sampling",
+      "hardware": "Windows 11 x64 host; QEMU 11.1.3 TCG emulating x86_64, 768 MiB guest RAM, one vCPU",
+      "runtime": "Original TempleOS V5.03 under QEMU 11.1.3 TCG, -net none; TempleOS/Joliet CDs read-only; FAT32 helper base behind fresh QCOW2 overlay",
+      "execution_command": "See templeos/runs/original-templeos-runfile-20261128T132618Z-5c29a2/evidence/qemu-command.txt and runfile-command.txt",
+      "experimental_results": {
+        "helper_readback": "Guest FileRead on C returned size 1524 and prefix U0 IsoProbe(), matching host source bytes",
+        "runfile": "The single RunFile(C:/ISOPROBE.HC) call compiled and entered the helper",
+        "guest_output": "ISO_PROBE_START root=0 spc=0; ISO_PROBE_FILE_NOT_FOUND",
+        "joliet_read": "Probe used CDrv.root_clus and CDrv.spc as inputs; both were zero, so it searched block offset 0 while the host-validated Joliet root extent is 24. No intended-root or payload verification.",
+        "shutdown_integrity": "HMP quit completed; QEMU PID 34320 absent; TempleOS ISO, Joliet ISO, helper source, and FAT32 backing SHA-256/size matched pre-run values"
+      },
+      "limitations": [
+        "Does not establish stock TempleOS Joliet filesystem support.",
+        "No guest/host payload comparison or model execution passed.",
+        "The cause of zero root metadata remains unresolved."
+      ],
+      "promotion_decision": "No Joliet guest-read gate passed; determine whether the secondary ATAPI drive had run ISOInit before proposing a distinct bounded experiment.",
+      "reports": [
+        "templeos/runs/original-templeos-runfile-20261128T132618Z-5c29a2/REPORT.md",
+        "templeos/runs/original-templeos-runfile-20261128T132618Z-5c29a2/ISOPROBE.HC",
+        "templeos/runs/original-templeos-runfile-20261128T132618Z-5c29a2/evidence/runfile-output-transcript.txt",
+        "templeos/runs/original-templeos-runfile-20261128T132618Z-5c29a2/evidence/input-hashes-before.txt",
+        "templeos/runs/original-templeos-runfile-20261128T132618Z-5c29a2/evidence/input-hashes-after.txt",
+        "templeos/runs/original-templeos-runfile-20261128T132618Z-5c29a2/evidence/host-joliet-parse.json"
+      ],
+      "artifact_hashes": {
+        "report_sha256": "403501440877F0139F0847195811A9C3A0BAF5374B3660039C94D9FE2D974BF1",
+        "probe_sha256": "17AD6F40ADA591E84D76CEB71B00549521A8B94FA9BBBDFB4694C1D9080BE7A2",
+        "joliet_iso_sha256": "5F14D4BA3358EE465949F5F900491F78AA28814B0344B12FFA24A57F40DE4675",
+        "result_capture_sha256": "6DF16A66108C6522F1D5C0ED6672B5F2E27E8F4B35CAC8FF6826079584B55496",
+        "host_payload_sha256": "19DE815AD440C4521E7016127415BA6E248EA0726B9C4352D0A9895603163796"
+      },
+      "training_configuration": "no training or model inference",
+      "resource_consumption": "One local QEMU TCG instance; no paid compute or network access."
+    },
+    {
+      "id": "TERI-M0-TEMPLEOS-ATAPI-LAZY-INIT-AUDIT-20261128T135704Z",
+      "question": "Why did the Joliet helper observe zero root/sector fields and search block zero?",
+      "status": "source_audit_followed_by_guest_probe_root_field_mismatch_explained_by_separate_struct_audit",
+      "architecture": "not applicable; no model training or inference",
+      "parameters": null,
+      "dataset_version": "not applicable; read-only TempleOS source/evidence audit",
+      "tokenizer_version": "not applicable; no model inference",
+      "starting_checkpoint": null,
+      "resulting_checkpoint": null,
+      "random_seeds": "not applicable; no stochastic operation",
+      "hardware": "Windows 11 x64 host; pinned TempleOS V5.03 source inspection, no QEMU",
+      "runtime": "TempleOS V5.03 source commit c26482bb6ad3f80106d28504ec5db3c6a360732c",
+      "execution_command": "Read-only source and preserved-evidence audit; no guest execution",
+      "experimental_results": {
+        "device_mapping": "U maps to the intended secondary Joliet ATAPI device (device 3/unit 1, QEMU ide1-cd1)",
+        "initialization_order": "ATAPI registration leaves CDrv root_clus/spc zero; Let2Drv returns the mapped slot without initialization; first BlkRead can trigger initialization only after the helper computed its local block offset",
+        "observed_effect": "The helper therefore searched block offset 0; host-validated root extent 24 at spc=4 maps to 512-byte block 96",
+        "next_bounded_check": "Call public DskCacheInvalidate(Let2Drv('U')), require root_clus=24 and spc=4, then read exactly four 512-byte sectors at block 96 and inspect the one root directory record; stop on mismatch or read error"
+      },
+      "limitations": [
+        "Source audit supports a high-confidence initialization-order explanation, but does not observe the deferred ISOInit result from the prior run.",
+        "No guest raw-root or payload read was performed in this audit.",
+        "This does not establish stock ISO9660/Joliet file support."
+      ],
+      "promotion_decision": "The source audit explained the zero pre-read fields, and a later root-offset audit explained root=0x220000. A subsequent guest digest attempt stopped at Mount setup before helper preflight or any guest read; the next route is source-only reconciliation of the Mount I/O Port Base0 prompt.",
+      "reports": [
+        "templeos/research/atapi-lazy-init-audit-20261128T135704Z-a66aee/REPORT.md",
+        "templeos/research/atapi-lazy-init-audit-20261128T135704Z-a66aee/audit-metadata.json",
+        "templeos/runs/original-templeos-runfile-20261128T132618Z-5c29a2/REPORT.md",
+        "templeos/runs/original-templeos-runfile-20261128T132618Z-5c29a2/ISOPROBE.HC"
+      ],
+      "artifact_hashes": {
+        "report_sha256": "479D10CDCF1EBE5A2E5B4A687C482A69F2AA5D4B281D6590A62B0899D0260F20",
+        "helper_sha256": "17AD6F40ADA591E84D76CEB71B00549521A8B94FA9BBBDFB4694C1D9080BE7A2",
+        "pinned_dskdrv_sha256": "CBCF702B5C26F8855B6F3E9EF4BE351A0F66E068C0D79236344A8D743A4A4190",
+        "pinned_dskadddev_sha256": "EC51889AE53CB2B75624E306802953027310B2D593A9501C920CEC20A56136AC",
+        "pinned_dskcddvd_sha256": "241C5FC30ED95698FE5B3A6A95AB1A22AD2D4FAEC2029A6AE28E258AF212D46C",
+        "pinned_dskblk_sha256": "6B3A21D2C3127E8B14A4FDE90CF22A0300B01ACFF09DA7C854C492E5D2B1117D",
+        "pinned_kernelc_sha256": "57C60EA63BEE328E0D8418DDF0BA250A897E3FB0DADB4D4EEA30B68E49558FAA"
+      },
+      "training_configuration": "no training; no guest run",
+      "resource_consumption": "Read-only source/evidence analysis; no paid compute or network service."
+    },
+    {
+      "id": "TERI-M0-TEMPLEOS-ROOTINIT-PREFLIGHT-20261128T140146Z",
+      "question": "Can an explicit removable-media refresh populate the Joliet root fields before the custom root-block read?",
+      "status": "guest_mounts_verified_filecheck_parse_error_no_runfile_no_root_read",
+      "architecture": "not applicable; no model training or inference",
+      "parameters": null,
+      "dataset_version": "not applicable; harmless helper and Joliet test image",
+      "tokenizer_version": "not applicable; no model inference",
+      "starting_checkpoint": null,
+      "resulting_checkpoint": null,
+      "random_seeds": "not applicable; no stochastic operation",
+      "hardware": "Windows 11 x64 host; QEMU 11.1.3 TCG emulating x86_64, 768 MiB guest RAM, one vCPU",
+      "runtime": "Original TempleOS V5.03 under QEMU 11.1.3 TCG, -net none; both CDs readonly; fresh QCOW2 helper overlay",
+      "execution_command": "See templeos/runs/original-templeos-rootinit-probe-20261128T140146Z-f91aba/evidence/qemu-command-attempt2.txt and filecheck-command.txt",
+      "experimental_results": {
+        "startup": "First launch failed before boot because the fresh overlay was marked readonly; one corrected launch made only that disposable overlay writable",
+        "device_mapping": "Guest mounted the helper as C FAT32 and the intended secondary Joliet ATAPI CD as U",
+        "preflight": "The single submitted guest FileRead size/prefix command failed with Missing Expression at else; the helper size/prefix was not confirmed",
+        "probe": "No RunFile, DskCacheInvalidate, BlkRead, root scan, or payload read occurred",
+        "shutdown_integrity": "HMP quit completed; QEMU PID 33276 absent; TempleOS ISO, Joliet ISO, FAT32 raw backing, helper source, and overlay hashes all match pre-run values"
+      },
+      "limitations": [
+        "The guest did not read or execute the helper.",
+        "This run provides no evidence about ISOInit, Joliet root access, or payload readability.",
+        "A QEMU configuration rejection preceded the corrected guest launch."
+      ],
+      "promotion_decision": "This preflight failure was superseded by the corrected no-else preflight in the next run; the root-block read gate remains unpassed, and the later digest attempt stopped at Mount setup.",
+      "reports": [
+        "templeos/runs/original-templeos-rootinit-probe-20261128T140146Z-f91aba/REPORT.md",
+        "templeos/runs/original-templeos-rootinit-probe-20261128T140146Z-f91aba/ISOPROBE.HC",
+        "templeos/runs/original-templeos-rootinit-probe-20261128T140146Z-f91aba/evidence/filecheck-command.txt",
+        "templeos/runs/original-templeos-rootinit-probe-20261128T140146Z-f91aba/evidence/input-hashes-before-qemu.json",
+        "templeos/runs/original-templeos-rootinit-probe-20261128T140146Z-f91aba/evidence/input-hashes-after-qemu.json"
+      ],
+      "artifact_hashes": {
+        "report_sha256": "DBFA0E7364DAE2AA7A66AE3B8020046BC34114916804C3A9F026E397937A258F",
+        "helper_sha256": "7D7211B675F0431CA5C55C6C582CC091B44C781B742BBDF2586452A952651197",
+        "filecheck_command_sha256": "B8A7CD131C0290AA45E51CFF2FFE6F39454773CDBA3DD4423904222E9C957803",
+        "filecheck_error_capture_sha256": "003988786038BDAF390E8C31FA3B778B9098774457ECA3A7BCB9B9A39A13815F",
+        "raw_backing_sha256": "7D9407DB8FEDF1A4518568663DF2C9A49EC01F6133748543D9D1C78B12FA4695",
+        "overlay_sha256": "E53E49FE8DE69CAF29B1FD02292C71EA224C876A83F565116069E5327E91CB2A"
+      },
+      "training_configuration": "no training or model inference",
+      "resource_consumption": "One QEMU TCG guest run plus one rejected pre-boot launch; no paid compute or network access."
+    },
+    {
+      "id": "TERI-M0-TEMPLEOS-ROOTINIT-READBACK-20261128T1430Z",
+      "question": "Does DskCacheInvalidate populate Joliet root metadata before the custom root read?",
+      "status": "helper_readback_and_RunFile_passed_iso_metadata_root_field_misaligned_guard_stopped_no_blkread",
+      "architecture": "not applicable; no model training or inference",
+      "parameters": null,
+      "dataset_version": "not applicable; harmless helper and one-file Joliet image",
+      "tokenizer_version": "not applicable; no model inference",
+      "starting_checkpoint": null,
+      "resulting_checkpoint": null,
+      "random_seeds": "not applicable; no stochastic operation",
+      "hardware": "Windows 11 x64 host; QEMU 11.1.3 TCG emulating x86_64, 768 MiB guest RAM, one vCPU",
+      "runtime": "Original TempleOS V5.03 under QEMU 11.1.3 TCG, -net none; both CDs readonly; fresh QCOW2 overlay with verified helper",
+      "execution_command": "See templeos/runs/original-templeos-rootinit-probe-retry-20261128T1430Z-7a93c1/evidence/qemu-command.txt, preflight-command.txt, and runfile-command.txt",
+      "experimental_results": {
+        "helper_readback": "Exact guest preflight output SIZE=1273 PREFIX=U0 IsoProbe()",
+        "initialization": "The single RunFile invoked DskCacheInvalidate and printed ISO_META fs=3 root=220000 spc=4 (root is hexadecimal 0x220000)",
+        "guard": "Expected-root guard stopped before BlkRead; no Joliet root directory or payload bytes were read",
+        "shutdown_integrity": "HMP quit completed; QEMU PID 32332 absent; all five media/helper/overlay hashes match pre-run values"
+      },
+      "limitations": [
+        "No guest raw root-block or file-payload read occurred.",
+        "Does not establish stock TempleOS Joliet filesystem support or model execution."
+      ],
+      "promotion_decision": "The root-field guard stopped before BlkRead. A separate corrected run later confirmed the expected root-block FNV but its transient record scan had an off-by-one bug; no guest payload was read.",
+      "reports": [
+        "templeos/runs/original-templeos-rootinit-probe-retry-20261128T1430Z-7a93c1/REPORT.md",
+        "templeos/runs/original-templeos-rootinit-probe-retry-20261128T1430Z-7a93c1/ISOPROBE.HC",
+        "templeos/runs/original-templeos-rootinit-probe-retry-20261128T1430Z-7a93c1/evidence/guest-transcript.txt",
+        "templeos/runs/original-templeos-rootinit-probe-retry-20261128T1430Z-7a93c1/evidence/input-hashes-before-qemu.json",
+        "templeos/runs/original-templeos-rootinit-probe-retry-20261128T1430Z-7a93c1/evidence/input-hashes-after-qemu.json"
+      ],
+      "artifact_hashes": {
+        "report_sha256": "2619BB27DF8B936C16C786BDEA05086F1C396EEA392BA558B683C3DAF151CDB7",
+        "helper_sha256": "7D7211B675F0431CA5C55C6C582CC091B44C781B742BBDF2586452A952651197",
+        "joliet_iso_sha256": "5F14D4BA3358EE465949F5F900491F78AA28814B0344B12FFA24A57F40DE4675",
+        "guest_result_capture_sha256": "9EDC3DE536E7C3D8F5E9F07E06C2439A3A316F7B85D7E866D0E9B9AC543C3E08",
+        "raw_backing_sha256": "7D9407DB8FEDF1A4518568663DF2C9A49EC01F6133748543D9D1C78B12FA4695",
+        "overlay_sha256": "E53E49FE8DE69CAF29B1FD02292C71EA224C876A83F565116069E5327E91CB2A"
+      },
+      "training_configuration": "no training or model inference",
+      "resource_consumption": "One QEMU TCG guest run; no paid compute or network access."
+    },
+    {
+      "id": "TERI-M0-TEMPLEOS-JOLIET-ROOT-OFFSET-AUDIT-20261128",
+      "question": "Why does pinned ISOInit set Joliet root_clus to 0x220000 instead of the host-validated extent 24?",
+      "status": "pinned_struct_offset_mismatch_reproduces_guest_root_value_exactly_no_guest_read",
+      "architecture": "not applicable; no model training or inference",
+      "parameters": null,
+      "dataset_version": "not applicable; read-only ISO byte/source analysis",
+      "tokenizer_version": "not applicable; no model inference",
+      "starting_checkpoint": null,
+      "resulting_checkpoint": null,
+      "random_seeds": "not applicable; no stochastic operation",
+      "hardware": "Windows 11 x64 host; source/image analysis only, no QEMU",
+      "runtime": "TempleOS V5.03 pinned source commit c26482bb6ad3f80106d28504ec5db3c6a360732c plus preserved Joliet ISO",
+      "execution_command": "Read-only source structure arithmetic and direct SVD byte comparison; see REPORT.md and descriptor-offset-evidence.json",
+      "experimental_results": {
+        "pinned_layout": "CISOPriDesc root_dir_record begins at offset 152 and loc at 154 due pad[20]",
+        "iso_layout": "SVD root record begins at offset 156; extent field at 158 contains little-endian 24",
+        "exact_match": "Bytes at 154..157 are 00 00 22 00, yielding little-endian 0x220000, exactly matching the guest value",
+        "next_bounded_check": "The authorized corrected guest probe confirmed U and its four-sector block-96 FNV matched the host Joliet root block. HELLO_RECORD_NOT_FOUND was traced to a one-byte-late identifier comparison in the transient helper. Corrected host scan confirms the record/extent/size; host-only payload/source hashes also match. No guest payload was read."
+      },
+      "limitations": [
+        "This is a source/image-layout diagnosis; no guest root block or payload read was performed.",
+        "The audit identifies a pinned layout mismatch but does not establish upstream intent or generic filesystem support."
+      ],
+      "promotion_decision": "The corrected root-block diagnostic matched the host FNV, but its transient record scan had an offset bug and no guest payload was read. Host-only validation confirms extent 25 matches the source. Do not make a stock Joliet support claim; any further guest probe requires a corrected helper and separate authorization.",
+      "reports": [
+        "templeos/research/joliet-root-offset-layout-audit-20261128/REPORT.md",
+        "templeos/research/joliet-root-offset-layout-audit-20261128/descriptor-offset-evidence.json",
+        "templeos/runs/original-templeos-rootinit-probe-retry-20261128T1430Z-7a93c1/REPORT.md"
+      ],
+      "artifact_hashes": {
+        "report_sha256": "FDF06910EF47250EFF21059ED5DE9162F6E05A3BAD4CD1052B795995222679C5",
+        "descriptor_evidence_sha256": "A837A9FF58CEF19BD53A9B66202C481D33D99A2E790A9EA29EB7966210985AAA",
+        "joliet_iso_sha256": "5F14D4BA3358EE465949F5F900491F78AA28814B0344B12FFA24A57F40DE4675",
+        "pinned_kernel_header_sha256": "4B271E1927C6C1CEC4E5F394C9912E112C76FCCBB065C60E23D048A670F2589A",
+        "pinned_iso_init_sha256": "241C5FC30ED95698FE5B3A6A95AB1A22AD2D4FAEC2029A6AE28E258AF212D46C",
+        "run_report_sha256": "2619BB27DF8B936C16C786BDEA05086F1C396EEA392BA558B683C3DAF151CDB7"
+      },
+      "training_configuration": "no training or model inference",
+      "resource_consumption": "Read-only analysis; no QEMU, paid compute, or network access."
+    },
+    {
+      "id": "TERI-M0-TEMPLEOS-JOLIET-ROOTBLK-DIGEST-MOUNT-STOP-20261128T1545Z",
+      "question": "Can the custom raw-block helper reach and digest the host-validated Joliet root block after explicit ATAPI mount selection?",
+      "status": "setup_stage_failure_u_mapping_not_confirmed_no_guest_helper_or_read",
+      "architecture": "not applicable; no model training or inference",
+      "parameters": null,
+      "dataset_version": "not applicable; harmless helper and preserved one-file Joliet ISO",
+      "tokenizer_version": "not applicable; no model inference",
+      "starting_checkpoint": null,
+      "resulting_checkpoint": null,
+      "random_seeds": "not applicable; no stochastic operation",
+      "hardware": "Windows 11 x64 host; QEMU 11.1.3 TCG emulating x86_64, 768 MiB guest RAM, one vCPU",
+      "runtime": "Original TempleOS V5.03 under QEMU 11.1.3 TCG, -net none; original/Joliet CDs read-only; fresh QCOW2 helper overlay",
+      "execution_command": "See templeos/runs/original-templeos-rootblk-digest-20261128T1545Z-b77e31/evidence/qemu-command.txt",
+      "experimental_results": {
+        "host_parse": "Host parser validated Joliet root extent 24, 2048-byte block, HELLO.HC;1 record at offset 68, extent 25, size 25",
+        "host_root_block_sha256": "86893401FEFBD4C043869905EE004112E06C02485C8CB423880E57DCAE7B8699",
+        "host_root_block_fnv1a64": "B82532294E6D8BDA",
+        "device_setup": "C mounted. ATARep listed device 3 as ATAPI secondary IDE, base0 0x0170, base1 0x0374, unit 1. After selecting U, probing, and entering 3, guest remained at I/O Port Base0; U not confirmed in Defined Drives.",
+        "guest_result": "No helper preflight, RunFile, DskCacheInvalidate, BlkRead, root scan, or payload read was submitted",
+        "shutdown_integrity": "HMP quit completed; QEMU PID 29108 absent; pre/post hashes match for original TempleOS ISO, Joliet ISO, helper raw backing, helper source, and QCOW2 overlay"
+      },
+      "limitations": [
+        "Setup-stage failure only; no guest data arrival is evidenced.",
+        "Host digests are expected values only and were not compared with guest data.",
+        "Does not establish stock Joliet support, custom block-read behavior, or payload access."
+      ],
+      "promotion_decision": "This setup-only failure was superseded by a separate corrected run, which confirmed U and matched the host root-block FNV. Preserve this run as a negative setup result.",
+      "reports": [
+        "templeos/runs/original-templeos-rootblk-digest-20261128T1545Z-b77e31/REPORT.md",
+        "templeos/runs/original-templeos-rootblk-digest-20261128T1545Z-b77e31/ISOPROBE.HC",
+        "templeos/runs/original-templeos-rootblk-digest-20261128T1545Z-b77e31/evidence/qemu-command.txt",
+        "templeos/runs/original-templeos-rootblk-digest-20261128T1545Z-b77e31/evidence/u-device3-staged.png",
+        "templeos/runs/original-templeos-rootblk-digest-20261128T1545Z-b77e31/evidence/input-hashes-before-qemu.json",
+        "templeos/runs/original-templeos-rootblk-digest-20261128T1545Z-b77e31/evidence/input-hashes-after-qemu.json",
+        "templeos/runs/original-templeos-rootblk-digest-20261128T1545Z-b77e31/evidence/host-root-block-digest.json"
+      ],
+      "artifact_hashes": {
+        "report_sha256": "69D3E6975568B37D8A42AF8E8602405D306DEEF41B0B22CAE2E2779F04CB893E",
+        "helper_sha256": "0EC5C44B44813094B7346E3DA934D8EB3B276DBF155579222DFAE0D290CD7C4F",
+        "qemu_command_sha256": "FB04E37EDCAE8147F42B7DB9117B72C6C1BC73E998A0238A233A963F07DBCE9D",
+        "device3_capture_sha256": "E22049BE47B02EE6FC3E1739FA3E6AF0248F0B7FEDCB37A15ACC6A3E4AFC1221",
+        "hashes_before_sha256": "99B384E8B3FEFC95DDBE1634F0E146AFD4A343D7F598259E28BF5039384D9E25",
+        "hashes_after_sha256": "99B384E8B3FEFC95DDBE1634F0E146AFD4A343D7F598259E28BF5039384D9E25",
+        "host_digest_sha256": "868EF7CF9ACA6230EAA55DF93AD09B8A16510F62876C56E8CE4F931DAFFCB59B",
+        "corrected_prior_rootblk_report_sha256": "23B2BDA2CBC88AB0A4F6540000E2CDF7457C17521E278FFD547A7B1D21965D05",
+        "setup_failure_report_sha256": "22AE0D8BDCB4500E77979FD9E455F8E013F4540536779E2318BB4F6457A35D18"
+      },
+      "training_configuration": "no training or model inference",
+      "resource_consumption": "One QEMU TCG boot attempt; no paid compute or network access."
+    },
+    {
+      "id": "TERI-M0-TEMPLEOS-JOLIET-ROOTBLK-DIGEST-RETRY-20261128T152535Z",
+      "question": "Does a corrected Mount sequence allow the transient helper to read and digest the host-validated Joliet root block?",
+      "status": "u_mapping_confirmed_guest_root_block_fnv_matched_helper_record_scanner_offset_bug_no_payload",
+      "architecture": "not applicable; no model training or inference",
+      "parameters": null,
+      "dataset_version": "not applicable; harmless helper and one-file Joliet ISO",
+      "tokenizer_version": "not applicable; no model inference",
+      "starting_checkpoint": null,
+      "resulting_checkpoint": null,
+      "random_seeds": "not applicable; deterministic byte read",
+      "hardware": "Windows 11 x64 host; QEMU 11.1.3 TCG emulating x86_64, 768 MiB guest RAM, one vCPU",
+      "runtime": "Original TempleOS V5.03 under QEMU 11.1.3 TCG, -net none; both CDs readonly; fresh QCOW2 overlay over unchanged FAT32 raw backing",
+      "execution_command": "See templeos/runs/original-templeos-rootblk-digest-retry-20261128T152535Z-6bd91a/evidence/qemu-command.txt",
+      "experimental_results": {
+        "device_mapping": "C mounted as FAT32. U visibly confirmed ISO9660 ATAPI Base0 0x0170, Base1 0x0374, Unit 1; ATARep device 3",
+        "helper_readback": "Exact guest preflight SIZE=1273 PREFIX=U0 IsoProbe()",
+        "root_block": "After DskCacheInvalidate and spc=4 guard, helper read four sectors at block 96. Guest FNV-1a64 B82532294E6D8BDA matched the host FNV for Joliet root extent 24; guest did not compute SHA-256.",
+        "record_scan": "HELLO_RECORD_NOT_FOUND. Host comparison found helper identifier and version tests one byte late (record identifier begins at offset o+33, helper starts o+34). No record assertion passed.",
+        "payload": "No file extent or payload read; no compile or execution of HELLO.HC.",
+        "shutdown_integrity": "HMP quit; QEMU PID 8752 absent; TempleOS ISO, Joliet ISO, helper raw backing, helper source, and overlay hashes match before/after; qemu-img check clean",
+        "host_payload_source_check": "Host-only comparison verified the 25 bytes at ISO extent 25 match source SHA-256 19DE815AD440C4521E7016127415BA6E248EA0726B9C4352D0A9895603163796; no guest payload read."
+      },
+      "limitations": [
+        "FNV-1a64 is non-cryptographic; guest SHA-256 was not calculated.",
+        "The transient helper record scan did not pass due to its own one-byte offset bug.",
+        "This custom raw-block test does not establish stock TempleOS Joliet filesystem support or file payload access."
+      ],
+      "promotion_decision": "The root-block FNV matched the host, while the transient name scanner had a one-byte offset bug. The next separate bounded run may correct the scanner, require the matching root digest and exact extent/size 25, then read only the 25-byte payload for byte-for-byte comparison with the host source. Do not execute or write the payload; stop on any failed gate.",
+      "reports": [
+        "templeos/runs/original-templeos-rootblk-digest-retry-20261128T152535Z-6bd91a/REPORT.md",
+        "templeos/runs/original-templeos-rootblk-digest-retry-20261128T152535Z-6bd91a/ISOPROBE.HC",
+        "templeos/runs/original-templeos-rootblk-digest-retry-20261128T152535Z-6bd91a/evidence/u-mount-selection-result.png",
+        "templeos/runs/original-templeos-rootblk-digest-retry-20261128T152535Z-6bd91a/evidence/preflight-command.txt",
+        "templeos/runs/original-templeos-rootblk-digest-retry-20261128T152535Z-6bd91a/evidence/preflight-result.png",
+        "templeos/runs/original-templeos-rootblk-digest-retry-20261128T152535Z-6bd91a/evidence/runfile-result.png",
+        "templeos/runs/original-templeos-rootblk-digest-retry-20261128T152535Z-6bd91a/evidence/guest-transcript.txt",
+        "templeos/runs/original-templeos-rootblk-digest-retry-20261128T152535Z-6bd91a/evidence/helper-scan-offset-audit.json",
+        "templeos/runs/original-templeos-rootblk-digest-retry-20261128T152535Z-6bd91a/evidence/input-hashes-before-qemu.json",
+        "templeos/runs/original-templeos-rootblk-digest-retry-20261128T152535Z-6bd91a/evidence/input-hashes-after-qemu.json",
+        "templeos/runs/original-templeos-rootblk-digest-retry-20261128T152535Z-6bd91a/evidence/corrected-host-record-scan.json",
+        "templeos/runs/original-templeos-rootblk-digest-retry-20261128T152535Z-6bd91a/tools/audit-host-record-offset.py",
+        "templeos/runs/original-templeos-rootblk-digest-retry-20261128T152535Z-6bd91a/evidence/host-payload-match.json",
+        "templeos/runs/original-templeos-rootblk-digest-retry-20261128T152535Z-6bd91a/tools/audit-host-payload.py"
+      ],
+      "artifact_hashes": {
+        "helper_sha256": "0EC5C44B44813094B7346E3DA934D8EB3B276DBF155579222DFAE0D290CD7C4F",
+        "qemu_command_sha256": "3D28364432EC8EABE5D19214143D4A85F1D34D18F6EE90C75E75F567F2460613",
+        "u_mapping_capture_sha256": "FECC3AEE5DBE1FCD0A13B76DBD5ABA5B9A20701833BEF74C5B94BCF534A1A97A",
+        "preflight_command_sha256": "FA67D03D8D444865FE6FCE85EF01392B89003D2B14E07DE0BB85D453A7075D59",
+        "preflight_capture_sha256": "09A28DC145F3C67119897987C1A9D7C9D7DB6CE5846FF813B92522FEFD8799C4",
+        "runfile_capture_sha256": "CE365D3CEBB07CB015CC3FB8B6910EA3AB8148258B886A9B2966C20DDB634217",
+        "guest_transcript_sha256": "1119FB014985B81AB1A52721A16F5D07BB19828CBF23926F0506DC35BC36EB7C",
+        "scan_offset_audit_sha256": "4770BE2F1780196067B1F51812F5A045424F37E232F74E46B54FB4470DC6FCD9",
+        "input_hashes_before_sha256": "759765A1E82D9798C523541B4DECB6FA625A5D403A73BC2D04CC9F4D5841270A",
+        "input_hashes_after_sha256": "759765A1E82D9798C523541B4DECB6FA625A5D403A73BC2D04CC9F4D5841270A",
+        "host_block_digest_sha256": "868EF7CF9ACA6230EAA55DF93AD09B8A16510F62876C56E8CE4F931DAFFCB59B",
+        "overlay_sha256": "FAE68E0C549D7A78F2B51D7EADC71E59CBD1767DA584E725EF361D11BB7637F2",
+        "report_sha256": "3A8B0A0B586B1A18588C05DA5CD5CE8A36A9409AB4B8A238376F23DD18A5AA8E",
+        "corrected_host_record_scan_sha256": "F6169A10E7679C476482D317CBF14C52248233B81D447DFA755A0CDD1411B13F",
+        "host_payload_audit_script_sha256": "0D8177251D699BA1A423AB71B2E41FCD00876724EAA7698CDBDE4A9CBB88DDDD",
+        "host_record_audit_script_sha256": "260EF99BB1BB4ADF34E3FCACE54458CFDEF6977BCBEE015DB61E934082A522B3",
+        "host_payload_match_sha256": "B5D8C855B51BE48386EFB87BF16C26D684DAD7BB525DB8DC84C6695FE392180F"
+      },
+      "training_configuration": "no training or model inference",
+      "resource_consumption": "One QEMU TCG run; no paid compute or guest network access."
+    },
+    {
+      "id": "TERI-M0-TEMPLEOS-JOLIET-RAW-BLKREAD-PAYLOAD-COMPARE-20261128T155434Z",
+      "question": "Can a source-verified transient helper match the harmless Joliet ISO payload bytes through raw ATAPI BlkRead without executing or writing them?",
+      "status": "root_digest_and_exact_record_passed_payload_bytes_match_custom_raw_read_no_execution",
+      "runtime": "Original TempleOS 5.03 under QEMU TCG; -net none; original and test CDs readonly; only fresh disposable QCOW2 helper overlay writable",
+      "execution_command": "See templeos/runs/original-templeos-rootblk-payload-check-20261128T155434Z-82ac91/evidence/qemu-command.txt",
+      "experimental_results": {
+        "helper_preflight": "SIZE=1463 PREFIX=U0 IsoProbe()",
+        "mount": "U ISO9660 ATAPI device 3, Base0 0x0170, Base1 0x0374, Unit 1",
+        "root_block": "BlkRead block 96, count 4; guest FNV-1a64 B82532294E6D8BDA matched the host-validated root block; Joliet root record found at byte offset 68",
+        "directory_record": "HELLO.HC;1 extent 25, size 25; guest output printed hexadecimal fields as off=44, extent=19, size=19",
+        "payload": "Read one 2048-byte block at block 100; first 25 bytes matched the expected harmless source; output PAYLOAD_BYTES_MATCH",
+        "source_host_sha256": "19DE815AD440C4521E7016127415BA6E248EA0726B9C4352D0A9895603163796",
+        "execution_or_write": "No payload execution, guest file write, format, or partition command",
+        "qemu_shutdown": "HMP quit; PID 16316 absent; qemu-img check reported no errors",
+        "pre_post_hashes": "TempleOS ISO, Joliet ISO, FAT32 raw backing, helper, and QCOW2 overlay SHA-256 values match"
+      },
+      "limitations": [
+        "Custom raw-block read only; does not establish stock TempleOS Joliet filesystem API support.",
+        "Guest root_clus display remains affected by the pinned structure-layout mismatch; helper used host-validated fixed block addresses behind digest and record gates.",
+        "Guest FNV-1a64 is non-cryptographic; payload comparison was byte-for-byte for 25 bytes, and host independently verified source/image SHA-256."
+      ],
+      "promotion_decision": "Bounded raw media read/byte comparison passed for this test image. Native file API support, file-based compile/run, model loading, and inference remain unqualified.",
+      "reports": [
+        "templeos/runs/original-templeos-rootblk-payload-check-20261128T155434Z-82ac91/REPORT.md",
+        "templeos/runs/original-templeos-rootblk-payload-check-20261128T155434Z-82ac91/ISOPROBE.HC",
+        "templeos/runs/original-templeos-rootblk-payload-check-20261128T155434Z-82ac91/evidence/guest-transcript.txt",
+        "templeos/runs/original-templeos-rootblk-payload-check-20261128T155434Z-82ac91/evidence/input-hashes-before-qemu.json",
+        "templeos/runs/original-templeos-rootblk-payload-check-20261128T155434Z-82ac91/evidence/input-hashes-after-qemu.json",
+        "templeos/runs/original-templeos-rootblk-payload-check-20261128T155434Z-82ac91/evidence/host-payload-match.json"
+      ],
+      "artifact_hashes": {
+        "report": "45AAFC48649759798D182CFFA0D0C8A3DB0093F1312306ED8705CAC8E6288108",
+        "helper": "2255295D1DD8DB4A7A7BB8BF63A655ABB92BF70C1A3B2760EB2D6291690C6A2C",
+        "guest_transcript": "4F49025F7E98E9E1E45D67D235F0BB508DC5E48B22AEDEC7D5CBECB4F5AFEB75",
+        "qemu_command": "E08AC710ED118D3E015D054696E1F4DCAB208CCA9C8FD843B24FBD92B6F4BA82",
+        "pre_run_hashes": "8D412F9BE879E26D7FFCF5280BECBE6809DB188E322FEA05991D300CE32D5876",
+        "post_run_hashes": "557DC5539FF4581B318D446DA93BD01CE91A447D324DE6EB61A7E3728C57C215",
+        "result_capture": "5544D54637ADF57049A425893FDDBEC492B52D4AF745A095DA4D8E99D8D51248",
+        "host_payload_match": "B5D8C855B51BE48386EFB87BF16C26D684DAD7BB525DB8DC84C6695FE392180F",
+        "host_root_block_digest": "868EF7CF9ACA6230EAA55DF93AD09B8A16510F62876C56E8CE4F931DAFFCB59B",
+        "host_record_scan": "F6169A10E7679C476482D317CBF14C52248233B81D447DFA755A0CDD1411B13F",
+        "shutdown_status": "96FE25136E7113FE26AB63FFA66E035F3FC85819C0EFF88DB73D4CD01C167094",
+        "qemu_version": "B4F061778132C34444C85688ADFC4E90BB043044E8B9838DDDD3EB0ADB5D2EB9",
+        "overlay_validation": "11090D1BDB2DE8B17092F138DA451F3D6BF85561A76A0711985780E57081DE10",
+        "qcow2_check": "A5F69CEBE90C815564A835EA6746A13A153CA2F7986FF3F1C1C306B4DB004FF5"
+      },
+      "dataset_version": "Not applicable; one harmless 25-byte HelloWorld source on the Joliet test ISO, used only for byte comparison.",
+      "training_configuration": "No training or model inference; no checkpoint loaded or produced.",
+      "resource_consumption": "One local QEMU TCG guest session with 768 MiB guest RAM; -net none; no paid compute.",
+      "hardware": "Host: Ryzen 7 5700U, 8 cores / 16 threads; guest QEMU TCG, 768 MiB, one vCPU.",
+      "architecture": "No model architecture; custom transient HolyC raw-block probe only.",
+      "parameters": null,
+      "checkpoint": "none"
+    },
+    {
+      "id": "TERI-M0-TEMPLEOS-RUNFILE-HELPER-STAGING-FAILURE-20261128T161711Z",
+      "question": "Can a larger transient helper be staged into a fresh FAT32 QCOW2 overlay for one-file execution validation?",
+      "status": "host_staging_stopped_on_immutable_bytes_error_before_QEMU_no_guest_attempt",
+      "runtime": "No QEMU guest launched; host-only staging with qemu-nbd against a fresh QCOW2 overlay.",
+      "dataset_version": "Not applicable; harmless source bytes only.",
+      "starting_checkpoint": "none",
+      "checkpoint": "none",
+      "architecture": "No model architecture; transient helper staging only.",
+      "parameters": null,
+      "training_configuration": "No training or inference.",
+      "hardware": "Host Ryzen 7 5700U; no guest.",
+      "resource_consumption": "Host-local QEMU-NBD overlay staging only; no network or paid compute.",
+      "execution_command": "Host command: python tools/stage-helper-extend-chain.py 10809; no QEMU launch command was executed.",
+      "artifact_hashes": {
+        "report": "CB4CF33373FD15466212643E1F20FDCE44B0CA93024995DAACD121F22D2934A5",
+        "helper": "3E4828DAEE9FD2DE91E864B8EF0E9EC57643F0E87C0150F6A8A5AA325E7997BA",
+        "staging_error": "5B93709E6F7B3A07F915A92715D9A53F4F738D9CBB7E896BDC8AA4AFD8A05333",
+        "stage_script": "B755EDD52CC6A00CA8D3188550F33EA631F86C93B6FF911ACCCE746D8D3A7F9B",
+        "qcow2_check": "AB46F055B8D9B9D759211C711A854E739570F7ED7052F8B3B3E89E8369698E6B",
+        "post_stage_hashes": "426E121710C39997EBD27BFCB955B5C6BFA45490B3EDF55FE1AE152838376874",
+        "raw_fat32_backing": "7D9407DB8FEDF1A4518568663DF2C9A49EC01F6133748543D9D1C78B12FA4695",
+        "partial_qcow2_overlay": "119D71A0A94AA39BDD38811220C94DB07BC1ED128D893DFF3D195393249F55B2"
+      },
+      "experimental_results": {
+        "error": "TypeError: argument must be read-write bytes-like object, not bytes; struct.pack_into tried to update root directory entry from immutable bytes.",
+        "guest": "No QEMU guest, payload write, readback, or RunFile attempt.",
+        "cleanup": "qemu-nbd PID 33100 stopped and absent; partial overlay preserved; qemu-img check clean; raw base SHA-256 unchanged."
+      },
+      "limitations": [
+        "The staging attempt did not complete exact helper readback validation.",
+        "Partial overlay is retained as failed setup evidence and is not the overlay used by the later successful run."
+      ],
+      "promotion_decision": "No guest compatibility evidence from this staging failure.",
+      "reports": [
+        "templeos/runs/original-templeos-runfile-payload-20261128T161711Z-a13c5e/REPORT.md",
+        "templeos/runs/original-templeos-runfile-payload-20261128T161711Z-a13c5e/evidence/staging-failure.txt",
+        "templeos/runs/original-templeos-runfile-payload-20261128T161711Z-a13c5e/evidence/post-staging-failure-hashes.json",
+        "templeos/runs/original-templeos-runfile-payload-20261128T161711Z-a13c5e/evidence/qcow2-check-after-staging-failure.txt"
+      ]
+    },
+    {
+      "id": "TERI-M0-TEMPLEOS-RUNFILE-VERIFIED-JOLIET-SOURCE-20261128T162048Z",
+      "question": "Can original TempleOS write a host-verified harmless Joliet source to a new FAT32 file, read it back exactly, and run it through RunFile?",
+      "status": "single_harmless_file_write_readback_and_RunFile_passed_custom_raw_ISO_reader_lastfun_reentry_observed",
+      "runtime": "Original TempleOS 5.03 under QEMU 11.1.3, TCG, 768 MiB RAM, one vCPU; -net none; original/Joliet CDs read-only; fresh QCOW2 overlay only writable",
+      "dataset_version": "Not applicable; one host-verified 25-byte harmless source on the Joliet test ISO.",
+      "starting_checkpoint": "none",
+      "checkpoint": "none",
+      "architecture": "No model architecture; transient HolyC helper only.",
+      "parameters": null,
+      "training_configuration": "No training or inference; no model/checkpoint loaded or produced.",
+      "hardware": "Host Ryzen 7 5700U, 8 cores / 16 threads; guest QEMU TCG, 768 MiB RAM, one vCPU.",
+      "resource_consumption": "One local QEMU TCG session; network disabled; no paid compute.",
+      "execution_command": "See templeos/runs/original-templeos-runfile-payload-20261128T162048Z-c42e81/evidence/qemu-command.txt",
+      "artifact_hashes": {
+        "report": "7B42E40CEA2397792D7C65015CFC61AB0E891A115E14F086AB817C4CB89FF911",
+        "helper": "7C26DBB5EAE823A9E62701DC9BD275A045001B83C05EABC26B5ADD2AEF8EB70A",
+        "preflight_command": "853BE8DEA112CBEF5EEE29F02A780767F540E1DB7F18C6A5F4BE23085AE03334",
+        "preflight_result": "A3A03124939EC3E14CD28E86AA6DCCCC22AE027B384AEBFAA9B40E6884836357",
+        "runfile_command": "74FB0666F1DD87E6B6791C4DC6ADE93AF4959DAB296374CD99AF25A00C08EAD8",
+        "runfile_capture": "1CDD72ABE3C82D042D8E4FF2B76C50E999C3FA59E1FB319A948DA029598ABD2E",
+        "guest_transcript": "9581ACA196A8951C09ED796F68DC0DC4463BF927751A953B869BF674B600805F",
+        "before_hashes": "218EFB17F6129FC141C86B31C6BC398568BB00542A792CD5AE85CCD991BB2841",
+        "after_hashes": "0FB5EED27FF7FB4BDE2638449C26C1B263619814660682EFB26B2FF8745DA8B5",
+        "hash_comparison": "4CDB1196908BD8713AE0505CE78D651F398D2C86A96B01DF58AE63D3981859EB",
+        "host_payload_audit": "B5D8C855B51BE48386EFB87BF16C26D684DAD7BB525DB8DC84C6695FE392180F",
+        "host_root_audit": "868EF7CF9ACA6230EAA55DF93AD09B8A16510F62876C56E8CE4F931DAFFCB59B",
+        "host_record_audit": "F6169A10E7679C476482D317CBF14C52248233B81D447DFA755A0CDD1411B13F",
+        "overlay_stage_validation": "03C238738E75D385C7FAE247BFB07FBCF89D4851E743CD1CE82B6E6FBC3DA646",
+        "shutdown": "C44AFA970599B068503CB468A5ACF050D7AA81A3820F27B83208A69F7385F987",
+        "qcow2_check": "AB46F055B8D9B9D759211C711A854E739570F7ED7052F8B3B3E89E8369698E6B",
+        "qemu_command": "10ECA6689054B41B5B3B7FDFB4C99756023E47C3616D752D3A49BDE356947A3F",
+        "qemu_version": "B4F061778132C34444C85688ADFC4E90BB043044E8B9838DDDD3EB0ADB5D2EB9",
+        "original_templeos_iso": "3C68CA395D0B64F779F1FFA330E2685798B17862E3C36AE4E349537FD676B40B",
+        "joliet_test_iso": "5F14D4BA3358EE465949F5F900491F78AA28814B0344B12FFA24A57F40DE4675",
+        "raw_fat32_backing": "7D9407DB8FEDF1A4518568663DF2C9A49EC01F6133748543D9D1C78B12FA4695",
+        "qcow2_overlay_after_guest_write": "D3545DC14461D732A3CA1FAB43706270E9B63118D3DD4CB39765877DA78173A1"
+      },
+      "experimental_results": {
+        "mount": "C FAT32 on ATA device 1, primary IDE Unit 0; U ISO9660 ATAPI device 3, Base0 0x0170, Base1 0x0374, Unit 1",
+        "helper_preflight": "SIZE=2008 PREFIX=U0 IsoInstallRun(",
+        "root_validation": "Guest FNV-1a64 B82532294E6D8BDA matched host root block; corrected HELLO.HC;1 at offset 68, extent 25, size 25",
+        "payload_validation": "First 25 bytes from ISO block 100 matched the exact source before any write",
+        "target_check": "C:/RUN162048.HC confirmed absent",
+        "file_write": "FileWrite created the 25-byte file on C:, reported cluster 7",
+        "file_readback": "FileRead returned size 25 and exact byte match",
+        "file_execution": "RunFile on C:/RUN162048.HC printed Hello, World!",
+        "nested_runfile_behavior": "One nested RunFile call was followed by helper re-entry; second pass stopped at TARGET_EXISTS before a second write. Helper was manually submitted only once.",
+        "input_integrity": "TempleOS ISO, Joliet ISO, raw FAT32 base, and helper SHA-256 unchanged before/after",
+        "overlay_integrity": "QCOW2 hash changed from B2D1D96A44F87947167B9062DCABA8D650706A8552D3997819FF06D15D753A64 to D3545DC14461D732A3CA1FAB43706270E9B63118D3DD4CB39765877DA78173A1; qemu-img check clean",
+        "qemu_shutdown": "HMP quit; QEMU PID 38164 absent"
+      },
+      "limitations": [
+        "ISO payload was extracted by a custom raw BlkRead helper; ordinary TempleOS Joliet FileRead/Dir support is not established.",
+        "RunFile behavior caused an observed nested helper re-entry after the payload printed; no second manual invocation occurred, and the second pass stopped before another write.",
+        "Only the exact 25-byte harmless source was tested. Model loading/inference and broad native compatibility remain unverified."
+      ],
+      "promotion_decision": "Pass one scoped harmless file-based write/readback/RunFile gate on the disposable FAT32 overlay. Do not infer general model/native compatibility.",
+      "reports": [
+        "templeos/runs/original-templeos-runfile-payload-20261128T162048Z-c42e81/REPORT.md",
+        "templeos/runs/original-templeos-runfile-payload-20261128T162048Z-c42e81/ISOPROBE.HC",
+        "templeos/runs/original-templeos-runfile-payload-20261128T162048Z-c42e81/evidence/guest-transcript.txt",
+        "templeos/runs/original-templeos-runfile-payload-20261128T162048Z-c42e81/evidence/hash-comparison.json",
+        "templeos/runs/original-templeos-runfile-payload-20261128T162048Z-c42e81/evidence/helper-overlay-stage-validation.json",
+        "templeos/runs/original-templeos-runfile-payload-20261128T162048Z-c42e81/evidence/runfile-result.png",
+        "templeos/runs/original-templeos-runfile-payload-20261128T162048Z-c42e81/evidence/host-payload-match.json"
+      ]
+    },
+    {
+      "id": "TERI-M0-TEMPLEOS-MODEL-V1-SMOKE-20261128T164649Z",
+      "question": "Can original TempleOS 5.03 mount a host-validated FAT32 overlay containing the run-only TempleLM bundle and preserved TERIModel v1 checkpoint, then load the model and generate six bytes?",
+      "status": "host_staging_and_C_mount_passed_guest_file_preflight_ui_timeout_no_model_inference",
+      "runtime": "Original TempleOS 5.03 under QEMU 11.1.3, TCG, 768 MiB RAM, one vCPU; network disabled; original TempleOS ISO readonly; fresh QCOW2 overlay only writable.",
+      "dataset_version": "No training dataset; single synthetic prompt \"Hello\" in bounded smoke harness.",
+      "starting_checkpoint": "experiments/m1-format-smoke/TERRY-v003-fp32.teri",
+      "checkpoint": "experiments/m1-format-smoke/TERRY-v003-fp32.teri; unchanged source copy SHA-256 66380B5E8EBF28134A3D18D602EB029F5E9FFFBA47872C6E8F8EE6FE8AFF4CE6.",
+      "architecture": "TERRY v0.0.3-derived TERIModel v1, architecture id 0; FP32; vocab/embed/context/feed-forward dimensions 128/128/64/256.",
+      "parameters": 172544,
+      "tokenizer_version": "TERIModel v1 tokenizer id 0; guest execution not reached.",
+      "random_seeds": [
+        77
+      ],
+      "training_configuration": "No training; no checkpoint overwrite or mutation. Planned smoke inference was not reached.",
+      "hardware": "Host Ryzen 7 5700U; QEMU TCG guest with 768 MiB RAM and 1 vCPU.",
+      "resource_consumption": "One local QEMU TCG session plus a host Aiwnios compile/load preflight; no network or paid compute.",
+      "execution_command": "templeos/runs/original-templeos-model-v1-smoke-20261128T164649Z-8b37c1/evidence/qemu-command-line.txt; host preflight: templeos/runs/original-templeos-model-v1-smoke-20261128T164649Z-8b37c1/evidence/aiwnios-preflight-command.txt.",
+      "artifact_hashes": {
+        "report": "68D6E4CE791E02E0779E3D448786622B78A1DBAEC417715FC36318D9BBB3B015",
+        "bundle": "00E96ACBF96604E60D446ACC399AEC212144D7C4CA57EA89160F687F71DC63AC",
+        "model_copy": "66380B5E8EBF28134A3D18D602EB029F5E9FFFBA47872C6E8F8EE6FE8AFF4CE6",
+        "source_transform_manifest": "259F923B918E1C64FBF191BAAF0157DEFE9C357A3C5EC7CE7F26CFFF31208736",
+        "host_model_header": "819CE4BC7852F48CEEB886A4931A2A8A3B60A229AD550ACA22C78A39772A52D7",
+        "fat32_stage_validation": "A23CE615B86767849EE7E8DE94C6C484540F9EDF15ED69432ECC4CA1DC28F657",
+        "stage_script": "64A554B196B50873530A5DA0B5653C339F0883BDDA34BDC792316B965E68DACE",
+        "qemu_command": "15D1BF75CF52DD0B809B5A280FE8695D56CC03539D9DC0C59415EEEB2934CEC5",
+        "qemu_arguments": "DE1D328B6A49F4B2FF2721CDD6DBEAB6705205727BD3BD73B1F09C8162FDCB5A",
+        "qemu_guest_log": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "before_hashes": "ED4A07BF678E16E35C11E7EABFF613D8E0B61CAAAF24E2FD6BE368F7B679B555",
+        "after_hashes": "DBB6E3A12E87C59BA1190B04561E417E170B8F6FB6727475C7DA550C94719CA3",
+        "hmp_shutdown": "337CCAF6CF5F40CD58ECD13324357DF9B774A03DD42538D06641B850FCFDC567",
+        "qcow2_check_after": "0FCE171CF444B3433B1A7F92945FC194DBA4B8E8974C92034424DA51D3DD8CB5",
+        "guest_interaction_status": "72D883CCC54476AF25B2F9C964F10EC2AD8ED87A4CE3EC46D7B7D04F83C8F458",
+        "aiwnios_preflight_log": "49186192E2065C054CE34D998389F5FDEE912CDD01DCFEC30C39767A38115F4A",
+        "aiwnios_preflight_command": "F7270591C62677F3BF6BA7F8E2F38C02B43859B49AED36474565BDBF64C1B1EC",
+        "aiwnios_preflight_exit": "13BF7B3039C63BF5A50491FA3CFD8EB4E699D1BA1436315AEF9CBE5711530354",
+        "overlay": "0DDA5EE426C0595A4377E7606ACA86CEFD2010C10758E82DB6A4EAF663AFAFBF"
+      },
+      "experimental_results": {
+        "model_host_validation": "Passed: v1, 80-byte header, dtype FP32, architecture/tokenizer ids 0/0, dimensions 128/128/64/256, 172544 parameters, 690176 payload bytes.",
+        "host_staging": "Passed exact host readback of TLMTEST.HC (25822 bytes) and MODEL.TER (690256 bytes); FAT chains and both FAT mirrors validated; existing helper entry preserved.",
+        "aiwnios_preflight": "Exit 0, no HolyC syntax/compiler error; emitted known T:/Headers.HH and God startup diagnostics and no smoke markers. Compile/load preflight only.",
+        "guest_mount": "C mounted as FAT32 from ATA primary IDE device 1 (Base0 0x1F0, Base1 0x3F4, unit 0).",
+        "guest_file_preflight": "Not established. UI input operation timed out before a command result; command was not submitted with Return. Partial command buffer state is unknown.",
+        "RunFile": "Not submitted.",
+        "model_load_inference": "Not attempted; no generated bytes or model quality evidence.",
+        "shutdown": "HMP quit completed; QEMU PID 26188 absent. qemu-img check reported no errors. TempleOS ISO, raw FAT32 base, overlay, bundle, and model hashes match before/after."
+      },
+      "limitations": [
+        "No guest file-read, model-load, inference, or output evidence.",
+        "Host Aiwnios preflight used an isolated path-adjusted copy (C:/ to T:/) and did not invoke the smoke wrapper; it is not original TempleOS evidence.",
+        "No original source or checkpoint was modified."
+      ],
+      "promotion_decision": "No native model compatibility claim; smoke stopped before guest file preflight.",
+      "reports": [
+        "templeos/runs/original-templeos-model-v1-smoke-20261128T164649Z-8b37c1/REPORT.md"
+      ]
+    }
+  ]
+}

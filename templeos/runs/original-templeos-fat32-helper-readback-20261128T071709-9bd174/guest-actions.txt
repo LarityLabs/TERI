@@ -1,0 +1,4 @@
+Attempt 1: helper raw plus both CDs explicitly readonly=on and global -snapshot; QEMU exited before guest UI with `Block node is read-only` (PID 37468 absent).
+Attempt 2: same readonly inputs, -snapshot omitted; same stderr before guest UI (PID 30204 absent).
+Attempt 3: helper qcow2 overlay backed by helper-fat32.raw on IDE0; original TempleOS ISO and Joliet ISO readonly=on on IDE indices 2 and 3; -net none, TCG; no global -snapshot. Mount; uppercase autocomplete verified. Chose C, partition 1, ATARep device1 primary IDE unit0. Drive table showed C FAT32 and U ISO9660 ATAPI. #include "C:/FILESYSI.HC" failed with `ERROR: Expecting type at "CISO1Date"`. Stopped without ISO1FileRead or any guest write/format/partition command.
+QEMU HMP quit; PID 38624 absent.

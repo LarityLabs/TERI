@@ -1,0 +1,1 @@
+python "D:\TERI\templeos\runs\original-templeos-readonly-iso-20261128T060641-4e81d2\build_iso9660.py" "D:\TERI\templeos\runs\original-templeos-readonly-iso-20261128T060641-4e81d2\HelloWorld.HC" "D:\TERI\templeos\runs\original-templeos-readonly-iso-20261128T060641-4e81d2\teri-hello.iso"

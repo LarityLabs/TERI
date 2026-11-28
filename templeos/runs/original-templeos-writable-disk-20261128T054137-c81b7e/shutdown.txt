@@ -1,0 +1,5 @@
+HMP command: quit
+monitor_listener_remaining=False
+qemu_pid_remaining=False
+size_bytes=134217728
+post_run_sha256=254BCC3FC4F27172636DF4BF32DE9F107F620D559B20D760197E452B97453917

@@ -1,0 +1,8 @@
+HMP key sequence sent:
+- sendkey n; sendkey ret (decline installation)
+- sendkey n; sendkey ret (decline tour)
+- sendkey shift-d; sendkey s; sendkey k; sendkey shift-p; sendkey r; sendkey t; sendkey semicolon; sendkey ret (enter DskPrt;)
+- sendkey y; sendkey ret (accept documented DskPrt warning)
+- sendkey c; sendkey ret (select C: at Mount Drives)
+
+No other guest keys were sent. No file input, formatting command, partition-size input, or compile/run action was sent.

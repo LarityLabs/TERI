@@ -1,0 +1,12 @@
+{
+  "run": "D:\\TERI\\templeos\\runs\\original-templeos-blkread-joliet-final-20261128T080420-cfb29d",
+  "qemu_pid": 24900,
+  "qemu_pid_absent": true,
+  "include_command": "#include \"C:/ISOPROBE.HC\";",
+  "include_return_clean": true,
+  "probe_invocations": 1,
+  "probe_result": "ERROR: Undefined identifier at ; after IsoProbe",
+  "blkread_invoked": false,
+  "guest_payload_readback": false,
+  "shutdown": "HMP quit"
+}

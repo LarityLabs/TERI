@@ -1,0 +1,12 @@
+{
+  "scope": "host-only image/source comparison; no guest payload read",
+  "iso_sha256": "5F14D4BA3358EE465949F5F900491F78AA28814B0344B12FFA24A57F40DE4675",
+  "extent": 25,
+  "payload_offset_bytes": 51200,
+  "payload_size": 25,
+  "payload_sha256": "19DE815AD440C4521E7016127415BA6E248EA0726B9C4352D0A9895603163796",
+  "source_path": "D:\\TERI\\templeos\\runs\\original-templeos-blkread-joliet-probe-20261128T074146-e70db2\\HELLO.HC",
+  "source_size": 25,
+  "source_sha256": "19DE815AD440C4521E7016127415BA6E248EA0726B9C4352D0A9895603163796",
+  "bytes_equal": true
+}

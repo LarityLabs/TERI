@@ -1,0 +1,5 @@
+Guest prompt sequence: decline hard-drive install with n; decline tour with n; T:/Home shell.
+At T:/Home, HMP `sendkey shift-m` produced uppercase M. Typed `ount`, removed `;`, captured autocomplete showing highlighted `Mount` match (`mount-completion.png`), then re-added `;`, captured `mount-ready.png`, and submitted.
+Mount Drives prompt appeared. Selected U; guest asked p to probe or s to skip; selected p. ATARep listed device 1 as secondary IDE unit 0 and device 2 as secondary IDE unit 1. Selected 2. Defined drive table showed U ISO9660 ATAPI; pressed Return to exit Mount.
+At T:/Home, staged guest-readback-command.txt and inspected screenshot. Submitted once. Guest output: `ERROR: Invalid val at "ISO1FileRead"`; `ERROR: Compiler Parse Error at "ISO1FileRead"`; compiler exception trace. No guest file read or source compile/execute occurred. Stopped.
+Sent HMP info block, then HMP quit. Follow-up process check found QEMU PID 30120 absent.

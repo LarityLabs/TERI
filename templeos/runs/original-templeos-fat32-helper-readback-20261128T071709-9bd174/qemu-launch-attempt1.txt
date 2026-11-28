@@ -1,0 +1,4 @@
+Attempt 1 launch invocation (failed before a guest window opened): command-attempt1-with-snapshot.txt
+Requested protection: helper FAT32, original TempleOS ISO, and Joliet ISO all `readonly=on`; global `-snapshot`; `-net none`; TCG.
+Observed stderr: `qemu-system-x86_64.exe: Block node is read-only`
+Recorded process ID: 37468; process absent after failure. No guest interaction occurred.

@@ -1,0 +1,33 @@
+{
+  "overlay_export_size": 67108864,
+  "partition_start_lba": 2048,
+  "spc": 1,
+  "reserved_sectors": 32,
+  "fat_copies": 2,
+  "fat_sectors": 993,
+  "helper_alias": "ISOPROBE.HC",
+  "helper_old_size": 1524,
+  "helper_new_size": 2008,
+  "helper_sha256": "7C26DBB5EAE823A9E62701DC9BD275A045001B83C05EABC26B5ADD2AEF8EB70A",
+  "readback_exact": true,
+  "helper_first_cluster": 3,
+  "old_chain": [
+    3,
+    4,
+    5
+  ],
+  "new_clusters_allocated_in_overlay": [
+    6
+  ],
+  "final_chain": [
+    3,
+    4,
+    5,
+    6
+  ],
+  "root_directory_entry_offset": 0,
+  "target_guest_path": "C:/RUN162048.HC",
+  "target_precreation": "not created by host staging",
+  "writes_confined_to_fresh_qcow2_overlay": true,
+  "raw_backing_access": "readonly"
+}

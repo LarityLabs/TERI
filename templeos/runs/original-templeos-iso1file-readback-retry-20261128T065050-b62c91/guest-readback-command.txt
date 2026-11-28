@@ -1,0 +1,1 @@
+I64 size,attr,i; U64 h; U8 *b; b=ISO1FileRead(Let2Drv('U'),"/","HELLO.HC",&size,&attr); if(b){h=0xCBF29CE484222325;for(i=0;i<size;i++)h=(h^b[i])*0x100000001B3;Print("SIZE=%d ATTR=%X FNV1A64=%X TEXT=[%s]",size,attr,h,b);Free(b);}else Print("READ=NULL SIZE=%d ATTR=%X",size,attr);

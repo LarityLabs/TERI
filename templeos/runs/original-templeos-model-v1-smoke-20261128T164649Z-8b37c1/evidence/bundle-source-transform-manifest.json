@@ -1,0 +1,85 @@
+{
+  "bundle_path": "D:\\TERI\\templeos\\runs\\original-templeos-model-v1-smoke-20261128T164649Z-8b37c1\\TLMTEST.HC",
+  "bundle_size": 25822,
+  "bundle_sha256": "00E96ACBF96604E60D446ACC399AEC212144D7C4CA57EA89160F687F71DC63AC",
+  "model_path": "D:\\TERI\\templeos\\runs\\original-templeos-model-v1-smoke-20261128T164649Z-8b37c1\\inputs\\MODEL.TER",
+  "model_size": 690256,
+  "model_sha256": "66380B5E8EBF28134A3D18D602EB029F5E9FFFBA47872C6E8F8EE6FE8AFF4CE6",
+  "assembly_order": [
+    "TLMSha256.HC",
+    "TLMModelV1.HC",
+    "TLMTokenizer.HC",
+    "TLMGeneration.HC",
+    "TempleLM.HC",
+    "TempleLMAppSmoke.HC"
+  ],
+  "sources": [
+    {
+      "source_path": "D:\\TERI\\templeos\\src\\TLMSha256.HC",
+      "original_size": 3661,
+      "original_sha256": "DD37073FBC2BEBEA2EE2D152405966DCB1AA6FED3D8769567C47439F536D0813",
+      "include_lines_removed": 0,
+      "model_path_replacements": 0,
+      "generated_instrumentation": "none",
+      "transformed_size": 3661,
+      "transformed_sha256": "DD37073FBC2BEBEA2EE2D152405966DCB1AA6FED3D8769567C47439F536D0813"
+    },
+    {
+      "source_path": "D:\\TERI\\templeos\\src\\TLMModelV1.HC",
+      "original_size": 9715,
+      "original_sha256": "68CC2BC3433ECDFD897B0A05755262581F56F849F4765BA2B7D4FE12F980D0ED",
+      "include_lines_removed": 0,
+      "model_path_replacements": 0,
+      "generated_instrumentation": "none",
+      "transformed_size": 9715,
+      "transformed_sha256": "68CC2BC3433ECDFD897B0A05755262581F56F849F4765BA2B7D4FE12F980D0ED"
+    },
+    {
+      "source_path": "D:\\TERI\\templeos\\src\\TLMTokenizer.HC",
+      "original_size": 1345,
+      "original_sha256": "4D3F659850D42A659D7AE0F2FC6B5E3935D69A4D4F0863C6537B6C71446FE169",
+      "include_lines_removed": 0,
+      "model_path_replacements": 0,
+      "generated_instrumentation": "none",
+      "transformed_size": 1345,
+      "transformed_sha256": "4D3F659850D42A659D7AE0F2FC6B5E3935D69A4D4F0863C6537B6C71446FE169"
+    },
+    {
+      "source_path": "D:\\TERI\\templeos\\src\\TLMGeneration.HC",
+      "original_size": 6699,
+      "original_sha256": "98131803586CED4E6D01C1E1A36E7E426FC7C03802B0D9199E8A8B5B30CEC274",
+      "include_lines_removed": 0,
+      "model_path_replacements": 0,
+      "generated_instrumentation": "none",
+      "transformed_size": 6699,
+      "transformed_sha256": "98131803586CED4E6D01C1E1A36E7E426FC7C03802B0D9199E8A8B5B30CEC274"
+    },
+    {
+      "source_path": "D:\\TERI\\templeos\\apps\\TempleLM.HC",
+      "original_size": 3435,
+      "original_sha256": "473E739D0437F199E4BFF76DA7A79CCE4FAF40B31F50257C2739D88EDD4E5041",
+      "include_lines_removed": 4,
+      "model_path_replacements": 1,
+      "generated_instrumentation": "none",
+      "transformed_size": 3298,
+      "transformed_sha256": "326EB73CE46E53A0B929F0216ED45913EDA6B5D3983D5CDAB6C680BAD8308D61"
+    },
+    {
+      "source_path": "D:\\TERI\\experiments\\m1-templelm-chat-smoke-20261128\\TempleLMAppSmoke.HC",
+      "original_size": 790,
+      "original_sha256": "A195AA51A2F09B4B8EB1753405279148B2DCFDB5C2AACD60CFB1E789D10A1058",
+      "include_lines_removed": 1,
+      "model_path_replacements": 1,
+      "generated_instrumentation": "MODEL_HEADER and REPLY_HEX output; wrapper TLMNativeSmoke",
+      "transformed_size": 1099,
+      "transformed_sha256": "B2BC1B39B8822EAB56563639A24C3FDE3CAC6DD9BDE2E14924B6F18F25C1AAEB"
+    }
+  ],
+  "bundle_transformations": [
+    "removed #include directive lines in copied sources",
+    "replaced copied T:/model.teri paths with C:/MODEL.TER",
+    "wrapped copied smoke statements in generated U0 TLMNativeSmoke so RunFile last-function invocation runs only the bounded smoke",
+    "generated MODEL_HEADER and REPLY_HEX prints in copied smoke",
+    "original sources and checkpoint left unchanged"
+  ]
+}

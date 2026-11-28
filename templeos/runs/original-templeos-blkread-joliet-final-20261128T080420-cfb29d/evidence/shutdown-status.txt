@@ -1,0 +1,3 @@
+HMP command: quit
+PID: 24900
+Status: PROCESS_ABSENT

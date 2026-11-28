@@ -1,0 +1,9 @@
+Interactive sequence (HMP sendkey events; see `tools/sendkeys.py` and `tools/type-guest-command.py`)
+- `n` at hard-drive install prompt
+- `n` at Take Tour prompt
+- `shift-m`, `o`, `u`, `n`, `t`, then `semicolon`, `ret` for `Mount;`
+- `c`, enter partition `1`, return; enter detected ATA device number `1` at Base0 prompt
+- `u`, `p`, enter detected ATAPI device number `3` at Base0 prompt; return to exit Mount
+- Typed include line `#include "C:/ISOPROBE.HC"` with `tools/type-guest-command.py`; the captured actual line visibly has an extra trailing `C` after the closing quote.
+- One invocation: `IsoProbe;`; returned `ERROR: Undefined identifier at "IsoProbe"`. No retry.
+- HMP `quit`; process PID 3544 absent after exit.

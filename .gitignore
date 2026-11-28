@@ -1,0 +1,62 @@
+__pycache__/
+.pytest_cache/
+.venv/
+
+# Local-only baselines, datasets, third-party source, and build toolchains.
+/baseline/
+/datasets/
+/dependencies/
+/toolchain/
+/aiwnios/
+# The local artifact manifest includes hashes for unpublished artifacts.
+/ARTIFACT_MANIFEST.json
+/experiments/m0-reproduction/TERRY-v003/
+/experiments/m1-format-smoke/aiwnios-*/
+/experiments/m1-templelm-chat-smoke-20261128/run/
+/experiments/m2-inference-microbenchmark-20261128/run/
+
+# Original TempleOS images and retained migration/runtime artifacts.
+/templeos/iso/
+/experiments/m0-reproduction/TERRY-v003/
+/migration/source-inventory.jsonl
+/migration/robocopy.log
+/migration/*.tmp
+
+# Checkpoints and model exports stay local pending rights review.
+**/checkpoints/
+**/exports/
+**/*.pt
+**/*.pth
+**/*.teri
+**/*.TER
+
+# Generated emulator/build outputs and large experiment captures.
+**/*.bin
+**/*.exe
+**/*.dll
+**/*.raw
+**/*.qcow2
+**/*.img
+**/*.iso
+**/*.ISO
+**/*.ppm
+**/*.bmp
+**/*.png
+**/*.wav
+**/*.zip
+**/*.Z
+**/*.log
+**/*.jsonl
+**/*.pid
+**/aiwnios-run*/
+**/aiwnios-debug-run*/
+**/aiwnios-dynamic-run*/
+**/build-*/
+**/source/
+**/pinned-source/
+
+# This report retains the audit; the CSV contains snippets from the uncleared corpus.
+/research/corpus_near_duplicate_scan_2026-11-28/high_similarity_pairs.csv
+
+# Temporary outputs.
+*.tmp

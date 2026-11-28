@@ -1,0 +1,19 @@
+image: D:\TERI\templeos\runs\original-templeos-blkread-joliet-probe-20261128T074146-e70db2\helper-fat32-overlay.qcow2
+file format: qcow2
+virtual size: 64 MiB (67108864 bytes)
+disk size: 192 KiB
+cluster_size: 65536
+backing file: D:\TERI\templeos\runs\original-templeos-blkread-joliet-probe-20261128T074146-e70db2\helper-fat32.raw
+backing file format: raw
+Format specific information:
+    compat: 1.1
+    compression type: zlib
+    lazy refcounts: false
+    refcount bits: 16
+    corrupt: false
+    extended l2: false
+Child node '/file':
+    filename: D:\TERI\templeos\runs\original-templeos-blkread-joliet-probe-20261128T074146-e70db2\helper-fat32-overlay.qcow2
+    protocol type: file
+    file length: 192 KiB (197120 bytes)
+    disk size: 192 KiB

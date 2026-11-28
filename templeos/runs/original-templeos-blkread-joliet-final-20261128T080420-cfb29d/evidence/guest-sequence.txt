@@ -1,0 +1,8 @@
+Install prompt: `n`
+Tour prompt: `n`
+At `T:/Home>`: uppercase `Mount;` with visible autocomplete, then Return
+C mapping: partition `1`, probe `p`, ATA detected device `1`
+U mapping: probe `p`, ATAPI detected device `3`
+After screen confirms `T:/Home>`: exact `#include "C:/ISOPROBE.HC";`, then Return
+After clean prompt: exact `IsoProbe;`, then Return once
+Shutdown: HMP `quit`; PID 24900 absent

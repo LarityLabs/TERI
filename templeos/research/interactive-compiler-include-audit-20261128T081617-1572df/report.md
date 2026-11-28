@@ -1,0 +1,40 @@
+# TempleOS V5.03 interactive include / undefined-function audit
+
+**Scope:** source-only audit of the pinned TempleOS V5.03 tree. No VM was launched and no guest read or execution is established by this report.
+
+## Provenance
+
+- Repository: https://github.com/cia-foundation/TempleOS
+- Pinned commit: c26482bb6ad3f80106d28504ec5db3c6a360732c
+- Local detached source checkout: [D:\TERI\templeos\research\interactive-compiler-include-audit-20261128T081617-1572df\source](source)
+- The lines below link to this exact commit, not a moving branch.
+
+## Findings
+
+1. **A prompt returning is not proof that the include defined a function.** Lex handles #include by resolving the path, calling FileRead, and passing its return directly to LexIncludeStr ([Lex.HC L686-L709](https://github.com/cia-foundation/TempleOS/blob/c26482bb6ad3f80106d28504ec5db3c6a360732c/Compiler/Lex.HC#L686-L709)). FileRead returns NULL when it cannot find a file and prints a diagnostic; for unsupported filesystem types it prints File System Not Supported and likewise may leave the result null ([DskFile.HC L17-L36, L39-L62](https://github.com/cia-foundation/TempleOS/blob/c26482bb6ad3f80106d28504ec5db3c6a360732c/Kernel/BlkDev/DskFile.HC#L17-L36)). LexIncludeStr pushes that buffer without checking it ([Lex.HC L293-L303](https://github.com/cia-foundation/TempleOS/blob/c26482bb6ad3f80106d28504ec5db3c6a360732c/Compiler/Lex.HC#L293-L303)); the scanner treats NUL/end-of-buffer as end of the included stream and pops back to its parent ([Lex.HC L107-L123, L213-L224](https://github.com/cia-foundation/TempleOS/blob/c26482bb6ad3f80106d28504ec5db3c6a360732c/Compiler/Lex.HC#L107-L123)). Thus a failed/empty include can return to the prompt without defining IsoProbe. Check the screen/transcript for the file-read diagnostic; “no compiler error” alone does not establish the file was read.
+
+2. **The ExePutS include wrapper catches compiler exceptions.** ExeFile constructs the same semicolon-terminated include form and calls ExePutS ([CMain.HC L614-L622](https://github.com/cia-foundation/TempleOS/blob/c26482bb6ad3f80106d28504ec5db3c6a360732c/Compiler/CMain.HC#L614-L622)). ExePutS executes Lex and ExeCmdLine, but catches Compiler and Break, marks the exception caught, and returns 0 ([CMain.HC L571-L603](https://github.com/cia-foundation/TempleOS/blob/c26482bb6ad3f80106d28504ec5db3c6a360732c/Compiler/CMain.HC#L571-L603)). The interactive loop then continues with a fresh compiler context ([KTask.HC L384-L403](https://github.com/cia-foundation/TempleOS/blob/c26482bb6ad3f80106d28504ec5db3c6a360732c/Kernel/KTask.HC#L384-L403)). A returned prompt therefore does not establish that compilation completed; preserve the full display/transcript around the include.
+
+3. **A non-public definition should still resolve on the same task if it was actually compiled.** CmpCtrlNew initializes its compiler hash-table references from Fs->hash_table ([Lex.HC L28-L55](https://github.com/cia-foundation/TempleOS/blob/c26482bb6ad3f80106d28504ec5db3c6a360732c/Compiler/Lex.HC#L28-L55)); the prompt loop creates/destroys a new CCmpCtrl for each line while continuing in that same task ([KTask.HC L384-L403](https://github.com/cia-foundation/TempleOS/blob/c26482bb6ad3f80106d28504ec5db3c6a360732c/Kernel/KTask.HC#L384-L403)). Function parsing adds named functions to cc->htc.glbl_hash_table ([PrsStmt.HC L62-L110](https://github.com/cia-foundation/TempleOS/blob/c26482bb6ad3f80106d28504ec5db3c6a360732c/Compiler/PrsStmt.HC#L62-L110)), and PrsFun compiles the body and fills its executable address ([PrsStmt.HC L140-L206](https://github.com/cia-foundation/TempleOS/blob/c26482bb6ad3f80106d28504ec5db3c6a360732c/Compiler/PrsStmt.HC#L140-L206)). Since the ordinary compiler context uses the task hash table, a successfully compiled U0 IsoProbe(){...} should remain available to the next line in that same task. public sets the HTf_PUBLIC flag ([PrsStmt.HC L1083-L1085](https://github.com/cia-foundation/TempleOS/blob/c26482bb6ad3f80106d28504ec5db3c6a360732c/Compiler/PrsStmt.HC#L1083-L1085)); the inspected path does not show it as a prerequisite for same-task lookup. **Confidence: high** on the same-task conclusion; other-task visibility is outside this test.
+
+4. **RunFile is the source-provided load-and-call path.** RunFile calls ExeFile and then LastFun(argc,argv) ([CMain.HC L625-L629](https://github.com/cia-foundation/TempleOS/blob/c26482bb6ad3f80106d28504ec5db3c6a360732c/Compiler/CMain.HC#L625-L629)); RunFile2 is the throwing variant ([CMain.HC L667-L670](https://github.com/cia-foundation/TempleOS/blob/c26482bb6ad3f80106d28504ec5db3c6a360732c/Compiler/CMain.HC#L667-L670)). CompilerB.HH publicly declares these helpers ([CompilerB.HH L1-L13](https://github.com/cia-foundation/TempleOS/blob/c26482bb6ad3f80106d28504ec5db3c6a360732c/Compiler/CompilerB.HH#L1-L13)), and the existing PopUpRunFile application follows the same ExeFile2(...); LastFun(...) pattern ([DocPopUp.HC L304-L314](https://github.com/cia-foundation/TempleOS/blob/c26482bb6ad3f80106d28504ec5db3c6a360732c/Adam/DolDoc/DocPopUp.HC#L304-L314)). This is stronger source evidence for invoking the last function from a file than relying on a separate typed identifier lookup; it still depends on the file being read and compiling.
+
+5. **A top-level marker in the included source can distinguish include execution from function lookup.** ExeCmdLine compiles each statement and calls its generated code ([KTask.HC L302-L365](https://github.com/cia-foundation/TempleOS/blob/c26482bb6ad3f80106d28504ec5db3c6a360732c/Kernel/KTask.HC#L302-L365)); included source is pushed onto the same lexer stream ([Lex.HC L293-L303](https://github.com/cia-foundation/TempleOS/blob/c26482bb6ad3f80106d28504ec5db3c6a360732c/Compiler/Lex.HC#L293-L303)). Therefore a harmless top-level Print("include reached"); would run as part of the include stream and avoid depending on a later symbol lookup. This is a diagnostic option, not evidence that the prior source reached that point.
+
+## Assessment and smallest safe next test
+
+Most plausible source-supported explanations are: (a) FileRead("C:/ISOPROBE.HC") did not return the probe text (missing path, unreadable/unrecognized mounted volume); or (b) compilation raised an error that ExePutS caught, after which the later prompt line correctly found no function. A stale or empty file has the same observable effect. The source audit does **not** determine which occurred in the last VM, because it cannot establish the guest's actual path bytes or full screen output.
+
+For a future separately authorized, bounded guest attempt, first query the transfer file on C: with a size/readback check. If it is present and matches the host artifact, the smallest source-aligned invocation is a single RunFile("C:/ISOPROBE.HC"); call, with the complete display captured through return; that uses LastFun instead of an independent name lookup. A simple top-level marker is the smallest diagnostic if the immediate goal is only to prove that the include stream was read and executed. Adding public alone is not recommended as a fix for same-task undefined lookup: the audited parser already places a successfully compiled function in the current task hash table.
+
+## Key pinned source references
+
+- [Lex.HC](https://github.com/cia-foundation/TempleOS/blob/c26482bb6ad3f80106d28504ec5db3c6a360732c/Compiler/Lex.HC)
+- [DskFile.HC](https://github.com/cia-foundation/TempleOS/blob/c26482bb6ad3f80106d28504ec5db3c6a360732c/Kernel/BlkDev/DskFile.HC)
+- [CMain.HC](https://github.com/cia-foundation/TempleOS/blob/c26482bb6ad3f80106d28504ec5db3c6a360732c/Compiler/CMain.HC)
+- [KTask.HC](https://github.com/cia-foundation/TempleOS/blob/c26482bb6ad3f80106d28504ec5db3c6a360732c/Kernel/KTask.HC)
+- [PrsStmt.HC](https://github.com/cia-foundation/TempleOS/blob/c26482bb6ad3f80106d28504ec5db3c6a360732c/Compiler/PrsStmt.HC)
+- [CompilerB.HH](https://github.com/cia-foundation/TempleOS/blob/c26482bb6ad3f80106d28504ec5db3c6a360732c/Compiler/CompilerB.HH)
+- [DocPopUp.HC](https://github.com/cia-foundation/TempleOS/blob/c26482bb6ad3f80106d28504ec5db3c6a360732c/Adam/DolDoc/DocPopUp.HC)
+
+

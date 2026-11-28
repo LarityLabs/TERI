@@ -1,0 +1,4 @@
+Staging command: python tools/stage-helper-extend-chain.py 10809
+Result: failed before QEMU launch. The script had written the helper data and modified FAT sectors in the fresh QCOW2 overlay, then raised:
+TypeError: argument must be read-write bytes-like object, not bytes
+at the root-directory size update. Therefore helper staging/readback validation did not pass. No QEMU guest ran and no guest writes occurred.

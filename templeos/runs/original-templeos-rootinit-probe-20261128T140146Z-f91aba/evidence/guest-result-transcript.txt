@@ -1,0 +1,4 @@
+Single submitted command: see `filecheck-command.txt`.
+Guest result: HolyC compiler parse error; screenshot `filecheck-result.png` visibly reports `Error at "else"` / missing expression at `else`.
+No FileRead size/prefix result was established. `RunFile` and `IsoProbe` were not invoked.
+Shutdown: HMP `quit`; QEMU PID 33276 absent (`qemu-shutdown-status.txt`).

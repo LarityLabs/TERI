@@ -1,0 +1,41 @@
+{
+  "block_size": 2048,
+  "block_sha256": "86893401FEFBD4C043869905EE004112E06C02485C8CB423880E57DCAE7B8699",
+  "record_offset": 68,
+  "record_length": 54,
+  "name_length": 20,
+  "name_utf16be": "HELLO.HC;1",
+  "helper_character_compare_start": 102,
+  "helper_first_character_bytes": [
+    "48",
+    "00"
+  ],
+  "helper_character_match": false,
+  "correct_character_compare_start": 101,
+  "correct_first_character_bytes": [
+    "00",
+    "48"
+  ],
+  "correct_character_match": true,
+  "correct_semicolon_bytes": [
+    "00",
+    "3B"
+  ],
+  "correct_version_bytes": [
+    "00",
+    "31"
+  ],
+  "helper_semicolon_bytes_tested": [
+    "3B",
+    "00"
+  ],
+  "helper_version_bytes_tested": [
+    "31",
+    "00"
+  ],
+  "extent_little": 25,
+  "extent_big": 25,
+  "size_little": 25,
+  "size_big": 25,
+  "expected_record_checks_pass": true
+}

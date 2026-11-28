@@ -1,0 +1,7 @@
+{
+  "sourceCommit": "c26482bb6ad3f80106d28504ec5db3c6a360732c",
+  "sourceCheckout": "D:\\TERI\\templeos\\research\\interactive-compiler-include-audit-20261128T081617-1572df\\source",
+  "run": "D:\\TERI\\templeos\\runs\\original-templeos-runfile-20261128T132618Z-5c29a2",
+  "scope": "read-only source/evidence audit; no QEMU",
+  "reportSha256": "479D10CDCF1EBE5A2E5B4A687C482A69F2AA5D4B281D6590A62B0899D0260F20"
+}

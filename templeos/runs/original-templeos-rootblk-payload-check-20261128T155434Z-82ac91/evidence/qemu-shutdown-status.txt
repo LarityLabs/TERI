@@ -1,0 +1,2 @@
+HMP command: quit to TCP monitor 127.0.0.1:4550.
+The monitor connection reset as QEMU exited. PID from qemu.pid is absent.

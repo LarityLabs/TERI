@@ -1,0 +1,4 @@
+HMP quit command sent to 127.0.0.1:4551.
+QEMU process for run absent: True
+QEMU PID(s) still present: 
+NBD process absent: True

@@ -1,0 +1,45 @@
+{
+  "checkpoint": {
+    "dimensions": {
+      "context_len": 64,
+      "embed_dim": 128,
+      "ff_dim": 256,
+      "vocab_size": 128
+    },
+    "parameter_count": 172544,
+    "path": "D:\\TERI\\baseline\\TERRY-v003\\checkpoint.pt",
+    "step": 1000
+  },
+  "checks": {
+    "checkpoint_dimensions_match": true,
+    "checkpoint_parameter_count_matches": true,
+    "checkpoint_payload_matches": true,
+    "header_and_payload_integrity": true
+  },
+  "model": {
+    "architecture": "single-layer-single-head-decoder-transformer-v1",
+    "architecture_code": 1,
+    "context_len": 64,
+    "dtype": "fp64",
+    "dtype_code": 2,
+    "dtype_encoding": "IEEE-754 binary64 little-endian",
+    "embed_dim": 128,
+    "ff_dim": 256,
+    "file_bytes": 1380432,
+    "file_sha256": "03C692BDFB97CAE34B8B302EF009782E61765306BF033B3E8CE1633A609EB67C",
+    "format": "TERIModel",
+    "header_bytes": 80,
+    "integrity": "verified",
+    "parameter_count": 172544,
+    "payload_bytes": 1380352,
+    "payload_sha256": "D882184BAF51500BECE132ABD5874FCDCB02D32708284E09CB4F5AB62C3FF285",
+    "tokenizer": "ascii128-nonascii-to-question-mark-v1",
+    "tokenizer_code": 1,
+    "version": 1,
+    "vocab_size": 128
+  },
+  "operation": "verify",
+  "status": "verified",
+  "historical_execution_workspace": "D:\\Lari-workspace\\TERI",
+  "current_artifact_workspace": "D:\\TERI"
+}

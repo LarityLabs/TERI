@@ -1,0 +1,3 @@
+QEMU 11.1.3 monitor - type 'help' for more information
+(qemu) 
+PID_ABSENT

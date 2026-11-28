@@ -1,0 +1,24 @@
+#include "T:/src/TLMSha256.HC";
+U8 digest[32];
+U8 abc[3];
+U8 empty[1];
+I64 i;
+U32 rotation;
+U32 shifted;
+U32 overflow;
+rotation=TLMRotR32(0x12345678,8);
+shifted=0xBB67AE85>>8;
+overflow=0xFFFFFFFF; overflow+=1;
+"ROTR=%X\n",rotation;
+"ROTRHI=%X\n",TLMRotR32(0xBB67AE85,6);
+"SHIFT=%X\n",shifted;
+"OVERFLOW=%X\n",overflow;
+"XOR=%X\n",0xF0F0F0F0^0x0FF00FF0;
+"SIZE=%d\n",sizeof(U32);
+abc[0]=0x61; abc[1]=0x62; abc[2]=0x63;
+TLMSha256(abc,3,digest);
+"ABC "; for(i=0;i<32;i++) "%02X",digest[i]; "\n";
+TLMSha256(empty,0,digest);
+"EMPTY "; for(i=0;i<32;i++) "%02X",digest[i]; "\n";
+Exit;
+

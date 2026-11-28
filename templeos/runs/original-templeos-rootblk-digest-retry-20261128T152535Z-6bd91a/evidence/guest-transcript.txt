@@ -1,0 +1,9 @@
+T:/Home> FileRead preflight output
+SIZE=1273 PREFIX=U0 IsoProbe()
+
+T:/Home> RunFile("C:/ISOPROBE.HC"); output
+FNV_TEST_OK
+ISO_META fs=3 root=220000 spc=4
+BLOCK_FNV64=B82532294E6D8BDA
+BLOCK_FNV_MATCH
+HELLO_RECORD_NOT_FOUND

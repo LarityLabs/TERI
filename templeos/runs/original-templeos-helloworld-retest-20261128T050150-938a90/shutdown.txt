@@ -1,0 +1,3 @@
+HMP command: quit`r`nQEMU 11.1.3 monitor - type 'help' for more information
+(qemu) q[K[Dqu[K[D[Dqui[K[D[D[Dquit[K
+

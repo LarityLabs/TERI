@@ -1,0 +1,45 @@
+{
+  "artifacts_sha256": {
+    "D:\\TERI\\aiwnios\\worktree\\Aiwnios-main\\aiwnios.exe": "118A9855EE685DB040F19F388EEE99822038206C82B2A69929B963CD14CC0DC2",
+    "D:\\TERI\\experiments\\m1-templelm-chat-smoke-20261128\\TempleLMAppSmoke.HC": "A195AA51A2F09B4B8EB1753405279148B2DCFDB5C2AACD60CFB1E789D10A1058",
+    "D:\\TERI\\experiments\\m1-templelm-chat-smoke-20261128\\aiwnios-run.log": "1A7E7264BC18D44F5A4B64A77325490670F5C99C2446118DFDDF040266859349",
+    "D:\\TERI\\experiments\\m1-templelm-chat-smoke-20261128\\run\\HCRT2.BIN": "1E9A65399519C6FE1F0A82ED1F174DCE056E1867F8962F1D3D8E62D0D33DCEDD",
+    "D:\\TERI\\experiments\\m1-templelm-chat-smoke-20261128\\run\\Registry.HC.Z": "A38C4006E95F01D261C2DD8413958B53BC8AB0DDAA8D9CE0AB5B8920314D7431",
+    "D:\\TERI\\experiments\\m1-templelm-chat-smoke-20261128\\run\\TempleLMAppSmoke.HC": "A195AA51A2F09B4B8EB1753405279148B2DCFDB5C2AACD60CFB1E789D10A1058",
+    "D:\\TERI\\experiments\\m1-templelm-chat-smoke-20261128\\run\\apps\\TempleLM.HC": "473E739D0437F199E4BFF76DA7A79CCE4FAF40B31F50257C2739D88EDD4E5041",
+    "D:\\TERI\\experiments\\m1-templelm-chat-smoke-20261128\\run\\model.teri": "66380B5E8EBF28134A3D18D602EB029F5E9FFFBA47872C6E8F8EE6FE8AFF4CE6",
+    "D:\\TERI\\experiments\\m1-templelm-chat-smoke-20261128\\run\\src\\TLMGeneration.HC": "98131803586CED4E6D01C1E1A36E7E426FC7C03802B0D9199E8A8B5B30CEC274",
+    "D:\\TERI\\experiments\\m1-templelm-chat-smoke-20261128\\run\\src\\TLMModelV1.HC": "68CC2BC3433ECDFD897B0A05755262581F56F849F4765BA2B7D4FE12F980D0ED",
+    "D:\\TERI\\experiments\\m1-templelm-chat-smoke-20261128\\run\\src\\TLMSha256.HC": "DD37073FBC2BEBEA2EE2D152405966DCB1AA6FED3D8769567C47439F536D0813",
+    "D:\\TERI\\experiments\\m1-templelm-chat-smoke-20261128\\run\\src\\TLMTokenizer.HC": "4D3F659850D42A659D7AE0F2FC6B5E3935D69A4D4F0863C6537B6C71446FE169",
+    "D:\\TERI\\experiments\\m1-templelm-chat-smoke-20261128\\run_smoke.py": "0086BBC446F36D74FF5DB1CE608B0E6A5811848BE863CCE11A28E9349FF5B362",
+    "D:\\TERI\\templeos\\apps\\TempleLM.HC": "473E739D0437F199E4BFF76DA7A79CCE4FAF40B31F50257C2739D88EDD4E5041"
+  },
+  "checks": {
+    "bounded_context_rejection": true,
+    "explicit_exit_command_recognized": true,
+    "pass_marker": true,
+    "synthetic_prompt_through_app_reply_function": true,
+    "verified_fixture_sha256": true
+  },
+  "command": [
+    "D:\\TERI\\aiwnios\\worktree\\Aiwnios-main\\aiwnios.exe",
+    "-t",
+    "D:/TERI/experiments/m1-templelm-chat-smoke-20261128/run",
+    "-c",
+    "TempleLMAppSmoke.HC"
+  ],
+  "exit_code": 0,
+  "experiment_id": "TERI-M1-TEMPLELM-CHAT-APP-SMOKE-20261128",
+  "limitations": [
+    "This executes the app's shared bounded reply and exit-command functions with synthetic input; the interactive GetStr/GetI64/GetF64 dialog was compiled but not manually driven.",
+    "The fixture is a tiny baseline smoke artifact; output quality is poor and greedy output is whitespace-heavy.",
+    "Aiwnios results do not establish compatibility or performance on original TempleOS, which remains gated by separate VM tests.",
+    "Aiwnios emits existing missing T:/Headers.HH and God startup diagnostics plus function-signature warnings."
+  ],
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.13.5 | packaged by Anaconda, Inc. | (main, Jun 12 2025, 16:37:03) [MSC v.1929 64 bit (AMD64)]",
+  "runtime": "Aiwnios on Windows x64; not original TempleOS",
+  "status": "pass",
+  "working_directory": "D:\\TERI\\experiments\\m1-templelm-chat-smoke-20261128\\run"
+}

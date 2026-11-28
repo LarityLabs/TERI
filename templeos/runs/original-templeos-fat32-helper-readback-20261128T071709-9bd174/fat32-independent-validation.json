@@ -1,0 +1,27 @@
+{
+  "image_bytes": 67108864,
+  "image_sha256": "589424E5D0C1A6EAA6CCC16367DB99DD2B9190CF2DDA30C155D1F00B478EB6A4",
+  "mbr_partition_type": "0xc",
+  "partition_start_lba": 2048,
+  "partition_sectors": 129024,
+  "fat32_cluster_count": 127006,
+  "fat_sectors": 993,
+  "fat_copies_equal": true,
+  "file_short_name": "FILESYSI.HC",
+  "file_size": 5420,
+  "file_sha256": "B3BBC53EDAB277F779769A051BCA12439E7E7080D5915FA05551436DE666853E",
+  "payload_matches_pinned_source": true,
+  "file_cluster_chain": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ]
+}

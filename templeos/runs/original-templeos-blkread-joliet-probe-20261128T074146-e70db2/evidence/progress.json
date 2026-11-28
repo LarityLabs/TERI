@@ -1,0 +1,13 @@
+{
+  "run": "D:\\TERI\\templeos\\runs\\original-templeos-blkread-joliet-probe-20261128T074146-e70db2",
+  "host_parse_passed": true,
+  "root_extent_2048": 24,
+  "root_size_bytes": 122,
+  "hello_extent_2048": 25,
+  "hello_size": 25,
+  "hello_sha256": "19DE815AD440C4521E7016127415BA6E248EA0726B9C4352D0A9895603163796",
+  "hello_fnv1a64": "30222AA5770EABEE",
+  "qemu_pid": 3544,
+  "qemu_pid_absent": true,
+  "stage": "Stopped after one Undefined identifier error at IsoProbe; no BlkRead executed; input hashes unchanged"
+}

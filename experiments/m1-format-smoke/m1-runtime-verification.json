@@ -1,0 +1,70 @@
+{
+  "artifacts": {
+    "experiments\\m1-format-smoke\\TERRY-v003-fp32.teri": {
+      "bytes": 690256,
+      "sha256": "66380B5E8EBF28134A3D18D602EB029F5E9FFFBA47872C6E8F8EE6FE8AFF4CE6"
+    },
+    "experiments\\m1-format-smoke\\TERRY-v003-fp64.teri": {
+      "bytes": 1380432,
+      "sha256": "03C692BDFB97CAE34B8B302EF009782E61765306BF033B3E8CE1633A609EB67C"
+    },
+    "experiments\\m1-format-smoke\\aiwnios-dynamic-final.log": {
+      "bytes": 917,
+      "sha256": "532921772DE686C2B3770F3524270D9FF7B8B80C45D65B6A8375A1DD4DB91619"
+    },
+    "experiments\\m1-format-smoke\\aiwnios-fp32-a-final.log": {
+      "bytes": 4340,
+      "sha256": "0B13424F1A1A246B242B8AC2B1C2F73EB5C3622007E3D9B88651F860806EEA41"
+    },
+    "experiments\\m1-format-smoke\\aiwnios-fp32-b-final.log": {
+      "bytes": 4340,
+      "sha256": "0B13424F1A1A246B242B8AC2B1C2F73EB5C3622007E3D9B88651F860806EEA41"
+    },
+    "experiments\\m1-format-smoke\\aiwnios-fp64-final.log": {
+      "bytes": 4341,
+      "sha256": "4D7E9D9C72AA735A9F9ACEF67AE8F17D7F85D98DC0A89523726698A28671DB2C"
+    },
+    "experiments\\m1-format-smoke\\aiwnios-generation-final.log": {
+      "bytes": 843,
+      "sha256": "7627CAC18126273FAE1B11CD542940893C6D710BA85519F360654C908E9ADFB8"
+    },
+    "experiments\\m1-format-smoke\\aiwnios-reject-final.log": {
+      "bytes": 950,
+      "sha256": "2A4FF3BC64A3B2CE360DBFD9307981B7E62CA5A13DC48726325CC9709450D877"
+    },
+    "experiments\\m1-format-smoke\\dynamic-fixture\\model.teri": {
+      "bytes": 868,
+      "sha256": "005CA5BC7CAD8778750377E7A1B2B74B09143F02AD1F3B228442BCD8F7B2C48D"
+    }
+  },
+  "checks": {
+    "all_aiwnios_process_exit_codes_zero": true,
+    "dynamic_dimension_parity_pass": true,
+    "fp32_a_parity_pass": true,
+    "fp32_b_parity_pass": true,
+    "fp32_checkpoint_payload_verified": true,
+    "fp32_repeated_process_logs_identical": true,
+    "fp64_checkpoint_payload_verified": true,
+    "fp64_parity_pass": true,
+    "generation_smoke_markers_complete": true,
+    "generation_smoke_no_failure_marker": true,
+    "rejection_smoke_markers_complete": true,
+    "rejection_smoke_no_failure_marker": true
+  },
+  "environment": "Aiwnios on Windows x64; not original TempleOS",
+  "evidence_limits": [
+    "Passing these smoke tests does not establish model quality or useful capabilities.",
+    "The baseline model still produces whitespace-heavy greedy output.",
+    "The tests do not qualify execution inside original TempleOS."
+  ],
+  "process_exit_codes": {
+    "dynamic": 0,
+    "fp32-a": 0,
+    "fp32-b": 0,
+    "fp64": 0,
+    "generation": 0,
+    "reject": 0
+  },
+  "schema_version": 1,
+  "status": "pass"
+}

@@ -1,0 +1,4 @@
+Host Aiwnios preflight command:
+D:\TERI\aiwnios\worktree\Aiwnios-main\aiwnios.exe -t D:\TERI\templeos\runs\original-templeos-model-v1-smoke-20261128T164649Z-8b37c1\aiwnios-preflight -c TLMTEST.HC
+Exit code: 0. Aiwnios emitted its known T:/Headers.HH and God startup diagnostics and no HolyC syntax/compiler error, but no APP_SMOKE markers; classify this as load/compile preflight only, not inference.
+The Aiwnios-only copy changes the generated bundle's C:/MODEL.TER path to T:/MODEL.TER. The original staged bundle is unchanged.

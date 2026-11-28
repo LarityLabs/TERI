@@ -1,0 +1,16 @@
+sendkey shift-apostrophe
+sendkey shift-h
+sendkey e
+sendkey l
+sendkey l
+sendkey o
+sendkey comma
+sendkey spc
+sendkey shift-w
+sendkey o
+sendkey r
+sendkey l
+sendkey d
+sendkey shift-1
+sendkey shift-apostrophe
+sendkey semicolon

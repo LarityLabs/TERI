@@ -1,0 +1,1 @@
+Observed guest output: SIZE=1524 PREFIX=U0 IsoProbe() . No PREFIX_TOO_SHORT branch. This matches the host-side expected file length and leading 13 bytes.

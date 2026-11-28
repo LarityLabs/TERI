@@ -1,0 +1,15 @@
+HMP sendkey n
+HMP sendkey ret
+HMP sendkey n; HMP sendkey ret (decline tour)
+Guest command typed at TempleOS shell: Ed("HelloWorld.HC");
+HMP key order: 
+shift-e d shift-9 shift-apostrophe shift-h e l l o shift-w o r l d dot shift-h shift-c shift-apostrophe shift-0 semicolon ret
+Editor source: Print("Hello, World!");
+HMP key order: 
+shift-p r i n t shift-9 shift-apostrophe shift-h e l l o comma spc shift-w o r l d shift-1 shift-apostrophe shift-0 semicolon
+Editor: Ctrl+S (save)
+Editor: Ctrl+Alt+X (compile/run)
+Direct shell expression: Print("Hello, World!");
+HMP key order: 
+shift-p r i n t shift-9 shift-apostrophe shift-h e l l o comma spc shift-w o r l d shift-1 shift-apostrophe shift-0 semicolon ret
+HMP sendkey esc (dismiss overlay before capture)

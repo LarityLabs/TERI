@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-28",
+  "canonical_workspace": "D:\\TERI",
+  "preserved_source_workspace": "D:\\Lari-workspace\\TERI",
+  "source_preserved": true,
+  "copy_method": "robocopy /E /COPY:DAT /DCOPY:DAT /R:1 /W:1 /XJ /MT:16; no mirror or deletion flags",
+  "robocopy_exit_code": 3,
+  "integrity": {
+    "status": "verified",
+    "files": 91129,
+    "bytes": 4679740469,
+    "missing": 0,
+    "mismatched": 0,
+    "source_inventory": "migration/source-inventory.jsonl",
+    "source_inventory_sha256": "95F3DCBCBCC0F4742B4A15005EC152D1947505077ED70877BAED45DCFA91860E",
+    "copy_verification": "migration/copy-verification.json",
+    "copy_verification_sha256": "BAF6F5CFC6A9098B73F0E0DB69D59052ACF99A455A3015C4240C3517C37B6BEC"
+  },
+  "target_preexisting_archive": {
+    "path": "TERRY-v003.zip",
+    "bytes": 2701096,
+    "sha256": "C90DF4A66380398BB4A48D177054446151BEBD7BC9060463103AD6C327AEA6C5",
+    "matches_migrated_archive": true
+  },
+  "git": {
+    "source_root_git_metadata": false,
+    "source_nested_git_metadata": false,
+    "initialized_at_canonical_workspace": true,
+    "branch": "main",
+    "remotes": {
+      "origin": "https://github.com/LarityLabs/TERI.git"
+    },
+    "remote_refs_observed": [],
+    "commit_or_push_performed": false
+  },
+  "canonical_rebuild": {
+    "status": "passed",
+    "command": "cmake --build D:\\TERI\\aiwnios\\worktree\\Aiwnios-main\\build --parallel 8",
+    "required_path": "D:\\TERI\\toolchain\\msys64\\mingw64\\bin;D:\\TERI\\toolchain\\msys64\\ucrt64\\bin;D:\\TERI\\toolchain\\msys64\\usr\\bin",
+    "cmake_exit_code": 0,
+    "ninja_actions": 63,
+    "local_architecture_probe_patch": "aiwnios/worktree/Aiwnios-main/cmake/DetectArch.cmake",
+    "source_archive_edited": false,
+    "canonical_aiwnios_sha256": "118A9855EE685DB040F19F388EEE99822038206C82B2A69929B963CD14CC0DC2",
+    "canonical_hcrt2_sha256": "E57BDF03DB67E84943B9E014FC45571DD10CFFA15BDCC07823CEF47038851DEB",
+    "historical_aiwnios_preserved": "aiwnios/historical-build-20261128/aiwnios.exe",
+    "historical_aiwnios_sha256": "A7FA3FB36C7E535313C966C6F8E39872376051F23167DA324188DAEFDD4ADF25",
+    "historical_hcrt2_preserved": "aiwnios/historical-build-20261128/HCRT2.BIN",
+    "historical_hcrt2_sha256": "1E9A65399519C6FE1F0A82ED1F174DCE056E1867F8962F1D3D8E62D0D33DCEDD"
+  },
+  "aiwg_project_config": ".aiwg/aiwg.config",
+  "aiwg_probe": {
+    "project_root": "D:\\TERI",
+    "engaged": false,
+    "status": "not-configured",
+    "worker_started": false
+  },
+  "canonical_verification": {
+    "python_unittest_exit_code": 0,
+    "python_unittest_passed": 18,
+    "cpu_training_initial_steps": 8,
+    "cpu_training_resume_steps": 2,
+    "final_training_step": 10,
+    "training_parameters": 2772,
+    "training_checkpoint_sha256": "28730B29C862D38464E696D5EE7A107B652C3F94DE399FFE40529361528BF4CD",
+    "exported_model_sha256": "46CE0E7CC6B611FBCC4AD59111648FDAC4843681ED9C1EAA977BBB5E0921697C",
+    "export_payload_matches_checkpoint": true
+  },
+  "training_processes_at_preflight": 0,
+  "qemu_process": {
+    "pid": 15044,
+    "closed_cleanly": true
+  },
+  "active_subagents_at_migration": 0,
+  "cleanup_of_preserved_source": "not performed; requires separate user authorization"
+}

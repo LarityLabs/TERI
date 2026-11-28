@@ -1,0 +1,4 @@
+T:/Home>RunFile("C:/ISOPROBE.HC");
+ISO_PROBE_START root=0 spc=0
+ISO_PROBE_FILE_NOT_FOUND
+T:/Home>

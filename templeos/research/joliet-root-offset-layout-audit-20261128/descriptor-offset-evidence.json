@@ -1,0 +1,33 @@
+{
+  "source_commit": "c26482bb6ad3f80106d28504ec5db3c6a360732c",
+  "iso_path": "D:\\TERI\\templeos\\runs\\original-templeos-rootinit-probe-retry-20261128T1430Z-7a93c1\\teri-imapi-joliet.iso",
+  "iso_sha256": "5F14D4BA3358EE465949F5F900491F78AA28814B0344B12FFA24A57F40DE4675",
+  "sector_size": 2048,
+  "svd_sector": 17,
+  "standard_root_record_offset_in_descriptor": 156,
+  "standard_root_location_field_offset": 158,
+  "host_root_extent_little_endian": 24,
+  "host_root_size_little_endian": 122,
+  "descriptor_bytes_148_to_167_hex": "0000001700000000220018000000000000187A00",
+  "bytes_at_kernel_struct_location_field_offset_154_hex": "00002200",
+  "kernel_struct_location_field_value_little_endian": 2228224,
+  "kernel_struct_root_dir_record_offset_from_source_layout": 152,
+  "kernel_struct_loc_offset_from_source_layout": 154,
+  "CISOPriDesc_prefix_size_before_root_record": 152,
+  "CISODirEntry_prefix_size_before_loc": 2,
+  "actual_iso_root_record_offset": 156,
+  "observed_guest_fs_type": 3,
+  "observed_guest_root_hex": "220000",
+  "observed_guest_spc": 4,
+  "computed_misaligned_root_hex": "220000",
+  "expected_root_extent": 24,
+  "expected_root_start_512byte_block": 96,
+  "expected_root_read_512byte_block_count": 4,
+  "guest_root_read_performed": false,
+  "guest_payload_read_performed": false,
+  "source_hashes": {
+    "KernelA.HH": "4B271E1927C6C1CEC4E5F394C9912E112C76FCCBB065C60E23D048A670F2589A",
+    "DskCDDVD.HC": "241C5FC30ED95698FE5B3A6A95AB1A22AD2D4FAEC2029A6AE28E258AF212D46C"
+  },
+  "run_report_sha256": "2619BB27DF8B936C16C786BDEA05086F1C396EEA392BA558B683C3DAF151CDB7"
+}

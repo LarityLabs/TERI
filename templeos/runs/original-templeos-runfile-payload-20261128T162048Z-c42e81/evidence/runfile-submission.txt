@@ -1,0 +1,1 @@
+The staged command `RunFile("C:/ISOPROBE.HC");` was submitted once after the exact 2,008-byte helper preflight passed. See runfile-result.png for guest output.

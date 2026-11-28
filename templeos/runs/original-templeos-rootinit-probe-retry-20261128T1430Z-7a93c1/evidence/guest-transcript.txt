@@ -1,0 +1,9 @@
+PRE-FLIGHT (single invocation):
+SIZE=1273 PREFIX=U0 IsoProbe()
+
+RunFile("C:/ISOPROBE.HC"); (single invocation):
+ISO_META fs=3 root=220000 spc=4
+ISO_META_MISMATCH
+
+Root is printed with `%X`, so 220000 is hexadecimal. Helper returned before BlkRead; no Joliet directory block or payload was read.
+Shutdown: HMP quit; PID 32332 absent.

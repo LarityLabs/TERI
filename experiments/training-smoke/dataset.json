@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "tokenizer_code": 1,
+  "description": "Synthetic fixture only; not a language corpus or quality evaluation.",
+  "records": [
+    {
+      "path": "train.txt",
+      "split": "train",
+      "sha256": "a2070e89b884f919b280ebf2340e5daf18422323128d6c87000f2e44a91c2b80",
+      "source_url": "fixture://teri-synthetic-training-smoke-v1",
+      "author": "Larity Labs TERI generated fixture",
+      "license": "Original synthetic test data generated for TERI",
+      "rights_review": "cleared_for_training"
+    },
+    {
+      "path": "validation.txt",
+      "split": "validation",
+      "sha256": "8b0e75c671bc5539e656822aaf2a4a2b4a6645afdf1d26849d58fd420d05a8bc",
+      "source_url": "fixture://teri-synthetic-training-smoke-v1",
+      "author": "Larity Labs TERI generated fixture",
+      "license": "Original synthetic test data generated for TERI",
+      "rights_review": "cleared_for_training"
+    }
+  ]
+}

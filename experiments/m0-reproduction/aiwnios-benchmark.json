@@ -1,0 +1,137 @@
+{
+  "executable": {
+    "path": "D:\\TERI\\aiwnios\\historical-build-20261128\\aiwnios.exe",
+    "sha256": "A7FA3FB36C7E535313C966C6F8E39872376051F23167DA324188DAEFDD4ADF25",
+    "historical_path": "D:\\Lari-workspace\\TERI\\aiwnios\\worktree\\Aiwnios-main\\aiwnios.exe",
+    "canonical_rebuild_path": "D:\\TERI\\aiwnios\\worktree\\Aiwnios-main\\aiwnios.exe",
+    "canonical_rebuild_sha256": "118A9855EE685DB040F19F388EEE99822038206C82B2A69929B963CD14CC0DC2"
+  },
+  "experiment_id": "TERI-M0-AIWNIIOS-INFERENCE-20261128",
+  "failed_repetitions": [],
+  "host": {
+    "platform": "win32",
+    "python_executable": "C:\\Users\\goryg\\miniconda3\\python.exe"
+  },
+  "last_log": "D:\\TERI\\experiments\\m0-reproduction\\aiwnios-run.log",
+  "limitations": [
+    "Timing includes process startup, Aiwnios boot, and script setup.",
+    "This is a local Aiwnios Windows result, not original TempleOS performance.",
+    "No isolated kernel latency, memory peak, or CPU utilization was measured."
+  ],
+  "repetitions": [
+    {
+      "command": [
+        "D:\\TERI\\aiwnios\\worktree\\Aiwnios-main\\aiwnios.exe",
+        "-t",
+        "D:/TERI/experiments/m0-reproduction/aiwnios-run",
+        "-c",
+        "Terry.HC"
+      ],
+      "generated_token_lines": 64,
+      "log": ". . . . WARNING: Fun header args mismatch 'VFsFTrunc'\n. . . . WARNING: Fun header args mismatch 'FSize'\n. . . . WARNING: Fun header args mismatch 'IsDir'\n. . . . WARNING: Fun header args mismatch 'FileRead'\n. . . . WARNING: Fun Header return mismatch 'FileWrite'\n. . . . WARNING: Fun header args mismatch 'GR2MV'\n. . . . ERROR: File not found: \"T:/Headers.HH\".\n. . . . WARNING: Fun header args mismatch 'ToI64'\n. . . . WARNING: Fun header args mismatch 'ToF64'\n. . . . WARNING: Fun header args mismatch 'MaxI64'\n. . . . WARNING: Fun header args mismatch 'MinI64'\n&Caller &VirtCd &Cd &DirContextNew ERROR: File not found: \"God\".\nWEIGHT_OK 1380352\nFIRST 0 0.324769523\nFIRST 1 -2.903265385\nFIRST 2 -3.148472783\nFIRST 3 -1.979173973\nFIRST 4 -4.868961115\nFIRST 5 -3.975362171\nFIRST 6 -5.578366497\nFIRST 7 -3.342442178\nFIRST 8 -2.959479841\nFIRST 9 9.358196190\nFIRST 10 5.485618333\nFIRST 11 -5.224808642\nFIRST 12 -8.661325775\nFIRST 13 -4.708586830\nFIRST 14 -4.228118725\nFIRST 15 -4.596249074\nFIRST 16 -6.094371142\nFIRST 17 -3.644271739\nFIRST 18 -3.510471229\nFIRST 19 -4.571690020\nFIRST 20 -3.506666759\nFIRST 21 -4.956670813\nFIRST 22 -3.868948635\nFIRST 23 -3.381310581\nFIRST 24 -5.602070453\nFIRST 25 -1.787001523\nFIRST 26 -4.826828160\nFIRST 27 -4.616896851\nFIRST 28 -6.724262406\nFIRST 29 -5.228462675\nFIRST 30 -4.776943443\nFIRST 31 -1.745182041\nFIRST 32 9.320927037\nFIRST 33 -1.808723814\nFIRST 34 3.739434311\nFIRST 35 5.147566242\nFIRST 36 2.233221873\nFIRST 37 -0.157628697\nFIRST 38 -0.664521737\nFIRST 39 0.506318425\nFIRST 40 -2.474420472\nFIRST 41 -0.164487544\nFIRST 42 2.153946291\nFIRST 43 0.352034786\nFIRST 44 -0.538653152\nFIRST 45 -1.531383170\nFIRST 46 -2.003023280\nFIRST 47 5.866688502\nFIRST 48 -0.719046852\nFIRST 49 -0.794125631\nFIRST 50 -1.513060134\nFIRST 51 -2.204171440\nFIRST 52 -2.219249708\nFIRST 53 -4.621759558\nFIRST 54 -2.003759553\nFIRST 55 -3.572084760\nFIRST 56 -2.661524158\nFIRST 57 -7.201265973\nFIRST 58 -0.024446345\nFIRST 59 -1.269216675\nFIRST 60 -1.657012988\nFIRST 61 -2.124686754\nFIRST 62 -0.329978664\nFIRST 63 -0.275348401\nFIRST 64 -3.752433821\nFIRST 65 -0.058292201\nFIRST 66 1.236963660\nFIRST 67 2.936687533\nFIRST 68 1.328436813\nFIRST 69 -0.884963304\nFIRST 70 1.687452524\nFIRST 71 1.058805647\nFIRST 72 -0.857261714\nFIRST 73 1.736681349\nFIRST 74 -2.026986455\nFIRST 75 -0.871572913\nFIRST 76 -0.535528996\nFIRST 77 0.172031073\nFIRST 78 -3.162085776\nFIRST 79 -1.918117705\nFIRST 80 0.836803079\nFIRST 81 -1.534056762\nFIRST 82 -0.685613147\nFIRST 83 1.659172333\nFIRST 84 0.080435558\nFIRST 85 2.769732507\nFIRST 86 -2.174693406\nFIRST 87 -3.840587716\nFIRST 88 -1.479772494\nFIRST 89 -1.730850341\nFIRST 90 -5.664990646\nFIRST 91 -2.407663104\nFIRST 92 -1.371759232\nFIRST 93 -4.905252121\nFIRST 94 -4.921273518\nFIRST 95 -0.670621410\nFIRST 96 -5.250971717\nFIRST 97 0.568013383\nFIRST 98 1.307421914\nFIRST 99 2.273023245\nFIRST 100 -0.311790330\nFIRST 101 2.052319202\nFIRST 102 1.071204796\nFIRST 103 -1.004187147\nFIRST 104 -1.617342220\nFIRST 105 2.697500646\nFIRST 106 -1.798029763\nFIRST 107 -0.262516057\nFIRST 108 -1.231395932\nFIRST 109 -0.311378041\nFIRST 110 -1.389905008\nFIRST 111 -2.452908782\nFIRST 112 2.359429952\nFIRST 113 0.923830219\nFIRST 114 0.342099684\nFIRST 115 1.063204425\nFIRST 116 0.750013964\nFIRST 117 -2.086608541\nFIRST 118 -2.346508506\nFIRST 119 -0.575888750\nFIRST 120 -0.931751430\nFIRST 121 -1.645959986\nFIRST 122 -2.781071406\nFIRST 123 4.574401746\nFIRST 124 0.017426644\nFIRST 125 5.675369376\nFIRST 126 -3.114979087\nFIRST 127 -6.190357491\nTOKEN 9\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nGENERATED: U0 Test() {\n\t                                                               \n",
+      "process_exit_code": 0,
+      "wall_seconds": 1.7813132000010228,
+      "weight_bytes_markers": [
+        1380352
+      ],
+      "canonical_rerun_command": [
+        "D:\\TERI\\aiwnios\\worktree\\Aiwnios-main\\aiwnios.exe",
+        "-t",
+        "D:/TERI/experiments/m0-reproduction/aiwnios-run",
+        "-c",
+        "Terry.HC"
+      ],
+      "historical_command": [
+        "D:\\Lari-workspace\\TERI\\aiwnios\\worktree\\Aiwnios-main\\aiwnios.exe",
+        "-t",
+        "D:/Lari-workspace/TERI/experiments/m0-reproduction/aiwnios-run",
+        "-c",
+        "Terry.HC"
+      ]
+    },
+    {
+      "command": [
+        "D:\\TERI\\aiwnios\\worktree\\Aiwnios-main\\aiwnios.exe",
+        "-t",
+        "D:/TERI/experiments/m0-reproduction/aiwnios-run",
+        "-c",
+        "Terry.HC"
+      ],
+      "generated_token_lines": 64,
+      "log": ". . . . WARNING: Fun header args mismatch 'VFsFTrunc'\n. . . . WARNING: Fun header args mismatch 'FSize'\n. . . . WARNING: Fun header args mismatch 'IsDir'\n. . . . WARNING: Fun header args mismatch 'FileRead'\n. . . . WARNING: Fun Header return mismatch 'FileWrite'\n. . . . WARNING: Fun header args mismatch 'GR2MV'\n. . . . ERROR: File not found: \"T:/Headers.HH\".\n. . . . WARNING: Fun header args mismatch 'ToI64'\n. . . . WARNING: Fun header args mismatch 'ToF64'\n. . . . WARNING: Fun header args mismatch 'MaxI64'\n. . . . WARNING: Fun header args mismatch 'MinI64'\n&Caller &VirtCd &Cd &DirContextNew ERROR: File not found: \"God\".\nWEIGHT_OK 1380352\nFIRST 0 0.324769523\nFIRST 1 -2.903265385\nFIRST 2 -3.148472783\nFIRST 3 -1.979173973\nFIRST 4 -4.868961115\nFIRST 5 -3.975362171\nFIRST 6 -5.578366497\nFIRST 7 -3.342442178\nFIRST 8 -2.959479841\nFIRST 9 9.358196190\nFIRST 10 5.485618333\nFIRST 11 -5.224808642\nFIRST 12 -8.661325775\nFIRST 13 -4.708586830\nFIRST 14 -4.228118725\nFIRST 15 -4.596249074\nFIRST 16 -6.094371142\nFIRST 17 -3.644271739\nFIRST 18 -3.510471229\nFIRST 19 -4.571690020\nFIRST 20 -3.506666759\nFIRST 21 -4.956670813\nFIRST 22 -3.868948635\nFIRST 23 -3.381310581\nFIRST 24 -5.602070453\nFIRST 25 -1.787001523\nFIRST 26 -4.826828160\nFIRST 27 -4.616896851\nFIRST 28 -6.724262406\nFIRST 29 -5.228462675\nFIRST 30 -4.776943443\nFIRST 31 -1.745182041\nFIRST 32 9.320927037\nFIRST 33 -1.808723814\nFIRST 34 3.739434311\nFIRST 35 5.147566242\nFIRST 36 2.233221873\nFIRST 37 -0.157628697\nFIRST 38 -0.664521737\nFIRST 39 0.506318425\nFIRST 40 -2.474420472\nFIRST 41 -0.164487544\nFIRST 42 2.153946291\nFIRST 43 0.352034786\nFIRST 44 -0.538653152\nFIRST 45 -1.531383170\nFIRST 46 -2.003023280\nFIRST 47 5.866688502\nFIRST 48 -0.719046852\nFIRST 49 -0.794125631\nFIRST 50 -1.513060134\nFIRST 51 -2.204171440\nFIRST 52 -2.219249708\nFIRST 53 -4.621759558\nFIRST 54 -2.003759553\nFIRST 55 -3.572084760\nFIRST 56 -2.661524158\nFIRST 57 -7.201265973\nFIRST 58 -0.024446345\nFIRST 59 -1.269216675\nFIRST 60 -1.657012988\nFIRST 61 -2.124686754\nFIRST 62 -0.329978664\nFIRST 63 -0.275348401\nFIRST 64 -3.752433821\nFIRST 65 -0.058292201\nFIRST 66 1.236963660\nFIRST 67 2.936687533\nFIRST 68 1.328436813\nFIRST 69 -0.884963304\nFIRST 70 1.687452524\nFIRST 71 1.058805647\nFIRST 72 -0.857261714\nFIRST 73 1.736681349\nFIRST 74 -2.026986455\nFIRST 75 -0.871572913\nFIRST 76 -0.535528996\nFIRST 77 0.172031073\nFIRST 78 -3.162085776\nFIRST 79 -1.918117705\nFIRST 80 0.836803079\nFIRST 81 -1.534056762\nFIRST 82 -0.685613147\nFIRST 83 1.659172333\nFIRST 84 0.080435558\nFIRST 85 2.769732507\nFIRST 86 -2.174693406\nFIRST 87 -3.840587716\nFIRST 88 -1.479772494\nFIRST 89 -1.730850341\nFIRST 90 -5.664990646\nFIRST 91 -2.407663104\nFIRST 92 -1.371759232\nFIRST 93 -4.905252121\nFIRST 94 -4.921273518\nFIRST 95 -0.670621410\nFIRST 96 -5.250971717\nFIRST 97 0.568013383\nFIRST 98 1.307421914\nFIRST 99 2.273023245\nFIRST 100 -0.311790330\nFIRST 101 2.052319202\nFIRST 102 1.071204796\nFIRST 103 -1.004187147\nFIRST 104 -1.617342220\nFIRST 105 2.697500646\nFIRST 106 -1.798029763\nFIRST 107 -0.262516057\nFIRST 108 -1.231395932\nFIRST 109 -0.311378041\nFIRST 110 -1.389905008\nFIRST 111 -2.452908782\nFIRST 112 2.359429952\nFIRST 113 0.923830219\nFIRST 114 0.342099684\nFIRST 115 1.063204425\nFIRST 116 0.750013964\nFIRST 117 -2.086608541\nFIRST 118 -2.346508506\nFIRST 119 -0.575888750\nFIRST 120 -0.931751430\nFIRST 121 -1.645959986\nFIRST 122 -2.781071406\nFIRST 123 4.574401746\nFIRST 124 0.017426644\nFIRST 125 5.675369376\nFIRST 126 -3.114979087\nFIRST 127 -6.190357491\nTOKEN 9\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nTOKEN 32\nGENERATED: U0 Test() {\n\t                                                               \n",
+      "process_exit_code": 0,
+      "wall_seconds": 1.8566518000006909,
+      "weight_bytes_markers": [
+        1380352
+      ],
+      "canonical_rerun_command": [
+        "D:\\TERI\\aiwnios\\worktree\\Aiwnios-main\\aiwnios.exe",
+        "-t",
+        "D:/TERI/experiments/m0-reproduction/aiwnios-run",
+        "-c",
+        "Terry.HC"
+      ],
+      "historical_command": [
+        "D:\\Lari-workspace\\TERI\\aiwnios\\worktree\\Aiwnios-main\\aiwnios.exe",
+        "-t",
+        "D:/Lari-workspace/TERI/experiments/m0-reproduction/aiwnios-run",
+        "-c",
+        "Terry.HC"
+      ]
+    },
+    {
+      "command": [
+        "D:\\TERI\\aiwnios\\worktree\\Aiwnios-main\\aiwnios.exe",
+        "-t",
+        "D:/TERI/experiments/m0-reproduction/aiwnios-run",
+        "-c",
+        "Terry.HC"
+      ],
+      "generated_token_lines": 64,
+      "process_exit_code": 0,
+      "wall_seconds": 1.9049675000132993,
+      "weight_bytes_markers": [
+        1380352
+      ],
+      "canonical_rerun_command": [
+        "D:\\TERI\\aiwnios\\worktree\\Aiwnios-main\\aiwnios.exe",
+        "-t",
+        "D:/TERI/experiments/m0-reproduction/aiwnios-run",
+        "-c",
+        "Terry.HC"
+      ],
+      "historical_command": [
+        "D:\\Lari-workspace\\TERI\\aiwnios\\worktree\\Aiwnios-main\\aiwnios.exe",
+        "-t",
+        "D:/Lari-workspace/TERI/experiments/m0-reproduction/aiwnios-run",
+        "-c",
+        "Terry.HC"
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "status": "pass",
+  "summary": {
+    "maximum_wall_seconds": 1.9049675000132993,
+    "mean_wall_seconds": 1.847644166671671,
+    "median_tokens_per_second_including_startup": 34.47065303250517,
+    "median_wall_seconds": 1.8566518000006909,
+    "minimum_wall_seconds": 1.7813132000010228,
+    "repeats": 3
+  },
+  "timing_scope": "process startup plus boot plus 64 greedy tokens; wall clock",
+  "weights": {
+    "copied_weight_hash_matches_frozen_metadata": true,
+    "path": "D:\\TERI\\experiments\\m0-reproduction\\aiwnios-run\\terry.bin",
+    "sha256": "F36D3E4103188FF78F34B4605F23AC928E9353265315009EA7B637E0FA076F96",
+    "size_bytes": 1380352,
+    "historical_path": "D:\\Lari-workspace\\TERI\\experiments\\m0-reproduction\\aiwnios-run\\terry.bin"
+  },
+  "historical_execution_workspace": "D:\\Lari-workspace\\TERI",
+  "current_artifact_workspace": "D:\\TERI",
+  "historical_last_log": "D:\\Lari-workspace\\TERI\\experiments\\m0-reproduction\\aiwnios-run.log",
+  "path_migration_note": "The original command arrays record the actual historical execution path. Current artifact pointers and canonical_rerun_command values use D:\\TERI.",
+  "canonical_rebuild_hcrt2_path": "D:\\TERI\\aiwnios\\worktree\\Aiwnios-main\\HCRT2.BIN",
+  "canonical_rebuild_hcrt2_sha256": "E57BDF03DB67E84943B9E014FC45571DD10CFFA15BDCC07823CEF47038851DEB",
+  "historical_hcrt2_path": "D:\\TERI\\aiwnios\\historical-build-20261128\\HCRT2.BIN"
+}

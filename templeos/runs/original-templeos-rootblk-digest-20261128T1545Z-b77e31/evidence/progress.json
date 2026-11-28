@@ -1,0 +1,10 @@
+{
+  "stage": "setup_stage_failure",
+  "qemu_pid": 29108,
+  "qemu_exit_verified": true,
+  "helper_preflight_submitted": false,
+  "runfile_submitted": false,
+  "blkread_attempted": false,
+  "stop_reason": "ATARep device 3 was selected for U, but Mount remained at I/O Port Base0 and U was not confirmed in Defined Drives.",
+  "report": "REPORT.md"
+}

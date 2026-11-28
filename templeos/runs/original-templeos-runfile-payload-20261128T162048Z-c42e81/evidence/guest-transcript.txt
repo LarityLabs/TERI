@@ -1,0 +1,27 @@
+Helper preflight:
+SIZE=2008 PREFIX=U0 IsoInstallRun(
+
+Single top-level command: RunFile("C:/ISOPROBE.HC");
+
+ISO_META fs=3 root=220000 spc=4
+FNV_TEST_OK
+ROOT_FNV64=B82532294E6D8BDA
+ROOT_FNV_MATCH
+HELLO_RECORD off=44 extent=19 size=19
+HELLO_RECORD_OK
+PAYLOAD_BYTES_MATCH
+TARGET_ABSENT
+FILEWRITE_OK clus=7
+READBACK_SIZE=25 BYTES_MATCH
+RUNFILE_BEGIN
+Hello, World!ISO_META fs=3 root=220000 spc=4
+FNV_TEST_OK
+ROOT_FNV64=B82532294E6D8BDA
+ROOT_FNV_MATCH
+HELLO_RECORD off=44 extent=19 size=19
+HELLO_RECORD_OK
+PAYLOAD_BYTES_MATCH
+STOP_TARGET_EXISTS
+RUNFILE_RETURNED
+
+The `%X` fields are hexadecimal: off 0x44=68, extent 0x19=25, size 0x19=25. The greeting is adjacent to the re-entered helper output because the payload Print call has no newline.

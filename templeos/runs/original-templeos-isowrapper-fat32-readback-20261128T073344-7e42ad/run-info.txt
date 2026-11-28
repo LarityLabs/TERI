@@ -1,0 +1,1 @@
+RunDir=D:\TERI\templeos\runs\original-templeos-isowrapper-fat32-readback-20261128T073344-7e42ad StartedUTC=2026-11-28T12:33:44.9078607Z OriginalTempleOS=true Scope=transient in-memory helper wrapper only

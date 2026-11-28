@@ -1,0 +1,4 @@
+Purpose: bounded compile-and-run smoke in original TempleOS 5.03 only.
+Input: supplied TempleOS_v5-03.ISO, opened read-only by QEMU as CD-ROM; -snapshot; TCG; -net none.
+Guest action: at TempleOS shell prompt type "HelloWorld.HC"; then at editor prompt enter exactly: "Hello, World!"; then Ctrl+S to save/compile and Ctrl+Alt+X to exit editor/run compiled file (if editor permits). Verify terminal prints Hello, World! and returns to prompt. If key control is unreliable, stop, capture state, record what failed, quit QEMU cleanly.
+No Aiwnios run. No production source, ISO, or checkpoint changes.

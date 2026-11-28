@@ -1,0 +1,1 @@
+QEMU 11.1.3; -accel tcg; -net none; two optical images readonly=on; helper FAT32 raw base attached only through fresh QCOW2 overlay; global -snapshot omitted.

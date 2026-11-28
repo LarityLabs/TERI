@@ -1,0 +1,2 @@
+This is the canonical TERI workspace rerun. Use commands.ps1 from D:\TERI.
+The exact historical command is preserved in command.executed-original.txt.

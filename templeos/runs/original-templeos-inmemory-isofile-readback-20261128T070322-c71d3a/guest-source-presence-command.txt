@@ -1,0 +1,1 @@
+I64 sz; U8 *p; p=FileRead("T:/Kernel/BlkDev/FileSysISO.HC",&sz); if(p){Print("T_SOURCE_PRESENT size=%d",sz);Free(p);}else Print("T_SOURCE_ABSENT size=%d",sz);

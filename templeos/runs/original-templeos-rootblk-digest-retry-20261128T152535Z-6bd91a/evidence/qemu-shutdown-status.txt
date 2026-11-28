@@ -1,0 +1,2 @@
+Command: HMP `quit` to TCP monitor 127.0.0.1:4546.
+Monitor connection closed/reset as QEMU exited. QEMU PID recorded in qemu.pid is absent after shutdown.

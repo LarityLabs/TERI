@@ -1,0 +1,38 @@
+{
+  "checkpoint": "D:\\TERI\\experiments\\training-smoke\\checkpoint-10.pt",
+  "checkpoint_sha256": "28730B29C862D38464E696D5EE7A107B652C3F94DE399FFE40529361528BF4CD",
+  "elapsed_seconds": 0.030304600004456006,
+  "last_train_loss": 4.735249042510986,
+  "last_validation_loss": 4.774085521697998,
+  "metrics_log": "D:\\TERI\\experiments\\training-smoke\\metrics-resume.jsonl",
+  "parameters": 2772,
+  "runtime": {
+    "cuda_available": false,
+    "dataset_files": {
+      "final_eval": [],
+      "train": [
+        {
+          "bytes": 5352,
+          "path": "train.txt",
+          "sha256": "a2070e89b884f919b280ebf2340e5daf18422323128d6c87000f2e44a91c2b80"
+        }
+      ],
+      "validation": [
+        {
+          "bytes": 1536,
+          "path": "validation.txt",
+          "sha256": "8b0e75c671bc5539e656822aaf2a4a2b4a6645afdf1d26849d58fd420d05a8bc"
+        }
+      ]
+    },
+    "dataset_manifest": "dataset.json",
+    "dataset_manifest_sha256": "A81FA3DE1F794C2AAB6325C612797A12EF33FD4FE42AF882DF7AE09DD41890BB",
+    "device": "cpu",
+    "rocm_version": null,
+    "starting_step": 8,
+    "torch_version": "2.7.1+cpu"
+  },
+  "status": "completed",
+  "step": 10,
+  "token_positions": 320
+}

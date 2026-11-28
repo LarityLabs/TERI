@@ -1,0 +1,2 @@
+HMP command: quit
+Observed after request: TCP monitor port 127.0.0.1:4448 no longer listening; QEMU process had exited. Guest-error log was empty.

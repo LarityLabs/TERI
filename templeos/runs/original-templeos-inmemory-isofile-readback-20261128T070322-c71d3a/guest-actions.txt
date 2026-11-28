@@ -1,0 +1,4 @@
+Booted original TempleOS v5.03. Declined hard-drive install and tour.
+At T:/Home typed Mount; with explicit HMP sendkey shift-m. Captured autocomplete highlighting Mount, submitted, and selected U. Probed ATARep; device 2 was secondary IDE ATAPI unit 1. Defined table showed U ISO9660 ATAPI. Exited Mount.
+First helper check on boot CD only: staged `I64 sz; U8 *p; p=FileRead("T:/Kernel/BlkDev/FileSysISO.HC",&sz); if(p){Print("T_SOURCE_PRESENT size=%d",sz);Free(p);}else Print("T_SOURCE_ABSENT size=%d",sz);` and submitted once.
+Visible output: `ERROR: File not found: "T:/Kernel/BlkDev/FileSysISO.HC".` followed by `ERROR: Missing expression at "else"` and compiler parse trace. Stopped without include or U: file read. Sent HMP `info block`, then `quit`; QEMU PID 25020 absent.

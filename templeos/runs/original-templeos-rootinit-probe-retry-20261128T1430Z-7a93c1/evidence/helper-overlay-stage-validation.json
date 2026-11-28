@@ -1,0 +1,31 @@
+{
+  "export_size": 67108864,
+  "partition_start": 2048,
+  "partition_sectors": 129024,
+  "spc": 1,
+  "reserved": 32,
+  "nfats": 2,
+  "fat_sectors": 993,
+  "root_cluster": 2,
+  "root_chain": [
+    2
+  ],
+  "directory_entry_offset": 0,
+  "alias": "ISOPROBE.HC",
+  "old_file_size": 1524,
+  "new_file_size": 1273,
+  "file_first_cluster": 3,
+  "file_cluster_chain": [
+    3,
+    4,
+    5
+  ],
+  "data_start_lba": 4066,
+  "file_start_lba": 4067,
+  "root_lba": 4066,
+  "new_helper_sha256": "7D7211B675F0431CA5C55C6C582CC091B44C781B742BBDF2586452A952651197",
+  "readback_sha256": "7D7211B675F0431CA5C55C6C582CC091B44C781B742BBDF2586452A952651197",
+  "readback_exact": true,
+  "writes_only_to_qcow2_overlay": true,
+  "raw_backing_opened_read_only": true
+}

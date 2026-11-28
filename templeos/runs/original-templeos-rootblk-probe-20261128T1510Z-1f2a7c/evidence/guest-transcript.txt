@@ -1,0 +1,6 @@
+Preflight (once): SIZE=1273 PREFIX=U0 IsoProbe()
+RunFile("C:/ISOPROBE.HC"); (once):
+ISO_META fs=3 root=220000 spc=4
+HELLO_RECORD_NOT_FOUND
+Root printed in hexadecimal as 0x220000; the helper read fixed block 96 for four sectors and returned without reading payload.
+HMP quit; PID 28092 absent.

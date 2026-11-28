@@ -1,0 +1,5 @@
+URL=https://raw.githubusercontent.com/cia-foundation/TempleOS/c26482bb6ad3f80106d28504ec5db3c6a360732c/Kernel/BlkDev/FileSysISO.HC
+PINNED_COMMIT=c26482bb6ad3f80106d28504ec5db3c6a360732c
+HOST_PATH=D:\TERI\templeos\runs\original-templeos-inmemory-isofile-readback-20261128T070322-c71d3a\pinned-source\Kernel\BlkDev\FileSysISO.HC
+BYTES=5420
+SHA256=B3BBC53EDAB277F779769A051BCA12439E7E7080D5915FA05551436DE666853E

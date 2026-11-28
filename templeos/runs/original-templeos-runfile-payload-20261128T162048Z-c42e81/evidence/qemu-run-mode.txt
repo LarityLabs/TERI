@@ -1,0 +1,1 @@
+TCG; -net none; original TempleOS ISO readonly=on; Joliet ISO readonly=on; raw FAT32 backing is readonly under fresh QCOW2 overlay; only overlay writable; no -snapshot.

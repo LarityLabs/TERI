@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "checkpoints": [
+    {
+      "id": "TERRY-v0.0.3-archive",
+      "path": "baseline/TERRY-v003/checkpoint.pt",
+      "archive_path": "baseline/TERRY-v003.zip",
+      "archive_sha256": "C90DF4A66380398BB4A48D177054446151BEBD7BC9060463103AD6C327AEA6C5",
+      "checkpoint_sha256": "CC6FEB44131FD265A7A0BC12217827A4876D2C5E3557160CF7CC7D9F8EFF4591",
+      "size_bytes": 2091189,
+      "step": 1000,
+      "parameters": 172544,
+      "status": "preserved_historical_artifact",
+      "independent_fresh_training_reproduction": false
+    },
+    {
+      "id": "TERRY-v0.0.3-resume-1100-local",
+      "path": "experiments/m0-reproduction/TERRY-v003/checkpoint.pt",
+      "sha256": "284E9BF4152D76E0EBA8F5D0A9141BB2A7667BDE9ECA540DD605ED8C60CF2908",
+      "size_bytes": 2091317,
+      "step": 1100,
+      "parameters": 172544,
+      "starting_checkpoint": "separate experiment copy of archived step-1000 checkpoint; pre-run copy hash not separately captured",
+      "training_log": "experiments/m0-reproduction/resume-100-step.log",
+      "status": "local_resume_smoke_unqualified",
+      "independent_fresh_training_reproduction": false
+    },
+    {
+      "id": "TERI-M1-TRAINING-SMOKE-STEP-8-20261128",
+      "path": "experiments/training-smoke/checkpoint-8.pt",
+      "sha256": "5593D90D8F18B6198E10A2813277F012AE28DD0D9827F5F640BBAE08F851D32A",
+      "size_bytes": 60541,
+      "step": 8,
+      "parameters": 2772,
+      "architecture": "single-layer-single-head-decoder-transformer-v1",
+      "tokenizer_code": 1,
+      "dataset_manifest": "experiments/training-smoke/dataset.json",
+      "dataset_manifest_sha256": "A81FA3DE1F794C2AAB6325C612797A12EF33FD4FE42AF882DF7AE09DD41890BB",
+      "seed": 20261128,
+      "hardware": "Windows x64, AMD Ryzen 7 5700U, CPU-only PyTorch 2.7.1+cpu",
+      "training_log": "experiments/training-smoke/metrics-initial.jsonl",
+      "status": "synthetic_training_mechanics_smoke_unqualified",
+      "fresh_random_initialization": true,
+      "quality_qualification": false
+    },
+    {
+      "id": "TERI-M1-TRAINING-SMOKE-STEP-10-20261128",
+      "path": "experiments/training-smoke/checkpoint-10.pt",
+      "sha256": "28730B29C862D38464E696D5EE7A107B652C3F94DE399FFE40529361528BF4CD",
+      "size_bytes": 60853,
+      "step": 10,
+      "parameters": 2772,
+      "architecture": "single-layer-single-head-decoder-transformer-v1",
+      "tokenizer_code": 1,
+      "dataset_manifest": "experiments/training-smoke/dataset.json",
+      "dataset_manifest_sha256": "A81FA3DE1F794C2AAB6325C612797A12EF33FD4FE42AF882DF7AE09DD41890BB",
+      "seed": 20261128,
+      "starting_checkpoint": "experiments/training-smoke/checkpoint-8.pt",
+      "training_log": "experiments/training-smoke/metrics-resume.jsonl",
+      "exported_model": "experiments/training-smoke/smoke.teri",
+      "exported_model_sha256": "46CE0E7CC6B611FBCC4AD59111648FDAC4843681ED9C1EAA977BBB5E0921697C",
+      "status": "synthetic_training_mechanics_smoke_unqualified",
+      "fresh_random_initialization": false,
+      "quality_qualification": false
+    }
+  ]
+}

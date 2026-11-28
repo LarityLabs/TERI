@@ -1,0 +1,30 @@
+{
+  "host_root_block_sha256": "86893401FEFBD4C043869905EE004112E06C02485C8CB423880E57DCAE7B8699",
+  "guest_helper_scanner_source_offset": "dir[o+34+2*i] / dir[o+35+2*i] for i=0..7",
+  "guest_helper_first_character_bytes": [
+    "48",
+    "00"
+  ],
+  "joliet_file_identifier_length_byte_offset": 100,
+  "joliet_file_identifier_start_byte_offset": 101,
+  "joliet_file_identifier_start_bytes": [
+    "00",
+    "48",
+    "00",
+    "45"
+  ],
+  "correct_ascii_high_low_byte_check": "dir[o+33+2*i]==0 and dir[o+34+2*i]==ASCII for i=0..7",
+  "correct_semicolon_high_low_offsets": [
+    117,
+    118
+  ],
+  "correct_version_high_low_offsets": [
+    119,
+    120
+  ],
+  "helper_semicolon_high_low_offsets": [
+    118,
+    119
+  ],
+  "analysis": "The helper begins reading the Joliet identifier one byte late: its first expected zero is compared with ASCII H (0x48). Its ; and version checks are likewise one byte late. This explains HELLO_RECORD_NOT_FOUND after the guest FNV matched the host root-block FNV; no guest retry was made."
+}

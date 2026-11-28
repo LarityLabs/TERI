@@ -1,0 +1,15 @@
+{
+  "stage": "root_block_digest_matched_record_scan_offset_bug",
+  "qemu_pid": 8752,
+  "qemu_exit_verified": true,
+  "drive_u_confirmed": "ISO9660 ATAPI Base0=0x0170 Base1=0x0374 Unit=1",
+  "preflight_output": "SIZE=1273 PREFIX=U0 IsoProbe()",
+  "runfile_submitted_once": true,
+  "guest_block_fnv64": "B82532294E6D8BDA",
+  "host_expected_block_fnv64": "B82532294E6D8BDA",
+  "guest_block_sha256": null,
+  "record_result": "HELLO_RECORD_NOT_FOUND; host audit found helper starts Joliet identifier comparison one byte late",
+  "payload_read": false,
+  "input_hashes_unchanged": true,
+  "report": "REPORT.md"
+}

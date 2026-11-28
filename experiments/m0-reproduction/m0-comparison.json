@@ -1,0 +1,166 @@
+{
+  "checkpoint_metadata": {
+    "derived_dimensions": {
+      "context_length": 64,
+      "embedding_size": 128,
+      "feed_forward_size": 256,
+      "vocabulary_size": 128
+    },
+    "expected_v0_0_3_shapes_match": true,
+    "parameter_count": 172544,
+    "step": 1000,
+    "tensor_shapes": {
+      "e": [
+        128,
+        128
+      ],
+      "f.bias": [
+        256
+      ],
+      "f.weight": [
+        256,
+        128
+      ],
+      "g.bias": [
+        128
+      ],
+      "g.weight": [
+        128,
+        256
+      ],
+      "k.weight": [
+        128,
+        128
+      ],
+      "o.weight": [
+        128,
+        128
+      ],
+      "out.bias": [
+        128
+      ],
+      "out.weight": [
+        128,
+        128
+      ],
+      "pos": [
+        64,
+        128
+      ],
+      "q.weight": [
+        128,
+        128
+      ],
+      "v.weight": [
+        128,
+        128
+      ]
+    }
+  },
+  "checks": {
+    "checkpoint_dimensions_match": true,
+    "checkpoint_parameter_count_matches": true,
+    "checkpoint_sha256_matches": true,
+    "checkpoint_size_matches": true,
+    "checkpoint_step_matches": true,
+    "checkpoint_tensor_shapes_match": true,
+    "checkpoint_v0_0_3_shapes_match": true,
+    "reference_logit_count_matches": true,
+    "reference_sha256_matches": true,
+    "reference_text_matches_seed_and_tokens": true,
+    "reference_token_count_matches": true,
+    "reference_token_ids_in_vocabulary": true,
+    "runtime_did_not_reject_weights": true,
+    "runtime_logit_count_matches": true,
+    "runtime_logit_indices_complete": true,
+    "runtime_logits_finite": true,
+    "runtime_logits_within_tolerance": true,
+    "runtime_process_exit_code_zero": true,
+    "runtime_reported_weight_bytes_match": true,
+    "runtime_token_count_matches": true,
+    "runtime_token_ids_in_vocabulary": true,
+    "runtime_token_ids_match": true,
+    "runtime_weight_ok_marker_present_once": true,
+    "weight_size_matches_parameter_metadata": true,
+    "weights_sha256_matches": true,
+    "weights_size_matches": true
+  },
+  "comparison": {
+    "absolute_tolerance": 5e-06,
+    "actual_logit_count": 128,
+    "actual_token_count": 64,
+    "duplicate_runtime_logit_indices": [],
+    "expected_logit_count": 128,
+    "expected_token_count": 64,
+    "first_token_mismatch": null,
+    "matching_token_count": 64,
+    "max_absolute_logit_error": 2.6424943850855698e-06,
+    "max_relative_logit_error": 1.135743864617532e-05,
+    "reference_generated_text_is_self_consistent": true,
+    "relative_tolerance": 1e-06
+  },
+  "evidence_limits": [
+    "This report compares the supplied text capture and files. It does not authenticate which program produced the capture.",
+    "The current HolyC output reports loaded weight byte count but no digest. Matching the local weight hash and the runtime byte count does not prove the runtime read those exact bytes.",
+    "A successful comparison does not establish original TempleOS compatibility or model quality."
+  ],
+  "failed_checks": [],
+  "inputs": {
+    "actual_log": {
+      "path": "D:\\TERI\\experiments\\m0-reproduction\\aiwnios-run.log",
+      "sha256": "C87571B4DC97EBE77DDC4A2EEDEE631FE14D2322C1A013C3A77C54BD06829466",
+      "size_bytes": 4107
+    },
+    "checkpoint": {
+      "path": "D:\\TERI\\baseline\\TERRY-v003\\checkpoint.pt",
+      "sha256": "CC6FEB44131FD265A7A0BC12217827A4876D2C5E3557160CF7CC7D9F8EFF4591",
+      "size_bytes": 2091189
+    },
+    "expected_metadata": {
+      "path": "D:\\TERI\\evaluation\\m0_expected_metadata.json",
+      "sha256": "5AFD908ADD188285C6D33677963F49E6932AABF5DDE64E077A7DA20E210D905D",
+      "size_bytes": 1226
+    },
+    "process_exit_code": 0,
+    "reference": {
+      "path": "D:\\TERI\\baseline\\TERRY-v003\\reference.json",
+      "sha256": "0A6D2F1F89DB2C933C30F2595FBB57EDC0B643A5738796F1CF77575F8C527B91",
+      "size_bytes": 3791
+    },
+    "weights": {
+      "path": "D:\\TERI\\baseline\\TERRY-v003\\terry.bin",
+      "sha256": "F36D3E4103188FF78F34B4605F23AC928E9353265315009EA7B637E0FA076F96",
+      "size_bytes": 1380352
+    }
+  },
+  "runtime_diagnostics": [
+    ". . . . WARNING: Fun header args mismatch 'VFsFTrunc'",
+    ". . . . WARNING: Fun header args mismatch 'FSize'",
+    ". . . . WARNING: Fun header args mismatch 'IsDir'",
+    ". . . . WARNING: Fun header args mismatch 'FileRead'",
+    ". . . . WARNING: Fun Header return mismatch 'FileWrite'",
+    ". . . . WARNING: Fun header args mismatch 'GR2MV'",
+    ". . . . ERROR: File not found: \"T:/Headers.HH\".",
+    ". . . . WARNING: Fun header args mismatch 'ToI64'",
+    ". . . . WARNING: Fun header args mismatch 'ToF64'",
+    ". . . . WARNING: Fun header args mismatch 'MaxI64'",
+    ". . . . WARNING: Fun header args mismatch 'MinI64'",
+    "&Caller &VirtCd &Cd &DirContextNew ERROR: File not found: \"God\"."
+  ],
+  "schema_version": 1,
+  "status": "pass",
+  "weight_metadata": {
+    "bytes_per_parameter": 8,
+    "encoding": "IEEE-754 binary64, little-endian",
+    "expected_parameter_count": 172544,
+    "path": "D:\\TERI\\baseline\\TERRY-v003\\terry.bin",
+    "runtime_content_digest_attested": false,
+    "runtime_reported_loaded_bytes": [
+      1380352
+    ],
+    "sha256": "F36D3E4103188FF78F34B4605F23AC928E9353265315009EA7B637E0FA076F96",
+    "size_bytes": 1380352
+  },
+  "historical_execution_workspace": "D:\\Lari-workspace\\TERI",
+  "current_artifact_workspace": "D:\\TERI"
+}

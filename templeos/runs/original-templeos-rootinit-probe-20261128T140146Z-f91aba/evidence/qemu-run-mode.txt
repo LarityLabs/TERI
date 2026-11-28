@@ -1,0 +1,1 @@
+QEMU 11.1.3; TCG; -net none; helper overlay readonly=on; original TempleOS ISO readonly=on; Joliet ISO readonly=on; no -snapshot.

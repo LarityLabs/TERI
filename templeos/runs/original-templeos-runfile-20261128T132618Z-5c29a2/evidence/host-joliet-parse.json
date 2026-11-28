@@ -1,0 +1,88 @@
+{
+  "iso": "D:\\TERI\\templeos\\runs\\original-templeos-blkread-joliet-probe-20261128T074146-e70db2\\teri-imapi-joliet.iso",
+  "iso_size": 53248,
+  "iso_sha256": "5F14D4BA3358EE465949F5F900491F78AA28814B0344B12FFA24A57F40DE4675",
+  "descriptors": [
+    {
+      "sector": 16,
+      "type": 1,
+      "id": "CD001",
+      "version": 1,
+      "escape": "000000"
+    },
+    {
+      "sector": 17,
+      "type": 2,
+      "id": "CD001",
+      "version": 1,
+      "escape": "252F45"
+    },
+    {
+      "sector": 18,
+      "type": 255,
+      "id": "CD001",
+      "version": 1,
+      "escape": "000000"
+    }
+  ],
+  "joliet_svd_sector": 17,
+  "escape": "252F45",
+  "root_extent_2048": 24,
+  "root_size_bytes": 122,
+  "root_record_hex": "220018000000000000187A0000000000007A7E0B1C0B1E1900020000010000010100",
+  "root_records": [
+    {
+      "offset": 0,
+      "record_len": 34,
+      "extent_le": 24,
+      "extent_be": 24,
+      "size_le": 122,
+      "size_be": 122,
+      "flags": 2,
+      "name_len": 1,
+      "name_bytes": "00",
+      "decoded": "."
+    },
+    {
+      "offset": 34,
+      "record_len": 34,
+      "extent_le": 24,
+      "extent_be": 24,
+      "size_le": 122,
+      "size_be": 122,
+      "flags": 2,
+      "name_len": 1,
+      "name_bytes": "01",
+      "decoded": ".."
+    },
+    {
+      "offset": 68,
+      "record_len": 54,
+      "extent_le": 25,
+      "extent_be": 25,
+      "size_le": 25,
+      "size_be": 25,
+      "flags": 0,
+      "name_len": 20,
+      "name_bytes": "00480045004C004C004F002E00480043003B0031",
+      "decoded": "HELLO.HC;1"
+    }
+  ],
+  "hello_record": {
+    "offset": 68,
+    "record_len": 54,
+    "extent_le": 25,
+    "extent_be": 25,
+    "size_le": 25,
+    "size_be": 25,
+    "flags": 0,
+    "name_len": 20,
+    "name_bytes": "00480045004C004C004F002E00480043003B0031",
+    "decoded": "HELLO.HC;1"
+  },
+  "hello_payload_hex": "5072696E74282248656C6C6F2C20576F726C642122293B0D0A",
+  "hello_payload_repr": "b'Print(\"Hello, World!\");\\r\\n'",
+  "hello_size": 25,
+  "hello_sha256": "19DE815AD440C4521E7016127415BA6E248EA0726B9C4352D0A9895603163796",
+  "hello_fnv1a64": "30222AA5770EABEE"
+}

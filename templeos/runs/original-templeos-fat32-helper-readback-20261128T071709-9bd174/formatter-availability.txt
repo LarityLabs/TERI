@@ -1,0 +1,3 @@
+Checked commands: mkfs.fat, mkfs.vfat, fat32format, mformat
+No installed FAT formatter command was found in PATH or D:\TERI\toolchain\msys64.
+Action: use a purpose-built FAT32 image builder and a separate independent validator; both remain in this run directory.

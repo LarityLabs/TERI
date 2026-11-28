@@ -1,0 +1,2 @@
+At T:/Home> with C FAT32 and U ISO9660 ATAPI mounted; corrected helper check command staged and screenshot verified, then submitted once with Return.
+After the single FileRead check printed SIZE=1524 and PREFIX=U0 IsoProbe(), staged exact RunFile call and verified screenshot before submitting once.

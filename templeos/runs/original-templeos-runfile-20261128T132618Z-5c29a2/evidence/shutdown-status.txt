@@ -1,0 +1,1 @@
+HMP quit issued. QEMU PID 34320 is ABSENT after shutdown check.

@@ -1,0 +1,19 @@
+{
+  "image_bytes": 67108864,
+  "image_sha256": "7D9407DB8FEDF1A4518568663DF2C9A49EC01F6133748543D9D1C78B12FA4695",
+  "mbr_partition_type": "0xc",
+  "partition_start_lba": 2048,
+  "partition_sectors": 129024,
+  "fat32_cluster_count": 127006,
+  "fat_sectors": 993,
+  "fat_copies_equal": true,
+  "file_short_name": "ISOPROBE.HC",
+  "file_size": 1524,
+  "file_sha256": "17AD6F40ADA591E84D76CEB71B00549521A8B94FA9BBBDFB4694C1D9080BE7A2",
+  "payload_matches_pinned_source": true,
+  "file_cluster_chain": [
+    3,
+    4,
+    5
+  ]
+}
