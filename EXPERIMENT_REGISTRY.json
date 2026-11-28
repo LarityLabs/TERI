@@ -1660,7 +1660,14 @@
         "experiments/cleanroom-v2-2026-11-28/cleanroom-final-evaluation.json",
         "experiments/cleanroom-v2-2026-11-28/ORIGINAL_TEMPLEOS_FAILURE.md"
       ],
-      "release": "https://github.com/LarityLabs/TERI/releases/tag/cleanroom-v2-2026-11-28"
+      "release": "https://github.com/LarityLabs/TERI/releases/tag/cleanroom-v2-2026-11-28",
+      "release_bundle": {
+        "asset": "TERI-cleanroom-v2-2026-11-28-final.zip",
+        "bytes": 2771733,
+        "sha256": "33924508B7958BCDB25E3636881872D5D7D1E74E4C0323A40FB4853695EEFE2B",
+        "sidecar": "TERI-cleanroom-v2-2026-11-28-final.zip.sha256",
+        "verification": "downloaded from GitHub Release and compared with the local SHA-256"
+      }
     }
   ]
 }
