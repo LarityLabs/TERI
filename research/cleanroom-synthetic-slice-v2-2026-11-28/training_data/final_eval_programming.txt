@@ -1,0 +1,309 @@
+Python task: Run this dictionary projection example for variant 1; inspect the result and retain the input data in named variables.
+Python code:
+counts = {'oak': 3, 'ash': 4, 'elm': 5}
+print(sorted(counts.items()))
+Expected standard output: [('ash', 4), ('elm', 5), ('oak', 3)]
+Record family dictionary_projection, sample 1: all inputs are declared in this example.
+
+Python task: Run this dictionary projection example for variant 2; inspect the result and retain the input data in named variables.
+Python code:
+counts = {'oak': 4, 'ash': 5, 'elm': 6}
+print(sorted(counts.items()))
+Expected standard output: [('ash', 5), ('elm', 6), ('oak', 4)]
+Record family dictionary_projection, sample 2: all inputs are declared in this example.
+
+Python task: Run this dictionary projection example for variant 3; inspect the result and retain the input data in named variables.
+Python code:
+counts = {'oak': 5, 'ash': 6, 'elm': 7}
+print(sorted(counts.items()))
+Expected standard output: [('ash', 6), ('elm', 7), ('oak', 5)]
+Record family dictionary_projection, sample 3: all inputs are declared in this example.
+
+Python task: Run this dictionary projection example for variant 4; inspect the result and retain the input data in named variables.
+Python code:
+counts = {'oak': 6, 'ash': 7, 'elm': 1}
+print(sorted(counts.items()))
+Expected standard output: [('ash', 7), ('elm', 1), ('oak', 6)]
+Record family dictionary_projection, sample 4: all inputs are declared in this example.
+
+Python task: Run this dictionary projection example for variant 5; inspect the result and retain the input data in named variables.
+Python code:
+counts = {'oak': 7, 'ash': 1, 'elm': 2}
+print(sorted(counts.items()))
+Expected standard output: [('ash', 1), ('elm', 2), ('oak', 7)]
+Record family dictionary_projection, sample 5: all inputs are declared in this example.
+
+Python task: Run this dictionary projection example for variant 6; inspect the result and retain the input data in named variables.
+Python code:
+counts = {'oak': 1, 'ash': 2, 'elm': 3}
+print(sorted(counts.items()))
+Expected standard output: [('ash', 2), ('elm', 3), ('oak', 1)]
+Record family dictionary_projection, sample 6: all inputs are declared in this example.
+
+Python task: Run this dictionary projection example for variant 7; inspect the result and retain the input data in named variables.
+Python code:
+counts = {'oak': 2, 'ash': 3, 'elm': 4}
+print(sorted(counts.items()))
+Expected standard output: [('ash', 3), ('elm', 4), ('oak', 2)]
+Record family dictionary_projection, sample 7: all inputs are declared in this example.
+
+Python task: Run this dictionary projection example for variant 8; inspect the result and retain the input data in named variables.
+Python code:
+counts = {'oak': 3, 'ash': 4, 'elm': 5}
+print(sorted(counts.items()))
+Expected standard output: [('ash', 4), ('elm', 5), ('oak', 3)]
+Record family dictionary_projection, sample 8: all inputs are declared in this example.
+
+Python task: Run this dictionary projection example for variant 9; inspect the result and retain the input data in named variables.
+Python code:
+counts = {'oak': 4, 'ash': 5, 'elm': 6}
+print(sorted(counts.items()))
+Expected standard output: [('ash', 5), ('elm', 6), ('oak', 4)]
+Record family dictionary_projection, sample 9: all inputs are declared in this example.
+
+Python task: Run this dictionary projection example for variant 10; inspect the result and retain the input data in named variables.
+Python code:
+counts = {'oak': 5, 'ash': 6, 'elm': 7}
+print(sorted(counts.items()))
+Expected standard output: [('ash', 6), ('elm', 7), ('oak', 5)]
+Record family dictionary_projection, sample 10: all inputs are declared in this example.
+
+Python task: Run this enumerated total example for variant 1; inspect the result and retain the input data in named variables.
+Python code:
+values = [1, 19, 21]
+weighted = sum(index * value for index, value in enumerate(values, start=1))
+print(weighted)
+Expected standard output: 102
+Record family enumerated_total, sample 1: all inputs are declared in this example.
+
+Python task: Run this enumerated total example for variant 2; inspect the result and retain the input data in named variables.
+Python code:
+values = [2, 19, 22]
+weighted = sum(index * value for index, value in enumerate(values, start=1))
+print(weighted)
+Expected standard output: 106
+Record family enumerated_total, sample 2: all inputs are declared in this example.
+
+Python task: Run this enumerated total example for variant 3; inspect the result and retain the input data in named variables.
+Python code:
+values = [3, 19, 23]
+weighted = sum(index * value for index, value in enumerate(values, start=1))
+print(weighted)
+Expected standard output: 110
+Record family enumerated_total, sample 3: all inputs are declared in this example.
+
+Python task: Run this enumerated total example for variant 4; inspect the result and retain the input data in named variables.
+Python code:
+values = [4, 19, 24]
+weighted = sum(index * value for index, value in enumerate(values, start=1))
+print(weighted)
+Expected standard output: 114
+Record family enumerated_total, sample 4: all inputs are declared in this example.
+
+Python task: Run this enumerated total example for variant 5; inspect the result and retain the input data in named variables.
+Python code:
+values = [5, 19, 25]
+weighted = sum(index * value for index, value in enumerate(values, start=1))
+print(weighted)
+Expected standard output: 118
+Record family enumerated_total, sample 5: all inputs are declared in this example.
+
+Python task: Run this enumerated total example for variant 6; inspect the result and retain the input data in named variables.
+Python code:
+values = [6, 19, 26]
+weighted = sum(index * value for index, value in enumerate(values, start=1))
+print(weighted)
+Expected standard output: 122
+Record family enumerated_total, sample 6: all inputs are declared in this example.
+
+Python task: Run this enumerated total example for variant 7; inspect the result and retain the input data in named variables.
+Python code:
+values = [7, 19, 27]
+weighted = sum(index * value for index, value in enumerate(values, start=1))
+print(weighted)
+Expected standard output: 126
+Record family enumerated_total, sample 7: all inputs are declared in this example.
+
+Python task: Run this enumerated total example for variant 8; inspect the result and retain the input data in named variables.
+Python code:
+values = [8, 19, 28]
+weighted = sum(index * value for index, value in enumerate(values, start=1))
+print(weighted)
+Expected standard output: 130
+Record family enumerated_total, sample 8: all inputs are declared in this example.
+
+Python task: Run this enumerated total example for variant 9; inspect the result and retain the input data in named variables.
+Python code:
+values = [9, 19, 29]
+weighted = sum(index * value for index, value in enumerate(values, start=1))
+print(weighted)
+Expected standard output: 134
+Record family enumerated_total, sample 9: all inputs are declared in this example.
+
+Python task: Run this enumerated total example for variant 10; inspect the result and retain the input data in named variables.
+Python code:
+values = [10, 19, 30]
+weighted = sum(index * value for index, value in enumerate(values, start=1))
+print(weighted)
+Expected standard output: 138
+Record family enumerated_total, sample 10: all inputs are declared in this example.
+
+Python task: Run this vowel count example for variant 1; inspect the result and retain the input data in named variables.
+Python code:
+word = 'silver'
+print(sum(character in 'aeiou' for character in word))
+Expected standard output: 2
+Record family vowel_count, sample 1: all inputs are declared in this example.
+
+Python task: Run this vowel count example for variant 2; inspect the result and retain the input data in named variables.
+Python code:
+word = 'window'
+print(sum(character in 'aeiou' for character in word))
+Expected standard output: 2
+Record family vowel_count, sample 2: all inputs are declared in this example.
+
+Python task: Run this vowel count example for variant 3; inspect the result and retain the input data in named variables.
+Python code:
+word = 'cedar'
+print(sum(character in 'aeiou' for character in word))
+Expected standard output: 2
+Record family vowel_count, sample 3: all inputs are declared in this example.
+
+Python task: Run this vowel count example for variant 4; inspect the result and retain the input data in named variables.
+Python code:
+word = 'river'
+print(sum(character in 'aeiou' for character in word))
+Expected standard output: 2
+Record family vowel_count, sample 4: all inputs are declared in this example.
+
+Python task: Run this vowel count example for variant 5; inspect the result and retain the input data in named variables.
+Python code:
+word = 'lantern'
+print(sum(character in 'aeiou' for character in word))
+Expected standard output: 2
+Record family vowel_count, sample 5: all inputs are declared in this example.
+
+Python task: Run this vowel count example for variant 6; inspect the result and retain the input data in named variables.
+Python code:
+word = 'meadow'
+print(sum(character in 'aeiou' for character in word))
+Expected standard output: 3
+Record family vowel_count, sample 6: all inputs are declared in this example.
+
+Python task: Run this vowel count example for variant 7; inspect the result and retain the input data in named variables.
+Python code:
+word = 'signal'
+print(sum(character in 'aeiou' for character in word))
+Expected standard output: 2
+Record family vowel_count, sample 7: all inputs are declared in this example.
+
+Python task: Run this vowel count example for variant 8; inspect the result and retain the input data in named variables.
+Python code:
+word = 'willow'
+print(sum(character in 'aeiou' for character in word))
+Expected standard output: 2
+Record family vowel_count, sample 8: all inputs are declared in this example.
+
+Python task: Run this vowel count example for variant 9; inspect the result and retain the input data in named variables.
+Python code:
+word = 'harvest'
+print(sum(character in 'aeiou' for character in word))
+Expected standard output: 2
+Record family vowel_count, sample 9: all inputs are declared in this example.
+
+Python task: Run this vowel count example for variant 10; inspect the result and retain the input data in named variables.
+Python code:
+word = 'pocket'
+print(sum(character in 'aeiou' for character in word))
+Expected standard output: 2
+Record family vowel_count, sample 10: all inputs are declared in this example.
+
+Python task: Run this bounded queue example for variant 1; inspect the result and retain the input data in named variables.
+Python code:
+capacity = 2
+items = [2, 3, 4]
+queue = items[:capacity]
+print(len(queue), queue[0])
+Expected standard output: 2 2
+Record family bounded_queue, sample 1: all inputs are declared in this example.
+
+Python task: Run this bounded queue example for variant 2; inspect the result and retain the input data in named variables.
+Python code:
+capacity = 3
+items = [3, 4, 5]
+queue = items[:capacity]
+print(len(queue), queue[0])
+Expected standard output: 3 3
+Record family bounded_queue, sample 2: all inputs are declared in this example.
+
+Python task: Run this bounded queue example for variant 3; inspect the result and retain the input data in named variables.
+Python code:
+capacity = 4
+items = [4, 5, 6]
+queue = items[:capacity]
+print(len(queue), queue[0])
+Expected standard output: 3 4
+Record family bounded_queue, sample 3: all inputs are declared in this example.
+
+Python task: Run this bounded queue example for variant 4; inspect the result and retain the input data in named variables.
+Python code:
+capacity = 5
+items = [5, 6, 7]
+queue = items[:capacity]
+print(len(queue), queue[0])
+Expected standard output: 3 5
+Record family bounded_queue, sample 4: all inputs are declared in this example.
+
+Python task: Run this bounded queue example for variant 5; inspect the result and retain the input data in named variables.
+Python code:
+capacity = 2
+items = [6, 7, 8]
+queue = items[:capacity]
+print(len(queue), queue[0])
+Expected standard output: 2 6
+Record family bounded_queue, sample 5: all inputs are declared in this example.
+
+Python task: Run this bounded queue example for variant 6; inspect the result and retain the input data in named variables.
+Python code:
+capacity = 3
+items = [7, 8, 9]
+queue = items[:capacity]
+print(len(queue), queue[0])
+Expected standard output: 3 7
+Record family bounded_queue, sample 6: all inputs are declared in this example.
+
+Python task: Run this bounded queue example for variant 7; inspect the result and retain the input data in named variables.
+Python code:
+capacity = 4
+items = [8, 9, 10]
+queue = items[:capacity]
+print(len(queue), queue[0])
+Expected standard output: 3 8
+Record family bounded_queue, sample 7: all inputs are declared in this example.
+
+Python task: Run this bounded queue example for variant 8; inspect the result and retain the input data in named variables.
+Python code:
+capacity = 5
+items = [9, 10, 11]
+queue = items[:capacity]
+print(len(queue), queue[0])
+Expected standard output: 3 9
+Record family bounded_queue, sample 8: all inputs are declared in this example.
+
+Python task: Run this bounded queue example for variant 9; inspect the result and retain the input data in named variables.
+Python code:
+capacity = 2
+items = [10, 11, 12]
+queue = items[:capacity]
+print(len(queue), queue[0])
+Expected standard output: 2 10
+Record family bounded_queue, sample 9: all inputs are declared in this example.
+
+Python task: Run this bounded queue example for variant 10; inspect the result and retain the input data in named variables.
+Python code:
+capacity = 3
+items = [11, 12, 13]
+queue = items[:capacity]
+print(len(queue), queue[0])
+Expected standard output: 3 11
+Record family bounded_queue, sample 10: all inputs are declared in this example.

@@ -37,3 +37,11 @@ python -m unittest discover -s tests -v
 ```
 
 New training configurations, schedules, checkpoints, dataset versions, seeds, hardware, and resource use will be recorded under `experiments/`, `CHECKPOINT_REGISTRY.json`, and `EXPERIMENT_REGISTRY.json`. Training on real corpora remains gated on provenance and rights review. Cloud or billed compute requires a prior approved budget.
+
+### Clean-room v2 experimental model
+
+The first open clean-room lineage uses the 1,000-example synthetic corpus in `research/cleanroom-synthetic-slice-v2-2026-11-28/`. The model started from random initialization (seed `20261128`) and trained for 1,000 CPU updates without loading historical TERRY parameters, optimizer state, or corpus. It reached step 1,000 after 1,024,000 token positions; the recorded final train/validation losses were `1.876396` / `1.833109`. A separate run resumed its optimizer and RNG state from step 1,000 to step 1,001 successfully.
+
+The exported FP32 TERIModel v1 passed the format and checkpoint-payload verifier and loaded through TempleLM's HolyC chat function under Aiwnios. The clean-room checkpoint scored `1.913579` nats per token on 56,130 positions in the synthetic final set; historical TERRY scored `3.256480` on the same strings, but it was loaded only by the post-training evaluator. This measures template fit only and establishes no broad model capability. Original TempleOS inference remains unverified. Training records, hashes, per-domain scores, runtime evidence, and the failed original TempleOS attempt are in `experiments/cleanroom-v2-2026-11-28/RESULTS.md`.
+
+The model export and resumable checkpoint are publicly downloadable from the [clean-room v2 release](https://github.com/LarityLabs/TERI/releases/tag/cleanroom-v2-2026-11-28). The release includes the synthetic data, manifest, tokenizer description, training configuration, local Python training/export tools, and checksums so users can inspect and continue training it without accounts, cloud services, or hosted inference.

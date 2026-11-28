@@ -6,11 +6,11 @@ Preserve source archives, verify extracted hashes, recreate the build environmen
 
 ## M1 — TERI v0.0.4
 
-The TERIModel v1 format, checksum-validating HolyC reader, dynamic-dimension forward path, byte tokenizer, bounded sampling controls, and Aiwnios/Python parity and malformed-input smokes are implemented locally. A CPU-first, manifest-checked trainer with schedules, atomic checkpoints, resume binding, and FP32 export also passes a synthetic mechanics smoke. The format/runtime primitive and training-mechanics subgates pass under Aiwnios/local Python respectively. A bounded Aiwnios fixture microbenchmark now measures load, forward, and sampling separately; production-scale and original TempleOS profiling remain open. A prompt/chat source prototype composes the existing runtime and passes an isolated synthetic Aiwnios smoke; manually exercising its input/settings loop and original TempleOS validation remain open. Governed real-data training remains gated on rights review. Complete these gates before calling v0.0.4 complete.
+The TERIModel v1 format, checksum-validating HolyC reader, dynamic-dimension forward path, byte tokenizer, bounded sampling controls, and Aiwnios/Python parity and malformed-input smokes are implemented locally. The CPU-first trainer has completed a clean-room v2 random-init run, verified a resume from step 1,000 to 1,001, exported a checksum-verified FP32 model, and loaded that model through the TempleLM chat path in Aiwnios. Its training corpus is small synthetic data; the comparison is a template-fit result, not a capability qualification. A bounded Aiwnios fixture microbenchmark measures load, forward, and sampling separately; production-scale and original TempleOS profiling remain open. Manually exercising the chat input/settings loop and original TempleOS validation also remain open. Complete these gates before calling v0.0.4 complete.
 
 ## M2 — Corpus and tokenizer research
 
-The historical corpus and its repeatedly monitored held-out split are documented. A five-file TempleOS v5.03 kernel pilot is locally extracted and hash-verified, but training and redistribution are not cleared. Continue the rights and lineage audit, build independent training/validation/untouched evaluation splits, and compare byte, subword, and HolyC-aware tokenization.
+The historical corpus and its repeatedly monitored held-out split are documented. A five-file TempleOS v5.03 kernel pilot is locally extracted and hash-verified, but training and redistribution are not cleared. The clean-room synthetic v2 corpus has family-disjoint train/validation/final-evaluation splits and a documented rights record. Continue source-level licensing review and expand the clean-room corpus only with sources and examples whose provenance is recorded; compare byte, subword, and HolyC-aware tokenization.
 
 ## M3 — Scalable model and native runtime
 
@@ -18,4 +18,4 @@ Compare conventional transformer baselines with alternatives at controlled data 
 
 ## M4 — Reproducible training and distribution
 
-Provide CPU-first training, checkpoint recovery, evaluation, conversion, quantization, and local customization. GPU training requires a documented, approved budget.
+Provide CPU-first training, checkpoint recovery, evaluation, conversion, quantization, and local customization. The clean-room v2 model, tokenizer specification, training configuration, data manifest, checksums, and resumable checkpoint are published as a versioned experimental release. GPU training requires a documented, approved budget.

@@ -59,6 +59,10 @@ TERI is a Larity Labs project independent from LARI. The sole canonical TERI wor
 
 `D:\Lari-workspace\TERI` is the preserved, verified migration source. Do not use it as a working directory or start processes there. Keep it intact until the user explicitly authorizes cleanup.
 
+### Open-project scope
+
+TERI is free and open source/open weight, focused on TempleOS, HolyC, and DolDoc research. It is not designed or intended to compete with or substitute for other AI models or services. Users must be able to inspect, modify, train, fine-tune, and run TERI locally without mandatory accounts, cloud services, hosted inference, activation, or remote control. Preserve artifact-specific provenance and third-party licensing; keep historical TERRY as separate research evidence and use independent clean-room training for downloadable weights.
+
 Add project conventions, local hook/context pointers, and links to deeper project documents here.
 
 <!-- AIWG:workspace-operator:end -->

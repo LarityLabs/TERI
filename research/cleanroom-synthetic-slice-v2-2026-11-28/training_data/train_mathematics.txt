@@ -1,0 +1,239 @@
+Problem: Add 2 and 7. Work: 2 + 7 = 9. Answer: 9. Check family addition by substituting 9 into the stated relation.
+
+Problem: Add 3 and 10. Work: 3 + 10 = 13. Answer: 13. Check family addition by substituting 13 into the stated relation.
+
+Problem: Add 4 and 13. Work: 4 + 13 = 17. Answer: 17. Check family addition by substituting 17 into the stated relation.
+
+Problem: Add 5 and 16. Work: 5 + 16 = 21. Answer: 21. Check family addition by substituting 21 into the stated relation.
+
+Problem: Add 6 and 19. Work: 6 + 19 = 25. Answer: 25. Check family addition by substituting 25 into the stated relation.
+
+Problem: Add 7 and 22. Work: 7 + 22 = 29. Answer: 29. Check family addition by substituting 29 into the stated relation.
+
+Problem: Add 8 and 25. Work: 8 + 25 = 33. Answer: 33. Check family addition by substituting 33 into the stated relation.
+
+Problem: Add 9 and 28. Work: 9 + 28 = 37. Answer: 37. Check family addition by substituting 37 into the stated relation.
+
+Problem: Add 10 and 31. Work: 10 + 31 = 41. Answer: 41. Check family addition by substituting 41 into the stated relation.
+
+Problem: Add 11 and 34. Work: 11 + 34 = 45. Answer: 45. Check family addition by substituting 45 into the stated relation.
+
+Problem: Find the difference between 17 and 4. Work: 17 - 4 = 13. Answer: 13. Check family subtraction by substituting 13 into the stated relation.
+
+Problem: Find the difference between 25 and 6. Work: 25 - 6 = 19. Answer: 19. Check family subtraction by substituting 19 into the stated relation.
+
+Problem: Find the difference between 33 and 8. Work: 33 - 8 = 25. Answer: 25. Check family subtraction by substituting 25 into the stated relation.
+
+Problem: Find the difference between 41 and 10. Work: 41 - 10 = 31. Answer: 31. Check family subtraction by substituting 31 into the stated relation.
+
+Problem: Find the difference between 49 and 12. Work: 49 - 12 = 37. Answer: 37. Check family subtraction by substituting 37 into the stated relation.
+
+Problem: Find the difference between 57 and 14. Work: 57 - 14 = 43. Answer: 43. Check family subtraction by substituting 43 into the stated relation.
+
+Problem: Find the difference between 65 and 16. Work: 65 - 16 = 49. Answer: 49. Check family subtraction by substituting 49 into the stated relation.
+
+Problem: Find the difference between 73 and 18. Work: 73 - 18 = 55. Answer: 55. Check family subtraction by substituting 55 into the stated relation.
+
+Problem: Find the difference between 81 and 20. Work: 81 - 20 = 61. Answer: 61. Check family subtraction by substituting 61 into the stated relation.
+
+Problem: Find the difference between 89 and 22. Work: 89 - 22 = 67. Answer: 67. Check family subtraction by substituting 67 into the stated relation.
+
+Problem: Multiply 3 groups of 4. Work: 3 * 4 = 12. Answer: 12. Check family multiplication by substituting 12 into the stated relation.
+
+Problem: Multiply 4 groups of 5. Work: 4 * 5 = 20. Answer: 20. Check family multiplication by substituting 20 into the stated relation.
+
+Problem: Multiply 5 groups of 6. Work: 5 * 6 = 30. Answer: 30. Check family multiplication by substituting 30 into the stated relation.
+
+Problem: Multiply 6 groups of 7. Work: 6 * 7 = 42. Answer: 42. Check family multiplication by substituting 42 into the stated relation.
+
+Problem: Multiply 7 groups of 8. Work: 7 * 8 = 56. Answer: 56. Check family multiplication by substituting 56 into the stated relation.
+
+Problem: Multiply 8 groups of 9. Work: 8 * 9 = 72. Answer: 72. Check family multiplication by substituting 72 into the stated relation.
+
+Problem: Multiply 9 groups of 10. Work: 9 * 10 = 90. Answer: 90. Check family multiplication by substituting 90 into the stated relation.
+
+Problem: Multiply 10 groups of 11. Work: 10 * 11 = 110. Answer: 110. Check family multiplication by substituting 110 into the stated relation.
+
+Problem: Multiply 11 groups of 12. Work: 11 * 12 = 132. Answer: 132. Check family multiplication by substituting 132 into the stated relation.
+
+Problem: Multiply 12 groups of 13. Work: 12 * 13 = 156. Answer: 156. Check family multiplication by substituting 156 into the stated relation.
+
+Problem: Divide 14 evenly by 2. Work: 14 / 2 = 7. Answer: 7. Check family exact_division by substituting 7 into the stated relation.
+
+Problem: Divide 27 evenly by 3. Work: 27 / 3 = 9. Answer: 9. Check family exact_division by substituting 9 into the stated relation.
+
+Problem: Divide 44 evenly by 4. Work: 44 / 4 = 11. Answer: 11. Check family exact_division by substituting 11 into the stated relation.
+
+Problem: Divide 65 evenly by 5. Work: 65 / 5 = 13. Answer: 13. Check family exact_division by substituting 13 into the stated relation.
+
+Problem: Divide 90 evenly by 6. Work: 90 / 6 = 15. Answer: 15. Check family exact_division by substituting 15 into the stated relation.
+
+Problem: Divide 119 evenly by 7. Work: 119 / 7 = 17. Answer: 17. Check family exact_division by substituting 17 into the stated relation.
+
+Problem: Divide 152 evenly by 8. Work: 152 / 8 = 19. Answer: 19. Check family exact_division by substituting 19 into the stated relation.
+
+Problem: Divide 189 evenly by 9. Work: 189 / 9 = 21. Answer: 21. Check family exact_division by substituting 21 into the stated relation.
+
+Problem: Divide 230 evenly by 10. Work: 230 / 10 = 23. Answer: 23. Check family exact_division by substituting 23 into the stated relation.
+
+Problem: Divide 275 evenly by 11. Work: 275 / 11 = 25. Answer: 25. Check family exact_division by substituting 25 into the stated relation.
+
+Problem: Find the remainder when 14 is divided by 4. Work: 14 = 4 * 3 + 2; remainder 2. Answer: 2. Check family remainder by substituting 2 into the stated relation.
+
+Problem: Find the remainder when 22 is divided by 5. Work: 22 = 5 * 4 + 2; remainder 2. Answer: 2. Check family remainder by substituting 2 into the stated relation.
+
+Problem: Find the remainder when 32 is divided by 6. Work: 32 = 6 * 5 + 2; remainder 2. Answer: 2. Check family remainder by substituting 2 into the stated relation.
+
+Problem: Find the remainder when 44 is divided by 7. Work: 44 = 7 * 6 + 2; remainder 2. Answer: 2. Check family remainder by substituting 2 into the stated relation.
+
+Problem: Find the remainder when 58 is divided by 8. Work: 58 = 8 * 7 + 2; remainder 2. Answer: 2. Check family remainder by substituting 2 into the stated relation.
+
+Problem: Find the remainder when 74 is divided by 9. Work: 74 = 9 * 8 + 2; remainder 2. Answer: 2. Check family remainder by substituting 2 into the stated relation.
+
+Problem: Find the remainder when 92 is divided by 10. Work: 92 = 10 * 9 + 2; remainder 2. Answer: 2. Check family remainder by substituting 2 into the stated relation.
+
+Problem: Find the remainder when 112 is divided by 11. Work: 112 = 11 * 10 + 2; remainder 2. Answer: 2. Check family remainder by substituting 2 into the stated relation.
+
+Problem: Find the remainder when 134 is divided by 12. Work: 134 = 12 * 11 + 2; remainder 2. Answer: 2. Check family remainder by substituting 2 into the stated relation.
+
+Problem: Find the remainder when 158 is divided by 13. Work: 158 = 13 * 12 + 2; remainder 2. Answer: 2. Check family remainder by substituting 2 into the stated relation.
+
+Problem: Find the mean of 2, 5, and 8. Work: (2 + 5 + 8) / 3 = 5. Answer: 5. Check family three_value_mean by substituting 5 into the stated relation.
+
+Problem: Find the mean of 3, 6, and 9. Work: (3 + 6 + 9) / 3 = 6. Answer: 6. Check family three_value_mean by substituting 6 into the stated relation.
+
+Problem: Find the mean of 4, 7, and 10. Work: (4 + 7 + 10) / 3 = 7. Answer: 7. Check family three_value_mean by substituting 7 into the stated relation.
+
+Problem: Find the mean of 5, 8, and 11. Work: (5 + 8 + 11) / 3 = 8. Answer: 8. Check family three_value_mean by substituting 8 into the stated relation.
+
+Problem: Find the mean of 6, 9, and 12. Work: (6 + 9 + 12) / 3 = 9. Answer: 9. Check family three_value_mean by substituting 9 into the stated relation.
+
+Problem: Find the mean of 7, 10, and 13. Work: (7 + 10 + 13) / 3 = 10. Answer: 10. Check family three_value_mean by substituting 10 into the stated relation.
+
+Problem: Find the mean of 8, 11, and 14. Work: (8 + 11 + 14) / 3 = 11. Answer: 11. Check family three_value_mean by substituting 11 into the stated relation.
+
+Problem: Find the mean of 9, 12, and 15. Work: (9 + 12 + 15) / 3 = 12. Answer: 12. Check family three_value_mean by substituting 12 into the stated relation.
+
+Problem: Find the mean of 10, 13, and 16. Work: (10 + 13 + 16) / 3 = 13. Answer: 13. Check family three_value_mean by substituting 13 into the stated relation.
+
+Problem: Find the mean of 11, 14, and 17. Work: (11 + 14 + 17) / 3 = 14. Answer: 14. Check family three_value_mean by substituting 14 into the stated relation.
+
+Problem: Find the area of a rectangle with side lengths 3 and 6. Work: area = 3 * 6 = 18 square units. Answer: 18. Check family rectangle_area by substituting 18 into the stated relation.
+
+Problem: Find the area of a rectangle with side lengths 4 and 7. Work: area = 4 * 7 = 28 square units. Answer: 28. Check family rectangle_area by substituting 28 into the stated relation.
+
+Problem: Find the area of a rectangle with side lengths 5 and 8. Work: area = 5 * 8 = 40 square units. Answer: 40. Check family rectangle_area by substituting 40 into the stated relation.
+
+Problem: Find the area of a rectangle with side lengths 6 and 9. Work: area = 6 * 9 = 54 square units. Answer: 54. Check family rectangle_area by substituting 54 into the stated relation.
+
+Problem: Find the area of a rectangle with side lengths 7 and 10. Work: area = 7 * 10 = 70 square units. Answer: 70. Check family rectangle_area by substituting 70 into the stated relation.
+
+Problem: Find the area of a rectangle with side lengths 8 and 11. Work: area = 8 * 11 = 88 square units. Answer: 88. Check family rectangle_area by substituting 88 into the stated relation.
+
+Problem: Find the area of a rectangle with side lengths 9 and 12. Work: area = 9 * 12 = 108 square units. Answer: 108. Check family rectangle_area by substituting 108 into the stated relation.
+
+Problem: Find the area of a rectangle with side lengths 10 and 13. Work: area = 10 * 13 = 130 square units. Answer: 130. Check family rectangle_area by substituting 130 into the stated relation.
+
+Problem: Find the area of a rectangle with side lengths 11 and 14. Work: area = 11 * 14 = 154 square units. Answer: 154. Check family rectangle_area by substituting 154 into the stated relation.
+
+Problem: Find the area of a rectangle with side lengths 12 and 15. Work: area = 12 * 15 = 180 square units. Answer: 180. Check family rectangle_area by substituting 180 into the stated relation.
+
+Problem: Find the perimeter of a rectangle with side lengths 4 and 7. Work: perimeter = 2 * (4 + 7) = 22 units. Answer: 22. Check family rectangle_perimeter by substituting 22 into the stated relation.
+
+Problem: Find the perimeter of a rectangle with side lengths 5 and 8. Work: perimeter = 2 * (5 + 8) = 26 units. Answer: 26. Check family rectangle_perimeter by substituting 26 into the stated relation.
+
+Problem: Find the perimeter of a rectangle with side lengths 6 and 9. Work: perimeter = 2 * (6 + 9) = 30 units. Answer: 30. Check family rectangle_perimeter by substituting 30 into the stated relation.
+
+Problem: Find the perimeter of a rectangle with side lengths 7 and 10. Work: perimeter = 2 * (7 + 10) = 34 units. Answer: 34. Check family rectangle_perimeter by substituting 34 into the stated relation.
+
+Problem: Find the perimeter of a rectangle with side lengths 8 and 11. Work: perimeter = 2 * (8 + 11) = 38 units. Answer: 38. Check family rectangle_perimeter by substituting 38 into the stated relation.
+
+Problem: Find the perimeter of a rectangle with side lengths 9 and 12. Work: perimeter = 2 * (9 + 12) = 42 units. Answer: 42. Check family rectangle_perimeter by substituting 42 into the stated relation.
+
+Problem: Find the perimeter of a rectangle with side lengths 10 and 13. Work: perimeter = 2 * (10 + 13) = 46 units. Answer: 46. Check family rectangle_perimeter by substituting 46 into the stated relation.
+
+Problem: Find the perimeter of a rectangle with side lengths 11 and 14. Work: perimeter = 2 * (11 + 14) = 50 units. Answer: 50. Check family rectangle_perimeter by substituting 50 into the stated relation.
+
+Problem: Find the perimeter of a rectangle with side lengths 12 and 15. Work: perimeter = 2 * (12 + 15) = 54 units. Answer: 54. Check family rectangle_perimeter by substituting 54 into the stated relation.
+
+Problem: Find the perimeter of a rectangle with side lengths 13 and 16. Work: perimeter = 2 * (13 + 16) = 58 units. Answer: 58. Check family rectangle_perimeter by substituting 58 into the stated relation.
+
+Problem: An arithmetic sequence starts at 10 and increases by 2; find term index 5, counting the first term as index 0. Work: term = 10 + 2 * 5 = 20. Answer: 20. Check family arithmetic_sequence by substituting 20 into the stated relation.
+
+Problem: An arithmetic sequence starts at 11 and increases by 3; find term index 6, counting the first term as index 0. Work: term = 11 + 3 * 6 = 29. Answer: 29. Check family arithmetic_sequence by substituting 29 into the stated relation.
+
+Problem: An arithmetic sequence starts at 12 and increases by 4; find term index 7, counting the first term as index 0. Work: term = 12 + 4 * 7 = 40. Answer: 40. Check family arithmetic_sequence by substituting 40 into the stated relation.
+
+Problem: An arithmetic sequence starts at 13 and increases by 5; find term index 8, counting the first term as index 0. Work: term = 13 + 5 * 8 = 53. Answer: 53. Check family arithmetic_sequence by substituting 53 into the stated relation.
+
+Problem: An arithmetic sequence starts at 14 and increases by 6; find term index 9, counting the first term as index 0. Work: term = 14 + 6 * 9 = 68. Answer: 68. Check family arithmetic_sequence by substituting 68 into the stated relation.
+
+Problem: An arithmetic sequence starts at 15 and increases by 7; find term index 10, counting the first term as index 0. Work: term = 15 + 7 * 10 = 85. Answer: 85. Check family arithmetic_sequence by substituting 85 into the stated relation.
+
+Problem: An arithmetic sequence starts at 16 and increases by 8; find term index 11, counting the first term as index 0. Work: term = 16 + 8 * 11 = 104. Answer: 104. Check family arithmetic_sequence by substituting 104 into the stated relation.
+
+Problem: An arithmetic sequence starts at 17 and increases by 9; find term index 12, counting the first term as index 0. Work: term = 17 + 9 * 12 = 125. Answer: 125. Check family arithmetic_sequence by substituting 125 into the stated relation.
+
+Problem: An arithmetic sequence starts at 18 and increases by 10; find term index 13, counting the first term as index 0. Work: term = 18 + 10 * 13 = 148. Answer: 148. Check family arithmetic_sequence by substituting 148 into the stated relation.
+
+Problem: An arithmetic sequence starts at 19 and increases by 11; find term index 14, counting the first term as index 0. Work: term = 19 + 11 * 14 = 173. Answer: 173. Check family arithmetic_sequence by substituting 173 into the stated relation.
+
+Problem: Solve 2 * x + 5 = 11. Work: 2 * x + 5 = 11; subtract 5, then divide by 2; x = 3. Answer: 3. Check family linear_equation by substituting 3 into the stated relation.
+
+Problem: Solve 3 * x + 5 = 17. Work: 3 * x + 5 = 17; subtract 5, then divide by 3; x = 4. Answer: 4. Check family linear_equation by substituting 4 into the stated relation.
+
+Problem: Solve 4 * x + 5 = 25. Work: 4 * x + 5 = 25; subtract 5, then divide by 4; x = 5. Answer: 5. Check family linear_equation by substituting 5 into the stated relation.
+
+Problem: Solve 5 * x + 5 = 35. Work: 5 * x + 5 = 35; subtract 5, then divide by 5; x = 6. Answer: 6. Check family linear_equation by substituting 6 into the stated relation.
+
+Problem: Solve 6 * x + 5 = 47. Work: 6 * x + 5 = 47; subtract 5, then divide by 6; x = 7. Answer: 7. Check family linear_equation by substituting 7 into the stated relation.
+
+Problem: Solve 7 * x + 5 = 61. Work: 7 * x + 5 = 61; subtract 5, then divide by 7; x = 8. Answer: 8. Check family linear_equation by substituting 8 into the stated relation.
+
+Problem: Solve 8 * x + 5 = 77. Work: 8 * x + 5 = 77; subtract 5, then divide by 8; x = 9. Answer: 9. Check family linear_equation by substituting 9 into the stated relation.
+
+Problem: Solve 9 * x + 5 = 95. Work: 9 * x + 5 = 95; subtract 5, then divide by 9; x = 10. Answer: 10. Check family linear_equation by substituting 10 into the stated relation.
+
+Problem: Solve 10 * x + 5 = 115. Work: 10 * x + 5 = 115; subtract 5, then divide by 10; x = 11. Answer: 11. Check family linear_equation by substituting 11 into the stated relation.
+
+Problem: Solve 11 * x + 5 = 137. Work: 11 * x + 5 = 137; subtract 5, then divide by 11; x = 12. Answer: 12. Check family linear_equation by substituting 12 into the stated relation.
+
+Problem: Find 10 percent of 20. Work: 10 percent of 20 = 10 * 20 / 100 = 2. Answer: 2. Check family percent_of_amount by substituting 2 into the stated relation.
+
+Problem: Find 20 percent of 25. Work: 20 percent of 25 = 20 * 25 / 100 = 5. Answer: 5. Check family percent_of_amount by substituting 5 into the stated relation.
+
+Problem: Find 30 percent of 30. Work: 30 percent of 30 = 30 * 30 / 100 = 9. Answer: 9. Check family percent_of_amount by substituting 9 into the stated relation.
+
+Problem: Find 40 percent of 35. Work: 40 percent of 35 = 40 * 35 / 100 = 14. Answer: 14. Check family percent_of_amount by substituting 14 into the stated relation.
+
+Problem: Find 50 percent of 40. Work: 50 percent of 40 = 50 * 40 / 100 = 20. Answer: 20. Check family percent_of_amount by substituting 20 into the stated relation.
+
+Problem: Find 60 percent of 45. Work: 60 percent of 45 = 60 * 45 / 100 = 27. Answer: 27. Check family percent_of_amount by substituting 27 into the stated relation.
+
+Problem: Find 70 percent of 50. Work: 70 percent of 50 = 70 * 50 / 100 = 35. Answer: 35. Check family percent_of_amount by substituting 35 into the stated relation.
+
+Problem: Find 80 percent of 55. Work: 80 percent of 55 = 80 * 55 / 100 = 44. Answer: 44. Check family percent_of_amount by substituting 44 into the stated relation.
+
+Problem: Find 90 percent of 60. Work: 90 percent of 60 = 90 * 60 / 100 = 54. Answer: 54. Check family percent_of_amount by substituting 54 into the stated relation.
+
+Problem: Find 100 percent of 65. Work: 100 percent of 65 = 100 * 65 / 100 = 65. Answer: 65. Check family percent_of_amount by substituting 65 into the stated relation.
+
+Problem: Convert 24 centimeters to millimeters. Work: 24 cm * 10 mm/cm = 240 mm. Answer: 240. Check family centimeter_conversion by substituting 240 into the stated relation.
+
+Problem: Convert 36 centimeters to millimeters. Work: 36 cm * 10 mm/cm = 360 mm. Answer: 360. Check family centimeter_conversion by substituting 360 into the stated relation.
+
+Problem: Convert 48 centimeters to millimeters. Work: 48 cm * 10 mm/cm = 480 mm. Answer: 480. Check family centimeter_conversion by substituting 480 into the stated relation.
+
+Problem: Convert 60 centimeters to millimeters. Work: 60 cm * 10 mm/cm = 600 mm. Answer: 600. Check family centimeter_conversion by substituting 600 into the stated relation.
+
+Problem: Convert 72 centimeters to millimeters. Work: 72 cm * 10 mm/cm = 720 mm. Answer: 720. Check family centimeter_conversion by substituting 720 into the stated relation.
+
+Problem: Convert 84 centimeters to millimeters. Work: 84 cm * 10 mm/cm = 840 mm. Answer: 840. Check family centimeter_conversion by substituting 840 into the stated relation.
+
+Problem: Convert 96 centimeters to millimeters. Work: 96 cm * 10 mm/cm = 960 mm. Answer: 960. Check family centimeter_conversion by substituting 960 into the stated relation.
+
+Problem: Convert 108 centimeters to millimeters. Work: 108 cm * 10 mm/cm = 1080 mm. Answer: 1080. Check family centimeter_conversion by substituting 1080 into the stated relation.
+
+Problem: Convert 120 centimeters to millimeters. Work: 120 cm * 10 mm/cm = 1200 mm. Answer: 1200. Check family centimeter_conversion by substituting 1200 into the stated relation.
+
+Problem: Convert 132 centimeters to millimeters. Work: 132 cm * 10 mm/cm = 1320 mm. Answer: 1320. Check family centimeter_conversion by substituting 1320 into the stated relation.

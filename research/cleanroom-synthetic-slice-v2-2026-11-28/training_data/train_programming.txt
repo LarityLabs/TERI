@@ -1,0 +1,999 @@
+Python task: Run this sum pair example for variant 1; inspect the result and retain the input data in named variables.
+Python code:
+left = 2
+right = 6
+print(left + right)
+Expected standard output: 8
+Record family sum_pair, sample 1: all inputs are declared in this example.
+
+Python task: Run this sum pair example for variant 2; inspect the result and retain the input data in named variables.
+Python code:
+left = 3
+right = 9
+print(left + right)
+Expected standard output: 12
+Record family sum_pair, sample 2: all inputs are declared in this example.
+
+Python task: Run this sum pair example for variant 3; inspect the result and retain the input data in named variables.
+Python code:
+left = 4
+right = 12
+print(left + right)
+Expected standard output: 16
+Record family sum_pair, sample 3: all inputs are declared in this example.
+
+Python task: Run this sum pair example for variant 4; inspect the result and retain the input data in named variables.
+Python code:
+left = 5
+right = 15
+print(left + right)
+Expected standard output: 20
+Record family sum_pair, sample 4: all inputs are declared in this example.
+
+Python task: Run this sum pair example for variant 5; inspect the result and retain the input data in named variables.
+Python code:
+left = 6
+right = 18
+print(left + right)
+Expected standard output: 24
+Record family sum_pair, sample 5: all inputs are declared in this example.
+
+Python task: Run this sum pair example for variant 6; inspect the result and retain the input data in named variables.
+Python code:
+left = 7
+right = 21
+print(left + right)
+Expected standard output: 28
+Record family sum_pair, sample 6: all inputs are declared in this example.
+
+Python task: Run this sum pair example for variant 7; inspect the result and retain the input data in named variables.
+Python code:
+left = 8
+right = 24
+print(left + right)
+Expected standard output: 32
+Record family sum_pair, sample 7: all inputs are declared in this example.
+
+Python task: Run this sum pair example for variant 8; inspect the result and retain the input data in named variables.
+Python code:
+left = 9
+right = 27
+print(left + right)
+Expected standard output: 36
+Record family sum_pair, sample 8: all inputs are declared in this example.
+
+Python task: Run this sum pair example for variant 9; inspect the result and retain the input data in named variables.
+Python code:
+left = 10
+right = 30
+print(left + right)
+Expected standard output: 40
+Record family sum_pair, sample 9: all inputs are declared in this example.
+
+Python task: Run this sum pair example for variant 10; inspect the result and retain the input data in named variables.
+Python code:
+left = 11
+right = 33
+print(left + right)
+Expected standard output: 44
+Record family sum_pair, sample 10: all inputs are declared in this example.
+
+Python task: Run this rectangle product example for variant 1; inspect the result and retain the input data in named variables.
+Python code:
+width = 3
+height = 5
+area = width * height
+print(area)
+Expected standard output: 15
+Record family rectangle_product, sample 1: all inputs are declared in this example.
+
+Python task: Run this rectangle product example for variant 2; inspect the result and retain the input data in named variables.
+Python code:
+width = 4
+height = 6
+area = width * height
+print(area)
+Expected standard output: 24
+Record family rectangle_product, sample 2: all inputs are declared in this example.
+
+Python task: Run this rectangle product example for variant 3; inspect the result and retain the input data in named variables.
+Python code:
+width = 5
+height = 7
+area = width * height
+print(area)
+Expected standard output: 35
+Record family rectangle_product, sample 3: all inputs are declared in this example.
+
+Python task: Run this rectangle product example for variant 4; inspect the result and retain the input data in named variables.
+Python code:
+width = 6
+height = 8
+area = width * height
+print(area)
+Expected standard output: 48
+Record family rectangle_product, sample 4: all inputs are declared in this example.
+
+Python task: Run this rectangle product example for variant 5; inspect the result and retain the input data in named variables.
+Python code:
+width = 7
+height = 9
+area = width * height
+print(area)
+Expected standard output: 63
+Record family rectangle_product, sample 5: all inputs are declared in this example.
+
+Python task: Run this rectangle product example for variant 6; inspect the result and retain the input data in named variables.
+Python code:
+width = 8
+height = 10
+area = width * height
+print(area)
+Expected standard output: 80
+Record family rectangle_product, sample 6: all inputs are declared in this example.
+
+Python task: Run this rectangle product example for variant 7; inspect the result and retain the input data in named variables.
+Python code:
+width = 9
+height = 11
+area = width * height
+print(area)
+Expected standard output: 99
+Record family rectangle_product, sample 7: all inputs are declared in this example.
+
+Python task: Run this rectangle product example for variant 8; inspect the result and retain the input data in named variables.
+Python code:
+width = 10
+height = 12
+area = width * height
+print(area)
+Expected standard output: 120
+Record family rectangle_product, sample 8: all inputs are declared in this example.
+
+Python task: Run this rectangle product example for variant 9; inspect the result and retain the input data in named variables.
+Python code:
+width = 11
+height = 13
+area = width * height
+print(area)
+Expected standard output: 143
+Record family rectangle_product, sample 9: all inputs are declared in this example.
+
+Python task: Run this rectangle product example for variant 10; inspect the result and retain the input data in named variables.
+Python code:
+width = 12
+height = 14
+area = width * height
+print(area)
+Expected standard output: 168
+Record family rectangle_product, sample 10: all inputs are declared in this example.
+
+Python task: Run this list maximum example for variant 1; inspect the result and retain the input data in named variables.
+Python code:
+values = [2, 7, 3]
+print(max(values))
+Expected standard output: 7
+Record family list_maximum, sample 1: all inputs are declared in this example.
+
+Python task: Run this list maximum example for variant 2; inspect the result and retain the input data in named variables.
+Python code:
+values = [3, 8, 5]
+print(max(values))
+Expected standard output: 8
+Record family list_maximum, sample 2: all inputs are declared in this example.
+
+Python task: Run this list maximum example for variant 3; inspect the result and retain the input data in named variables.
+Python code:
+values = [4, 9, 7]
+print(max(values))
+Expected standard output: 9
+Record family list_maximum, sample 3: all inputs are declared in this example.
+
+Python task: Run this list maximum example for variant 4; inspect the result and retain the input data in named variables.
+Python code:
+values = [5, 10, 9]
+print(max(values))
+Expected standard output: 10
+Record family list_maximum, sample 4: all inputs are declared in this example.
+
+Python task: Run this list maximum example for variant 5; inspect the result and retain the input data in named variables.
+Python code:
+values = [6, 11, 11]
+print(max(values))
+Expected standard output: 11
+Record family list_maximum, sample 5: all inputs are declared in this example.
+
+Python task: Run this list maximum example for variant 6; inspect the result and retain the input data in named variables.
+Python code:
+values = [7, 12, 13]
+print(max(values))
+Expected standard output: 13
+Record family list_maximum, sample 6: all inputs are declared in this example.
+
+Python task: Run this list maximum example for variant 7; inspect the result and retain the input data in named variables.
+Python code:
+values = [8, 13, 15]
+print(max(values))
+Expected standard output: 15
+Record family list_maximum, sample 7: all inputs are declared in this example.
+
+Python task: Run this list maximum example for variant 8; inspect the result and retain the input data in named variables.
+Python code:
+values = [9, 14, 17]
+print(max(values))
+Expected standard output: 17
+Record family list_maximum, sample 8: all inputs are declared in this example.
+
+Python task: Run this list maximum example for variant 9; inspect the result and retain the input data in named variables.
+Python code:
+values = [10, 15, 19]
+print(max(values))
+Expected standard output: 19
+Record family list_maximum, sample 9: all inputs are declared in this example.
+
+Python task: Run this list maximum example for variant 10; inspect the result and retain the input data in named variables.
+Python code:
+values = [11, 16, 21]
+print(max(values))
+Expected standard output: 21
+Record family list_maximum, sample 10: all inputs are declared in this example.
+
+Python task: Run this factorial loop example for variant 1; inspect the result and retain the input data in named variables.
+Python code:
+value = 2
+result = 1
+for factor in range(2, value + 1):
+    result *= factor
+print(result)
+Expected standard output: 2
+Record family factorial_loop, sample 1: all inputs are declared in this example.
+
+Python task: Run this factorial loop example for variant 2; inspect the result and retain the input data in named variables.
+Python code:
+value = 3
+result = 1
+for factor in range(2, value + 1):
+    result *= factor
+print(result)
+Expected standard output: 6
+Record family factorial_loop, sample 2: all inputs are declared in this example.
+
+Python task: Run this factorial loop example for variant 3; inspect the result and retain the input data in named variables.
+Python code:
+value = 4
+result = 1
+for factor in range(2, value + 1):
+    result *= factor
+print(result)
+Expected standard output: 24
+Record family factorial_loop, sample 3: all inputs are declared in this example.
+
+Python task: Run this factorial loop example for variant 4; inspect the result and retain the input data in named variables.
+Python code:
+value = 5
+result = 1
+for factor in range(2, value + 1):
+    result *= factor
+print(result)
+Expected standard output: 120
+Record family factorial_loop, sample 4: all inputs are declared in this example.
+
+Python task: Run this factorial loop example for variant 5; inspect the result and retain the input data in named variables.
+Python code:
+value = 6
+result = 1
+for factor in range(2, value + 1):
+    result *= factor
+print(result)
+Expected standard output: 720
+Record family factorial_loop, sample 5: all inputs are declared in this example.
+
+Python task: Run this factorial loop example for variant 6; inspect the result and retain the input data in named variables.
+Python code:
+value = 7
+result = 1
+for factor in range(2, value + 1):
+    result *= factor
+print(result)
+Expected standard output: 5040
+Record family factorial_loop, sample 6: all inputs are declared in this example.
+
+Python task: Run this factorial loop example for variant 7; inspect the result and retain the input data in named variables.
+Python code:
+value = 2
+result = 1
+for factor in range(2, value + 1):
+    result *= factor
+print(result)
+Expected standard output: 2
+Record family factorial_loop, sample 7: all inputs are declared in this example.
+
+Python task: Run this factorial loop example for variant 8; inspect the result and retain the input data in named variables.
+Python code:
+value = 3
+result = 1
+for factor in range(2, value + 1):
+    result *= factor
+print(result)
+Expected standard output: 6
+Record family factorial_loop, sample 8: all inputs are declared in this example.
+
+Python task: Run this factorial loop example for variant 9; inspect the result and retain the input data in named variables.
+Python code:
+value = 4
+result = 1
+for factor in range(2, value + 1):
+    result *= factor
+print(result)
+Expected standard output: 24
+Record family factorial_loop, sample 9: all inputs are declared in this example.
+
+Python task: Run this factorial loop example for variant 10; inspect the result and retain the input data in named variables.
+Python code:
+value = 5
+result = 1
+for factor in range(2, value + 1):
+    result *= factor
+print(result)
+Expected standard output: 120
+Record family factorial_loop, sample 10: all inputs are declared in this example.
+
+Python task: Run this filter divisibility example for variant 1; inspect the result and retain the input data in named variables.
+Python code:
+values = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+divisor = 2
+print([x for x in values if x % divisor == 0])
+Expected standard output: [2, 4, 6, 8, 10, 12]
+Record family filter_divisibility, sample 1: all inputs are declared in this example.
+
+Python task: Run this filter divisibility example for variant 2; inspect the result and retain the input data in named variables.
+Python code:
+values = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+divisor = 3
+print([x for x in values if x % divisor == 0])
+Expected standard output: [3, 6, 9, 12]
+Record family filter_divisibility, sample 2: all inputs are declared in this example.
+
+Python task: Run this filter divisibility example for variant 3; inspect the result and retain the input data in named variables.
+Python code:
+values = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+divisor = 4
+print([x for x in values if x % divisor == 0])
+Expected standard output: [4, 8, 12]
+Record family filter_divisibility, sample 3: all inputs are declared in this example.
+
+Python task: Run this filter divisibility example for variant 4; inspect the result and retain the input data in named variables.
+Python code:
+values = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+divisor = 5
+print([x for x in values if x % divisor == 0])
+Expected standard output: [5, 10]
+Record family filter_divisibility, sample 4: all inputs are declared in this example.
+
+Python task: Run this filter divisibility example for variant 5; inspect the result and retain the input data in named variables.
+Python code:
+values = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+divisor = 2
+print([x for x in values if x % divisor == 0])
+Expected standard output: [2, 4, 6, 8, 10, 12]
+Record family filter_divisibility, sample 5: all inputs are declared in this example.
+
+Python task: Run this filter divisibility example for variant 6; inspect the result and retain the input data in named variables.
+Python code:
+values = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+divisor = 3
+print([x for x in values if x % divisor == 0])
+Expected standard output: [3, 6, 9, 12]
+Record family filter_divisibility, sample 6: all inputs are declared in this example.
+
+Python task: Run this filter divisibility example for variant 7; inspect the result and retain the input data in named variables.
+Python code:
+values = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+divisor = 4
+print([x for x in values if x % divisor == 0])
+Expected standard output: [4, 8, 12]
+Record family filter_divisibility, sample 7: all inputs are declared in this example.
+
+Python task: Run this filter divisibility example for variant 8; inspect the result and retain the input data in named variables.
+Python code:
+values = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+divisor = 5
+print([x for x in values if x % divisor == 0])
+Expected standard output: [5, 10]
+Record family filter_divisibility, sample 8: all inputs are declared in this example.
+
+Python task: Run this filter divisibility example for variant 9; inspect the result and retain the input data in named variables.
+Python code:
+values = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+divisor = 2
+print([x for x in values if x % divisor == 0])
+Expected standard output: [2, 4, 6, 8, 10, 12]
+Record family filter_divisibility, sample 9: all inputs are declared in this example.
+
+Python task: Run this filter divisibility example for variant 10; inspect the result and retain the input data in named variables.
+Python code:
+values = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+divisor = 3
+print([x for x in values if x % divisor == 0])
+Expected standard output: [3, 6, 9, 12]
+Record family filter_divisibility, sample 10: all inputs are declared in this example.
+
+Python task: Run this temperature conversion example for variant 1; inspect the result and retain the input data in named variables.
+Python code:
+celsius = -10
+fahrenheit = celsius * 9 // 5 + 32
+print(fahrenheit)
+Expected standard output: 14
+Record family temperature_conversion, sample 1: all inputs are declared in this example.
+
+Python task: Run this temperature conversion example for variant 2; inspect the result and retain the input data in named variables.
+Python code:
+celsius = -5
+fahrenheit = celsius * 9 // 5 + 32
+print(fahrenheit)
+Expected standard output: 23
+Record family temperature_conversion, sample 2: all inputs are declared in this example.
+
+Python task: Run this temperature conversion example for variant 3; inspect the result and retain the input data in named variables.
+Python code:
+celsius = 0
+fahrenheit = celsius * 9 // 5 + 32
+print(fahrenheit)
+Expected standard output: 32
+Record family temperature_conversion, sample 3: all inputs are declared in this example.
+
+Python task: Run this temperature conversion example for variant 4; inspect the result and retain the input data in named variables.
+Python code:
+celsius = 5
+fahrenheit = celsius * 9 // 5 + 32
+print(fahrenheit)
+Expected standard output: 41
+Record family temperature_conversion, sample 4: all inputs are declared in this example.
+
+Python task: Run this temperature conversion example for variant 5; inspect the result and retain the input data in named variables.
+Python code:
+celsius = 10
+fahrenheit = celsius * 9 // 5 + 32
+print(fahrenheit)
+Expected standard output: 50
+Record family temperature_conversion, sample 5: all inputs are declared in this example.
+
+Python task: Run this temperature conversion example for variant 6; inspect the result and retain the input data in named variables.
+Python code:
+celsius = 15
+fahrenheit = celsius * 9 // 5 + 32
+print(fahrenheit)
+Expected standard output: 59
+Record family temperature_conversion, sample 6: all inputs are declared in this example.
+
+Python task: Run this temperature conversion example for variant 7; inspect the result and retain the input data in named variables.
+Python code:
+celsius = 20
+fahrenheit = celsius * 9 // 5 + 32
+print(fahrenheit)
+Expected standard output: 68
+Record family temperature_conversion, sample 7: all inputs are declared in this example.
+
+Python task: Run this temperature conversion example for variant 8; inspect the result and retain the input data in named variables.
+Python code:
+celsius = 25
+fahrenheit = celsius * 9 // 5 + 32
+print(fahrenheit)
+Expected standard output: 77
+Record family temperature_conversion, sample 8: all inputs are declared in this example.
+
+Python task: Run this temperature conversion example for variant 9; inspect the result and retain the input data in named variables.
+Python code:
+celsius = 30
+fahrenheit = celsius * 9 // 5 + 32
+print(fahrenheit)
+Expected standard output: 86
+Record family temperature_conversion, sample 9: all inputs are declared in this example.
+
+Python task: Run this temperature conversion example for variant 10; inspect the result and retain the input data in named variables.
+Python code:
+celsius = 35
+fahrenheit = celsius * 9 // 5 + 32
+print(fahrenheit)
+Expected standard output: 95
+Record family temperature_conversion, sample 10: all inputs are declared in this example.
+
+Python task: Run this fibonacci prefix example for variant 1; inspect the result and retain the input data in named variables.
+Python code:
+count = 5
+sequence = []
+a, b = 0, 1
+for _ in range(count):
+    sequence.append(a)
+    a, b = b, a + b
+print(sequence)
+Expected standard output: [0, 1, 1, 2, 3]
+Record family fibonacci_prefix, sample 1: all inputs are declared in this example.
+
+Python task: Run this fibonacci prefix example for variant 2; inspect the result and retain the input data in named variables.
+Python code:
+count = 6
+sequence = []
+a, b = 0, 1
+for _ in range(count):
+    sequence.append(a)
+    a, b = b, a + b
+print(sequence)
+Expected standard output: [0, 1, 1, 2, 3, 5]
+Record family fibonacci_prefix, sample 2: all inputs are declared in this example.
+
+Python task: Run this fibonacci prefix example for variant 3; inspect the result and retain the input data in named variables.
+Python code:
+count = 7
+sequence = []
+a, b = 0, 1
+for _ in range(count):
+    sequence.append(a)
+    a, b = b, a + b
+print(sequence)
+Expected standard output: [0, 1, 1, 2, 3, 5, 8]
+Record family fibonacci_prefix, sample 3: all inputs are declared in this example.
+
+Python task: Run this fibonacci prefix example for variant 4; inspect the result and retain the input data in named variables.
+Python code:
+count = 8
+sequence = []
+a, b = 0, 1
+for _ in range(count):
+    sequence.append(a)
+    a, b = b, a + b
+print(sequence)
+Expected standard output: [0, 1, 1, 2, 3, 5, 8, 13]
+Record family fibonacci_prefix, sample 4: all inputs are declared in this example.
+
+Python task: Run this fibonacci prefix example for variant 5; inspect the result and retain the input data in named variables.
+Python code:
+count = 9
+sequence = []
+a, b = 0, 1
+for _ in range(count):
+    sequence.append(a)
+    a, b = b, a + b
+print(sequence)
+Expected standard output: [0, 1, 1, 2, 3, 5, 8, 13, 21]
+Record family fibonacci_prefix, sample 5: all inputs are declared in this example.
+
+Python task: Run this fibonacci prefix example for variant 6; inspect the result and retain the input data in named variables.
+Python code:
+count = 10
+sequence = []
+a, b = 0, 1
+for _ in range(count):
+    sequence.append(a)
+    a, b = b, a + b
+print(sequence)
+Expected standard output: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34]
+Record family fibonacci_prefix, sample 6: all inputs are declared in this example.
+
+Python task: Run this fibonacci prefix example for variant 7; inspect the result and retain the input data in named variables.
+Python code:
+count = 5
+sequence = []
+a, b = 0, 1
+for _ in range(count):
+    sequence.append(a)
+    a, b = b, a + b
+print(sequence)
+Expected standard output: [0, 1, 1, 2, 3]
+Record family fibonacci_prefix, sample 7: all inputs are declared in this example.
+
+Python task: Run this fibonacci prefix example for variant 8; inspect the result and retain the input data in named variables.
+Python code:
+count = 6
+sequence = []
+a, b = 0, 1
+for _ in range(count):
+    sequence.append(a)
+    a, b = b, a + b
+print(sequence)
+Expected standard output: [0, 1, 1, 2, 3, 5]
+Record family fibonacci_prefix, sample 8: all inputs are declared in this example.
+
+Python task: Run this fibonacci prefix example for variant 9; inspect the result and retain the input data in named variables.
+Python code:
+count = 7
+sequence = []
+a, b = 0, 1
+for _ in range(count):
+    sequence.append(a)
+    a, b = b, a + b
+print(sequence)
+Expected standard output: [0, 1, 1, 2, 3, 5, 8]
+Record family fibonacci_prefix, sample 9: all inputs are declared in this example.
+
+Python task: Run this fibonacci prefix example for variant 10; inspect the result and retain the input data in named variables.
+Python code:
+count = 8
+sequence = []
+a, b = 0, 1
+for _ in range(count):
+    sequence.append(a)
+    a, b = b, a + b
+print(sequence)
+Expected standard output: [0, 1, 1, 2, 3, 5, 8, 13]
+Record family fibonacci_prefix, sample 10: all inputs are declared in this example.
+
+Python task: Run this euclidean gcd example for variant 1; inspect the result and retain the input data in named variables.
+Python code:
+a, b = 84, 58
+while b:
+    a, b = b, a % b
+print(a)
+Expected standard output: 2
+Record family euclidean_gcd, sample 1: all inputs are declared in this example.
+
+Python task: Run this euclidean gcd example for variant 2; inspect the result and retain the input data in named variables.
+Python code:
+a, b = 90, 58
+while b:
+    a, b = b, a % b
+print(a)
+Expected standard output: 2
+Record family euclidean_gcd, sample 2: all inputs are declared in this example.
+
+Python task: Run this euclidean gcd example for variant 3; inspect the result and retain the input data in named variables.
+Python code:
+a, b = 96, 58
+while b:
+    a, b = b, a % b
+print(a)
+Expected standard output: 2
+Record family euclidean_gcd, sample 3: all inputs are declared in this example.
+
+Python task: Run this euclidean gcd example for variant 4; inspect the result and retain the input data in named variables.
+Python code:
+a, b = 102, 58
+while b:
+    a, b = b, a % b
+print(a)
+Expected standard output: 2
+Record family euclidean_gcd, sample 4: all inputs are declared in this example.
+
+Python task: Run this euclidean gcd example for variant 5; inspect the result and retain the input data in named variables.
+Python code:
+a, b = 108, 58
+while b:
+    a, b = b, a % b
+print(a)
+Expected standard output: 2
+Record family euclidean_gcd, sample 5: all inputs are declared in this example.
+
+Python task: Run this euclidean gcd example for variant 6; inspect the result and retain the input data in named variables.
+Python code:
+a, b = 114, 58
+while b:
+    a, b = b, a % b
+print(a)
+Expected standard output: 2
+Record family euclidean_gcd, sample 6: all inputs are declared in this example.
+
+Python task: Run this euclidean gcd example for variant 7; inspect the result and retain the input data in named variables.
+Python code:
+a, b = 120, 58
+while b:
+    a, b = b, a % b
+print(a)
+Expected standard output: 2
+Record family euclidean_gcd, sample 7: all inputs are declared in this example.
+
+Python task: Run this euclidean gcd example for variant 8; inspect the result and retain the input data in named variables.
+Python code:
+a, b = 126, 58
+while b:
+    a, b = b, a % b
+print(a)
+Expected standard output: 2
+Record family euclidean_gcd, sample 8: all inputs are declared in this example.
+
+Python task: Run this euclidean gcd example for variant 9; inspect the result and retain the input data in named variables.
+Python code:
+a, b = 132, 58
+while b:
+    a, b = b, a % b
+print(a)
+Expected standard output: 2
+Record family euclidean_gcd, sample 9: all inputs are declared in this example.
+
+Python task: Run this euclidean gcd example for variant 10; inspect the result and retain the input data in named variables.
+Python code:
+a, b = 138, 58
+while b:
+    a, b = b, a % b
+print(a)
+Expected standard output: 2
+Record family euclidean_gcd, sample 10: all inputs are declared in this example.
+
+Python task: Run this reverse words example for variant 1; inspect the result and retain the input data in named variables.
+Python code:
+line = 'iris jade amber birch'
+print(' '.join(reversed(line.split())))
+Expected standard output: birch amber jade iris
+Record family reverse_words, sample 1: all inputs are declared in this example.
+
+Python task: Run this reverse words example for variant 2; inspect the result and retain the input data in named variables.
+Python code:
+line = 'jade amber birch copper'
+print(' '.join(reversed(line.split())))
+Expected standard output: copper birch amber jade
+Record family reverse_words, sample 2: all inputs are declared in this example.
+
+Python task: Run this reverse words example for variant 3; inspect the result and retain the input data in named variables.
+Python code:
+line = 'amber birch copper dawn'
+print(' '.join(reversed(line.split())))
+Expected standard output: dawn copper birch amber
+Record family reverse_words, sample 3: all inputs are declared in this example.
+
+Python task: Run this reverse words example for variant 4; inspect the result and retain the input data in named variables.
+Python code:
+line = 'birch copper dawn elm'
+print(' '.join(reversed(line.split())))
+Expected standard output: elm dawn copper birch
+Record family reverse_words, sample 4: all inputs are declared in this example.
+
+Python task: Run this reverse words example for variant 5; inspect the result and retain the input data in named variables.
+Python code:
+line = 'copper dawn elm fern'
+print(' '.join(reversed(line.split())))
+Expected standard output: fern elm dawn copper
+Record family reverse_words, sample 5: all inputs are declared in this example.
+
+Python task: Run this reverse words example for variant 6; inspect the result and retain the input data in named variables.
+Python code:
+line = 'dawn elm fern glass'
+print(' '.join(reversed(line.split())))
+Expected standard output: glass fern elm dawn
+Record family reverse_words, sample 6: all inputs are declared in this example.
+
+Python task: Run this reverse words example for variant 7; inspect the result and retain the input data in named variables.
+Python code:
+line = 'elm fern glass harbor'
+print(' '.join(reversed(line.split())))
+Expected standard output: harbor glass fern elm
+Record family reverse_words, sample 7: all inputs are declared in this example.
+
+Python task: Run this reverse words example for variant 8; inspect the result and retain the input data in named variables.
+Python code:
+line = 'fern glass harbor iris'
+print(' '.join(reversed(line.split())))
+Expected standard output: iris harbor glass fern
+Record family reverse_words, sample 8: all inputs are declared in this example.
+
+Python task: Run this reverse words example for variant 9; inspect the result and retain the input data in named variables.
+Python code:
+line = 'glass harbor iris jade'
+print(' '.join(reversed(line.split())))
+Expected standard output: jade iris harbor glass
+Record family reverse_words, sample 9: all inputs are declared in this example.
+
+Python task: Run this reverse words example for variant 10; inspect the result and retain the input data in named variables.
+Python code:
+line = 'harbor iris jade amber'
+print(' '.join(reversed(line.split())))
+Expected standard output: amber jade iris harbor
+Record family reverse_words, sample 10: all inputs are declared in this example.
+
+Python task: Run this inventory update example for variant 1; inspect the result and retain the input data in named variables.
+Python code:
+stock = {'bolts': 11}
+stock['bolts'] += 3
+print(stock['bolts'])
+Expected standard output: 14
+Record family inventory_update, sample 1: all inputs are declared in this example.
+
+Python task: Run this inventory update example for variant 2; inspect the result and retain the input data in named variables.
+Python code:
+stock = {'bolts': 12}
+stock['bolts'] += 4
+print(stock['bolts'])
+Expected standard output: 16
+Record family inventory_update, sample 2: all inputs are declared in this example.
+
+Python task: Run this inventory update example for variant 3; inspect the result and retain the input data in named variables.
+Python code:
+stock = {'bolts': 13}
+stock['bolts'] += 5
+print(stock['bolts'])
+Expected standard output: 18
+Record family inventory_update, sample 3: all inputs are declared in this example.
+
+Python task: Run this inventory update example for variant 4; inspect the result and retain the input data in named variables.
+Python code:
+stock = {'bolts': 14}
+stock['bolts'] += 6
+print(stock['bolts'])
+Expected standard output: 20
+Record family inventory_update, sample 4: all inputs are declared in this example.
+
+Python task: Run this inventory update example for variant 5; inspect the result and retain the input data in named variables.
+Python code:
+stock = {'bolts': 15}
+stock['bolts'] += 7
+print(stock['bolts'])
+Expected standard output: 22
+Record family inventory_update, sample 5: all inputs are declared in this example.
+
+Python task: Run this inventory update example for variant 6; inspect the result and retain the input data in named variables.
+Python code:
+stock = {'bolts': 16}
+stock['bolts'] += 8
+print(stock['bolts'])
+Expected standard output: 24
+Record family inventory_update, sample 6: all inputs are declared in this example.
+
+Python task: Run this inventory update example for variant 7; inspect the result and retain the input data in named variables.
+Python code:
+stock = {'bolts': 17}
+stock['bolts'] += 9
+print(stock['bolts'])
+Expected standard output: 26
+Record family inventory_update, sample 7: all inputs are declared in this example.
+
+Python task: Run this inventory update example for variant 8; inspect the result and retain the input data in named variables.
+Python code:
+stock = {'bolts': 18}
+stock['bolts'] += 10
+print(stock['bolts'])
+Expected standard output: 28
+Record family inventory_update, sample 8: all inputs are declared in this example.
+
+Python task: Run this inventory update example for variant 9; inspect the result and retain the input data in named variables.
+Python code:
+stock = {'bolts': 19}
+stock['bolts'] += 11
+print(stock['bolts'])
+Expected standard output: 30
+Record family inventory_update, sample 9: all inputs are declared in this example.
+
+Python task: Run this inventory update example for variant 10; inspect the result and retain the input data in named variables.
+Python code:
+stock = {'bolts': 20}
+stock['bolts'] += 12
+print(stock['bolts'])
+Expected standard output: 32
+Record family inventory_update, sample 10: all inputs are declared in this example.
+
+Python task: Run this sum squares example for variant 1; inspect the result and retain the input data in named variables.
+Python code:
+limit = 3
+print(sum(value * value for value in range(1, limit + 1)))
+Expected standard output: 14
+Record family sum_squares, sample 1: all inputs are declared in this example.
+
+Python task: Run this sum squares example for variant 2; inspect the result and retain the input data in named variables.
+Python code:
+limit = 4
+print(sum(value * value for value in range(1, limit + 1)))
+Expected standard output: 30
+Record family sum_squares, sample 2: all inputs are declared in this example.
+
+Python task: Run this sum squares example for variant 3; inspect the result and retain the input data in named variables.
+Python code:
+limit = 5
+print(sum(value * value for value in range(1, limit + 1)))
+Expected standard output: 55
+Record family sum_squares, sample 3: all inputs are declared in this example.
+
+Python task: Run this sum squares example for variant 4; inspect the result and retain the input data in named variables.
+Python code:
+limit = 6
+print(sum(value * value for value in range(1, limit + 1)))
+Expected standard output: 91
+Record family sum_squares, sample 4: all inputs are declared in this example.
+
+Python task: Run this sum squares example for variant 5; inspect the result and retain the input data in named variables.
+Python code:
+limit = 7
+print(sum(value * value for value in range(1, limit + 1)))
+Expected standard output: 140
+Record family sum_squares, sample 5: all inputs are declared in this example.
+
+Python task: Run this sum squares example for variant 6; inspect the result and retain the input data in named variables.
+Python code:
+limit = 8
+print(sum(value * value for value in range(1, limit + 1)))
+Expected standard output: 204
+Record family sum_squares, sample 6: all inputs are declared in this example.
+
+Python task: Run this sum squares example for variant 7; inspect the result and retain the input data in named variables.
+Python code:
+limit = 3
+print(sum(value * value for value in range(1, limit + 1)))
+Expected standard output: 14
+Record family sum_squares, sample 7: all inputs are declared in this example.
+
+Python task: Run this sum squares example for variant 8; inspect the result and retain the input data in named variables.
+Python code:
+limit = 4
+print(sum(value * value for value in range(1, limit + 1)))
+Expected standard output: 30
+Record family sum_squares, sample 8: all inputs are declared in this example.
+
+Python task: Run this sum squares example for variant 9; inspect the result and retain the input data in named variables.
+Python code:
+limit = 5
+print(sum(value * value for value in range(1, limit + 1)))
+Expected standard output: 55
+Record family sum_squares, sample 9: all inputs are declared in this example.
+
+Python task: Run this sum squares example for variant 10; inspect the result and retain the input data in named variables.
+Python code:
+limit = 6
+print(sum(value * value for value in range(1, limit + 1)))
+Expected standard output: 91
+Record family sum_squares, sample 10: all inputs are declared in this example.
+
+Python task: Run this stable unique sort example for variant 1; inspect the result and retain the input data in named variables.
+Python code:
+values = [2, 4, 2, 3, 4, 2]
+print(sorted(set(values)))
+Expected standard output: [2, 3, 4]
+Record family stable_unique_sort, sample 1: all inputs are declared in this example.
+
+Python task: Run this stable unique sort example for variant 2; inspect the result and retain the input data in named variables.
+Python code:
+values = [3, 5, 3, 4, 5, 4]
+print(sorted(set(values)))
+Expected standard output: [3, 4, 5]
+Record family stable_unique_sort, sample 2: all inputs are declared in this example.
+
+Python task: Run this stable unique sort example for variant 3; inspect the result and retain the input data in named variables.
+Python code:
+values = [4, 6, 4, 5, 6, 6]
+print(sorted(set(values)))
+Expected standard output: [4, 5, 6]
+Record family stable_unique_sort, sample 3: all inputs are declared in this example.
+
+Python task: Run this stable unique sort example for variant 4; inspect the result and retain the input data in named variables.
+Python code:
+values = [5, 7, 5, 6, 7, 8]
+print(sorted(set(values)))
+Expected standard output: [5, 6, 7, 8]
+Record family stable_unique_sort, sample 4: all inputs are declared in this example.
+
+Python task: Run this stable unique sort example for variant 5; inspect the result and retain the input data in named variables.
+Python code:
+values = [6, 8, 6, 7, 8, 6]
+print(sorted(set(values)))
+Expected standard output: [6, 7, 8]
+Record family stable_unique_sort, sample 5: all inputs are declared in this example.
+
+Python task: Run this stable unique sort example for variant 6; inspect the result and retain the input data in named variables.
+Python code:
+values = [7, 9, 7, 8, 9, 8]
+print(sorted(set(values)))
+Expected standard output: [7, 8, 9]
+Record family stable_unique_sort, sample 6: all inputs are declared in this example.
+
+Python task: Run this stable unique sort example for variant 7; inspect the result and retain the input data in named variables.
+Python code:
+values = [8, 10, 8, 9, 10, 10]
+print(sorted(set(values)))
+Expected standard output: [8, 9, 10]
+Record family stable_unique_sort, sample 7: all inputs are declared in this example.
+
+Python task: Run this stable unique sort example for variant 8; inspect the result and retain the input data in named variables.
+Python code:
+values = [9, 11, 9, 10, 11, 12]
+print(sorted(set(values)))
+Expected standard output: [9, 10, 11, 12]
+Record family stable_unique_sort, sample 8: all inputs are declared in this example.
+
+Python task: Run this stable unique sort example for variant 9; inspect the result and retain the input data in named variables.
+Python code:
+values = [10, 12, 10, 11, 12, 10]
+print(sorted(set(values)))
+Expected standard output: [10, 11, 12]
+Record family stable_unique_sort, sample 9: all inputs are declared in this example.
+
+Python task: Run this stable unique sort example for variant 10; inspect the result and retain the input data in named variables.
+Python code:
+values = [11, 13, 11, 12, 13, 12]
+print(sorted(set(values)))
+Expected standard output: [11, 12, 13]
+Record family stable_unique_sort, sample 10: all inputs are declared in this example.

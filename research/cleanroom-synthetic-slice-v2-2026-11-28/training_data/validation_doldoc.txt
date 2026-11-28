@@ -1,0 +1,179 @@
+DolDoc markup example, family right_aligned_line, variant 1:
+$CM+CX,0,60$Right-oriented label Node13Item01$CM+LX$ returns to left placement.
+Generated markup family right_aligned_line sample 1; directive validation is recorded separately.
+
+DolDoc markup example, family right_aligned_line, variant 2:
+$CM+CX,0,60$Right-oriented label Node13Item02$CM+LX$ returns to left placement.
+Generated markup family right_aligned_line sample 2; directive validation is recorded separately.
+
+DolDoc markup example, family right_aligned_line, variant 3:
+$CM+CX,0,60$Right-oriented label Node13Item03$CM+LX$ returns to left placement.
+Generated markup family right_aligned_line sample 3; directive validation is recorded separately.
+
+DolDoc markup example, family right_aligned_line, variant 4:
+$CM+CX,0,60$Right-oriented label Node13Item04$CM+LX$ returns to left placement.
+Generated markup family right_aligned_line sample 4; directive validation is recorded separately.
+
+DolDoc markup example, family right_aligned_line, variant 5:
+$CM+CX,0,60$Right-oriented label Node13Item05$CM+LX$ returns to left placement.
+Generated markup family right_aligned_line sample 5; directive validation is recorded separately.
+
+DolDoc markup example, family right_aligned_line, variant 6:
+$CM+CX,0,60$Right-oriented label Node13Item06$CM+LX$ returns to left placement.
+Generated markup family right_aligned_line sample 6; directive validation is recorded separately.
+
+DolDoc markup example, family right_aligned_line, variant 7:
+$CM+CX,0,60$Right-oriented label Node13Item07$CM+LX$ returns to left placement.
+Generated markup family right_aligned_line sample 7; directive validation is recorded separately.
+
+DolDoc markup example, family right_aligned_line, variant 8:
+$CM+CX,0,60$Right-oriented label Node13Item08$CM+LX$ returns to left placement.
+Generated markup family right_aligned_line sample 8; directive validation is recorded separately.
+
+DolDoc markup example, family right_aligned_line, variant 9:
+$CM+CX,0,60$Right-oriented label Node13Item09$CM+LX$ returns to left placement.
+Generated markup family right_aligned_line sample 9; directive validation is recorded separately.
+
+DolDoc markup example, family right_aligned_line, variant 10:
+$CM+CX,0,60$Right-oriented label Node13Item10$CM+LX$ returns to left placement.
+Generated markup family right_aligned_line sample 10; directive validation is recorded separately.
+
+DolDoc markup example, family wrap_control, variant 1:
+$WW,1$Wrapped copy for amber has enough words to continue across a narrow display column without manual line breaks.$WW,0$
+Generated markup family wrap_control sample 1; directive validation is recorded separately.
+
+DolDoc markup example, family wrap_control, variant 2:
+$WW,1$Wrapped copy for birch has enough words to continue across a narrow display column without manual line breaks.$WW,0$
+Generated markup family wrap_control sample 2; directive validation is recorded separately.
+
+DolDoc markup example, family wrap_control, variant 3:
+$WW,1$Wrapped copy for cobalt has enough words to continue across a narrow display column without manual line breaks.$WW,0$
+Generated markup family wrap_control sample 3; directive validation is recorded separately.
+
+DolDoc markup example, family wrap_control, variant 4:
+$WW,1$Wrapped copy for delta has enough words to continue across a narrow display column without manual line breaks.$WW,0$
+Generated markup family wrap_control sample 4; directive validation is recorded separately.
+
+DolDoc markup example, family wrap_control, variant 5:
+$WW,1$Wrapped copy for ember has enough words to continue across a narrow display column without manual line breaks.$WW,0$
+Generated markup family wrap_control sample 5; directive validation is recorded separately.
+
+DolDoc markup example, family wrap_control, variant 6:
+$WW,1$Wrapped copy for fern has enough words to continue across a narrow display column without manual line breaks.$WW,0$
+Generated markup family wrap_control sample 6; directive validation is recorded separately.
+
+DolDoc markup example, family wrap_control, variant 7:
+$WW,1$Wrapped copy for granite has enough words to continue across a narrow display column without manual line breaks.$WW,0$
+Generated markup family wrap_control sample 7; directive validation is recorded separately.
+
+DolDoc markup example, family wrap_control, variant 8:
+$WW,1$Wrapped copy for harbor has enough words to continue across a narrow display column without manual line breaks.$WW,0$
+Generated markup family wrap_control sample 8; directive validation is recorded separately.
+
+DolDoc markup example, family wrap_control, variant 9:
+$WW,1$Wrapped copy for indigo has enough words to continue across a narrow display column without manual line breaks.$WW,0$
+Generated markup family wrap_control sample 9; directive validation is recorded separately.
+
+DolDoc markup example, family wrap_control, variant 10:
+$WW,1$Wrapped copy for juniper has enough words to continue across a narrow display column without manual line breaks.$WW,0$
+Generated markup family wrap_control sample 10; directive validation is recorded separately.
+
+DolDoc markup example, family line_margin, variant 1:
+$LM,4$Margin note 1 belongs to topic 15.$LM,0$The next sentence uses the default margin.
+Generated markup family line_margin sample 1; directive validation is recorded separately.
+
+DolDoc markup example, family line_margin, variant 2:
+$LM,4$Margin note 2 belongs to topic 15.$LM,0$The next sentence uses the default margin.
+Generated markup family line_margin sample 2; directive validation is recorded separately.
+
+DolDoc markup example, family line_margin, variant 3:
+$LM,4$Margin note 3 belongs to topic 15.$LM,0$The next sentence uses the default margin.
+Generated markup family line_margin sample 3; directive validation is recorded separately.
+
+DolDoc markup example, family line_margin, variant 4:
+$LM,4$Margin note 4 belongs to topic 15.$LM,0$The next sentence uses the default margin.
+Generated markup family line_margin sample 4; directive validation is recorded separately.
+
+DolDoc markup example, family line_margin, variant 5:
+$LM,4$Margin note 5 belongs to topic 15.$LM,0$The next sentence uses the default margin.
+Generated markup family line_margin sample 5; directive validation is recorded separately.
+
+DolDoc markup example, family line_margin, variant 6:
+$LM,4$Margin note 6 belongs to topic 15.$LM,0$The next sentence uses the default margin.
+Generated markup family line_margin sample 6; directive validation is recorded separately.
+
+DolDoc markup example, family line_margin, variant 7:
+$LM,4$Margin note 7 belongs to topic 15.$LM,0$The next sentence uses the default margin.
+Generated markup family line_margin sample 7; directive validation is recorded separately.
+
+DolDoc markup example, family line_margin, variant 8:
+$LM,4$Margin note 8 belongs to topic 15.$LM,0$The next sentence uses the default margin.
+Generated markup family line_margin sample 8; directive validation is recorded separately.
+
+DolDoc markup example, family line_margin, variant 9:
+$LM,4$Margin note 9 belongs to topic 15.$LM,0$The next sentence uses the default margin.
+Generated markup family line_margin sample 9; directive validation is recorded separately.
+
+DolDoc markup example, family line_margin, variant 10:
+$LM,4$Margin note 10 belongs to topic 15.$LM,0$The next sentence uses the default margin.
+Generated markup family line_margin sample 10; directive validation is recorded separately.
+
+DolDoc markup example, family bullet_list, variant 1:
+* First item: amber
+* Second item: sample 1
+* Third item: topic 16
+Generated markup family bullet_list sample 1; directive validation is recorded separately.
+
+DolDoc markup example, family bullet_list, variant 2:
+* First item: birch
+* Second item: sample 2
+* Third item: topic 16
+Generated markup family bullet_list sample 2; directive validation is recorded separately.
+
+DolDoc markup example, family bullet_list, variant 3:
+* First item: cobalt
+* Second item: sample 3
+* Third item: topic 16
+Generated markup family bullet_list sample 3; directive validation is recorded separately.
+
+DolDoc markup example, family bullet_list, variant 4:
+* First item: delta
+* Second item: sample 4
+* Third item: topic 16
+Generated markup family bullet_list sample 4; directive validation is recorded separately.
+
+DolDoc markup example, family bullet_list, variant 5:
+* First item: ember
+* Second item: sample 5
+* Third item: topic 16
+Generated markup family bullet_list sample 5; directive validation is recorded separately.
+
+DolDoc markup example, family bullet_list, variant 6:
+* First item: fern
+* Second item: sample 6
+* Third item: topic 16
+Generated markup family bullet_list sample 6; directive validation is recorded separately.
+
+DolDoc markup example, family bullet_list, variant 7:
+* First item: granite
+* Second item: sample 7
+* Third item: topic 16
+Generated markup family bullet_list sample 7; directive validation is recorded separately.
+
+DolDoc markup example, family bullet_list, variant 8:
+* First item: harbor
+* Second item: sample 8
+* Third item: topic 16
+Generated markup family bullet_list sample 8; directive validation is recorded separately.
+
+DolDoc markup example, family bullet_list, variant 9:
+* First item: indigo
+* Second item: sample 9
+* Third item: topic 16
+Generated markup family bullet_list sample 9; directive validation is recorded separately.
+
+DolDoc markup example, family bullet_list, variant 10:
+* First item: juniper
+* Second item: sample 10
+* Third item: topic 16
+Generated markup family bullet_list sample 10; directive validation is recorded separately.

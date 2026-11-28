@@ -1592,6 +1592,75 @@
       "reports": [
         "templeos/runs/original-templeos-model-v1-smoke-20261128T164649Z-8b37c1/REPORT.md"
       ]
+    },
+    {
+      "id": "TERI-CLEANROOM-V2-20261128",
+      "question": "Can a rights-reviewed clean-room synthetic TERI corpus train a fresh-init model that exports, resumes, and loads through the HolyC chat path?",
+      "hypothesis": "A small, manifest-checked synthetic corpus can establish an independent training lineage and validate the current trainer/export/runtime mechanics.",
+      "status": "experimental_cleanroom_release_verified",
+      "project_scope": "Free and open TempleOS/HolyC research; not intended to compete with or substitute for other AI models or services.",
+      "architecture": "TERIModel v1 architecture 1",
+      "parameters": 172544,
+      "dataset_version": "cleanroom-teri-synthetic-v2",
+      "dataset_manifest": "research/cleanroom-synthetic-slice-v2-2026-11-28/training_manifest.json",
+      "dataset_manifest_sha256": "B8773F476B8FD2796A8A78B23192E4EFC010684A487CE8E05E7A4DE4B81F642B",
+      "split_counts": {
+        "train": 600,
+        "validation": 200,
+        "final_eval": 200
+      },
+      "tokenizer_version": "ASCII-128 byte tokenizer, code 1; non-ASCII bytes map to '?'",
+      "training_configuration": {
+        "optimizer": "AdamW",
+        "steps": 1000,
+        "seed": 20261128,
+        "device": "cpu",
+        "torch_version": "2.7.1+cpu",
+        "input_token_positions": 1024000,
+        "resume_checkpoint": null
+      },
+      "starting_checkpoint": null,
+      "resulting_checkpoint": "experiments/cleanroom-v2-2026-11-28/checkpoint-1000.pt",
+      "checkpoint_sha256": "B8D586464FDDA7637414FE38DF6F9908C14FC0882681623556AD7EEFB3786D93",
+      "exported_model": "experiments/cleanroom-v2-2026-11-28/TERI-cleanroom-v2.teri",
+      "exported_model_sha256": "AAE147455EBA1B321ABE880A0527E682FFDB44E92B84BCCC55171155E39C7D5E",
+      "resume_check": {
+        "starting_step": 1000,
+        "ending_step": 1001,
+        "checkpoint_sha256": "46507C9796C6294EFAE84C0E56B776CE2AFB38021EF58F4E29666CBD88FAC1EF",
+        "status": "passed"
+      },
+      "training_metrics": {
+        "final_train_loss": 1.87639582157135,
+        "final_validation_loss": 1.833108551800251,
+        "elapsed_seconds": 54.9658
+      },
+      "final_evaluation": {
+        "split": "family-disjoint synthetic final_eval",
+        "scored_next_tokens": 56130,
+        "cleanroom_mean_nll_nats_per_token": 1.9135788523193011,
+        "historical_tery_mean_nll_nats_per_token": 3.2564804928030493,
+        "historical_checkpoint_role": "post-training comparison only; not used for training or included in release"
+      },
+      "runtime_validation": {
+        "aiwnios_holyc_chat_path": "pass",
+        "original_templeos_model_inference": "unverified; separate attempt failed before model load"
+      },
+      "artifact_license": "Apache-2.0 to the extent of rights held by Larity Labs; synthetic data CC0-1.0 to the extent held; no exclusive copyright claim over AI-generated output",
+      "resource_consumption": "Local CPU-only training and validation; no cloud or billed compute.",
+      "limitations": [
+        "Dataset is small, AI-assisted, synthetic, and template-driven.",
+        "Evaluation reports fit only to the listed generated examples; no broad capability is established.",
+        "The fresh-init declaration is supported by the run configuration and checkpoint record, not a cryptographic training attestation.",
+        "Aiwnios success does not establish original TempleOS inference or compatibility."
+      ],
+      "promotion_decision": "Publish as a clearly labeled experimental open-weight baseline; do not claim broad capability or original TempleOS inference.",
+      "reports": [
+        "experiments/cleanroom-v2-2026-11-28/RESULTS.md",
+        "experiments/cleanroom-v2-2026-11-28/cleanroom-final-evaluation.json",
+        "experiments/cleanroom-v2-2026-11-28/ORIGINAL_TEMPLEOS_FAILURE.md"
+      ],
+      "release": "https://github.com/LarityLabs/TERI/releases/tag/cleanroom-v2-2026-11-28"
     }
   ]
 }

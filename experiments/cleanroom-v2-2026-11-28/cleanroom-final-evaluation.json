@@ -1,0 +1,101 @@
+{
+  "dataset": {
+    "dataset_id": "cleanroom-teri-synthetic-v2",
+    "final_eval_record_count": 5,
+    "final_eval_records": [
+      {
+        "bytes": 10575,
+        "path": "training_data/final_eval_general_language.txt",
+        "sha256": "6E586E9885BA5EAD7070CBC75E5FBBE69B2108A0E63FC4F3D24090F1CA166DDB"
+      },
+      {
+        "bytes": 7321,
+        "path": "training_data/final_eval_mathematics.txt",
+        "sha256": "37C68822AAB12A74F7BABBB87042C156C4022A94E7217AD97DDA09418EE4FF24"
+      },
+      {
+        "bytes": 13819,
+        "path": "training_data/final_eval_programming.txt",
+        "sha256": "399522B29610D7DB0A91B165B8287D537A4784072BF57A1D14967012F207FAC7"
+      },
+      {
+        "bytes": 15385,
+        "path": "training_data/final_eval_holyc.txt",
+        "sha256": "CC74676AC22DB2E3BB9AB17C3DBA8E610C78F9DBA8D7CE6DA7E9C9C3B38B4A7F"
+      },
+      {
+        "bytes": 9350,
+        "path": "training_data/final_eval_doldoc.txt",
+        "sha256": "3D0D51523DF62275A88B2B2B6BA76A0B16F718F5B7A87C093D5631DEF1F80BA3"
+      }
+    ],
+    "manifest_sha256": "B8773F476B8FD2796A8A78B23192E4EFC010684A487CE8E05E7A4DE4B81F642B"
+  },
+  "evaluation": {
+    "cleanroom": {
+      "checkpoint_sha256": "B8D586464FDDA7637414FE38DF6F9908C14FC0882681623556AD7EEFB3786D93",
+      "checkpoint_step": 1000,
+      "fresh_random_init_declared": true,
+      "score": {
+        "mean_bits_per_token": 2.76071072059105,
+        "mean_negative_log_likelihood_nats_per_token": 1.9135788523193011,
+        "per_record": [
+          {
+            "bytes": 10575,
+            "mean_negative_log_likelihood_nats_per_token": 2.468437441975664,
+            "path": "training_data/final_eval_general_language.txt",
+            "replaced_non_ascii_bytes": 0,
+            "scored_next_tokens": 10511,
+            "sha256": "6E586E9885BA5EAD7070CBC75E5FBBE69B2108A0E63FC4F3D24090F1CA166DDB"
+          },
+          {
+            "bytes": 7321,
+            "mean_negative_log_likelihood_nats_per_token": 1.7038038174147052,
+            "path": "training_data/final_eval_mathematics.txt",
+            "replaced_non_ascii_bytes": 0,
+            "scored_next_tokens": 7257,
+            "sha256": "37C68822AAB12A74F7BABBB87042C156C4022A94E7217AD97DDA09418EE4FF24"
+          },
+          {
+            "bytes": 13819,
+            "mean_negative_log_likelihood_nats_per_token": 1.872760917749547,
+            "path": "training_data/final_eval_programming.txt",
+            "replaced_non_ascii_bytes": 0,
+            "scored_next_tokens": 13755,
+            "sha256": "399522B29610D7DB0A91B165B8287D537A4784072BF57A1D14967012F207FAC7"
+          },
+          {
+            "bytes": 15385,
+            "mean_negative_log_likelihood_nats_per_token": 1.659382287986471,
+            "path": "training_data/final_eval_holyc.txt",
+            "replaced_non_ascii_bytes": 0,
+            "scored_next_tokens": 15321,
+            "sha256": "CC74676AC22DB2E3BB9AB17C3DBA8E610C78F9DBA8D7CE6DA7E9C9C3B38B4A7F"
+          },
+          {
+            "bytes": 9350,
+            "mean_negative_log_likelihood_nats_per_token": 1.9293246034042553,
+            "path": "training_data/final_eval_doldoc.txt",
+            "replaced_non_ascii_bytes": 0,
+            "scored_next_tokens": 9286,
+            "sha256": "3D0D51523DF62275A88B2B2B6BA76A0B16F718F5B7A87C093D5631DEF1F80BA3"
+          }
+        ],
+        "scored_next_tokens": 56130
+      },
+      "training_manifest_sha256": "B8773F476B8FD2796A8A78B23192E4EFC010684A487CE8E05E7A4DE4B81F642B"
+    },
+    "context_len": 64,
+    "historical_tery": null,
+    "input_positions_before_scoring_each_record": 64,
+    "tokenizer": "ASCII-128; bytes >= 128 replaced by '?' (63)"
+  },
+  "limitations": [
+    "A small synthetic evaluation set is a bounded character-level comparison, not evidence of broad language capability.",
+    "The score applies only to the listed final_eval bytes and model context/tokenizer.",
+    "The declared fresh initialization is checked from the clean checkpoint's recorded run configuration; it is not a cryptographic attestation of the training process."
+  ],
+  "schema_version": 1,
+  "scope": "final_eval only; train and validation files were not opened by this evaluator",
+  "status": "scored"
+}

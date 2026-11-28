@@ -1,0 +1,25 @@
+{
+  "aiwnios_exe": "aiwnios\\worktree\\Aiwnios-main\\aiwnios.exe",
+  "aiwnios_exe_sha256": "118a9855ee685db040f19f388eee99822038206c82b2a69929b963cd14cc0dc2",
+  "aiwnios_source_archive_sha256": "CD7DEF3296819E49C5E013A83342DE7AA04E664AC1F54837A24D93D6AB3D2181",
+  "doldoc_exit_code": 0,
+  "doldoc_marker": "V2_DOLDOC_PARSE_ALL_200_OK",
+  "doldoc_record_count": 200,
+  "doldoc_suite_sha256": "97c6ba38bbcc3e62bf659dc09f8f4d08acdc7b4f8228947ee4cddd2a5ccbe6eb",
+  "hcrt_sha256": "e57bdf03db67e84943b9e014fc45571dd10cffa15bdcc07823cef47038851deb",
+  "holyc_exit_code": 0,
+  "holyc_marker": "V2_HOLYC_ALL_200_OK",
+  "holyc_record_count": 200,
+  "holyc_suite_sha256": "acf1b0e72c6c42af9f139f3a6fda079e3c5abda7ded5f9d90f1fe5c7dfea14ab",
+  "limitations": [
+    "Aiwnios verification does not establish behavior or compatibility on original TempleOS.",
+    "DolDoc verification uses Aiwnios DocRead parsing in command-line mode; visual rendering and layout were not verified.",
+    "The local HCRT emits pre-existing function-header mismatch warnings; current successful outputs contain no ERROR diagnostics.",
+    "The copied HCRT2.BIN and runtime junctions are validation-only and are not corpus records or training inputs."
+  ],
+  "run_command_doldoc": "aiwnios.exe -c -t <validation-root> doldoc_suite.HC",
+  "run_command_holyc": "aiwnios.exe -c -t <validation-root> holyc_suite.HC",
+  "validator": "local Aiwnios command-line runtime; compiler/parser exercised via generated source and runtime calls",
+  "validator_script_sha256": "55a102442f97eb267a33a8ac386f0bb6489dcc8d872b5b57cfe0a360d20e3101",
+  "working_directory": "aiwnios/worktree/Aiwnios-main (local validation source tree)"
+}

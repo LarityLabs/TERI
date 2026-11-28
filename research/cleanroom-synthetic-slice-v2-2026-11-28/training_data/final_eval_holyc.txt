@@ -1,0 +1,159 @@
+Aiwnios-verified HolyC example (not original TempleOS):
+I64 v2_sum_array_01(I64 a, I64 b, I64 c) { return a + b + c; }
+Example call: v2_sum_array_01(2, 18, 3); expected integer result: 23. Checked with local Aiwnios: family sum_array, sample 1; this is not an original TempleOS source example.
+
+Aiwnios-verified HolyC example (not original TempleOS):
+I64 v2_sum_array_02(I64 a, I64 b, I64 c) { return a + b + c; }
+Example call: v2_sum_array_02(3, 19, 5); expected integer result: 27. Checked with local Aiwnios: family sum_array, sample 2; this is not an original TempleOS source example.
+
+Aiwnios-verified HolyC example (not original TempleOS):
+I64 v2_sum_array_03(I64 a, I64 b, I64 c) { return a + b + c; }
+Example call: v2_sum_array_03(4, 20, 7); expected integer result: 31. Checked with local Aiwnios: family sum_array, sample 3; this is not an original TempleOS source example.
+
+Aiwnios-verified HolyC example (not original TempleOS):
+I64 v2_sum_array_04(I64 a, I64 b, I64 c) { return a + b + c; }
+Example call: v2_sum_array_04(5, 21, 9); expected integer result: 35. Checked with local Aiwnios: family sum_array, sample 4; this is not an original TempleOS source example.
+
+Aiwnios-verified HolyC example (not original TempleOS):
+I64 v2_sum_array_05(I64 a, I64 b, I64 c) { return a + b + c; }
+Example call: v2_sum_array_05(6, 22, 11); expected integer result: 39. Checked with local Aiwnios: family sum_array, sample 5; this is not an original TempleOS source example.
+
+Aiwnios-verified HolyC example (not original TempleOS):
+I64 v2_sum_array_06(I64 a, I64 b, I64 c) { return a + b + c; }
+Example call: v2_sum_array_06(7, 23, 13); expected integer result: 43. Checked with local Aiwnios: family sum_array, sample 6; this is not an original TempleOS source example.
+
+Aiwnios-verified HolyC example (not original TempleOS):
+I64 v2_sum_array_07(I64 a, I64 b, I64 c) { return a + b + c; }
+Example call: v2_sum_array_07(8, 24, 15); expected integer result: 47. Checked with local Aiwnios: family sum_array, sample 7; this is not an original TempleOS source example.
+
+Aiwnios-verified HolyC example (not original TempleOS):
+I64 v2_sum_array_08(I64 a, I64 b, I64 c) { return a + b + c; }
+Example call: v2_sum_array_08(9, 25, 17); expected integer result: 51. Checked with local Aiwnios: family sum_array, sample 8; this is not an original TempleOS source example.
+
+Aiwnios-verified HolyC example (not original TempleOS):
+I64 v2_sum_array_09(I64 a, I64 b, I64 c) { return a + b + c; }
+Example call: v2_sum_array_09(10, 26, 19); expected integer result: 55. Checked with local Aiwnios: family sum_array, sample 9; this is not an original TempleOS source example.
+
+Aiwnios-verified HolyC example (not original TempleOS):
+I64 v2_sum_array_10(I64 a, I64 b, I64 c) { return a + b + c; }
+Example call: v2_sum_array_10(11, 27, 21); expected integer result: 59. Checked with local Aiwnios: family sum_array, sample 10; this is not an original TempleOS source example.
+
+Aiwnios-verified HolyC example (not original TempleOS):
+I64 v2_count_below_limit_01(I64 limit, I64 bound) { I64 count = 0, i; for (i = 0; i < limit; i++) if (i < bound) count++; return count; }
+Example call: v2_count_below_limit_01(12, 10); expected integer result: 10. Checked with local Aiwnios: family count_below_limit, sample 1; this is not an original TempleOS source example.
+
+Aiwnios-verified HolyC example (not original TempleOS):
+I64 v2_count_below_limit_02(I64 limit, I64 bound) { I64 count = 0, i; for (i = 0; i < limit; i++) if (i < bound) count++; return count; }
+Example call: v2_count_below_limit_02(13, 11); expected integer result: 11. Checked with local Aiwnios: family count_below_limit, sample 2; this is not an original TempleOS source example.
+
+Aiwnios-verified HolyC example (not original TempleOS):
+I64 v2_count_below_limit_03(I64 limit, I64 bound) { I64 count = 0, i; for (i = 0; i < limit; i++) if (i < bound) count++; return count; }
+Example call: v2_count_below_limit_03(14, 12); expected integer result: 12. Checked with local Aiwnios: family count_below_limit, sample 3; this is not an original TempleOS source example.
+
+Aiwnios-verified HolyC example (not original TempleOS):
+I64 v2_count_below_limit_04(I64 limit, I64 bound) { I64 count = 0, i; for (i = 0; i < limit; i++) if (i < bound) count++; return count; }
+Example call: v2_count_below_limit_04(15, 13); expected integer result: 13. Checked with local Aiwnios: family count_below_limit, sample 4; this is not an original TempleOS source example.
+
+Aiwnios-verified HolyC example (not original TempleOS):
+I64 v2_count_below_limit_05(I64 limit, I64 bound) { I64 count = 0, i; for (i = 0; i < limit; i++) if (i < bound) count++; return count; }
+Example call: v2_count_below_limit_05(16, 14); expected integer result: 14. Checked with local Aiwnios: family count_below_limit, sample 5; this is not an original TempleOS source example.
+
+Aiwnios-verified HolyC example (not original TempleOS):
+I64 v2_count_below_limit_06(I64 limit, I64 bound) { I64 count = 0, i; for (i = 0; i < limit; i++) if (i < bound) count++; return count; }
+Example call: v2_count_below_limit_06(17, 15); expected integer result: 15. Checked with local Aiwnios: family count_below_limit, sample 6; this is not an original TempleOS source example.
+
+Aiwnios-verified HolyC example (not original TempleOS):
+I64 v2_count_below_limit_07(I64 limit, I64 bound) { I64 count = 0, i; for (i = 0; i < limit; i++) if (i < bound) count++; return count; }
+Example call: v2_count_below_limit_07(18, 16); expected integer result: 16. Checked with local Aiwnios: family count_below_limit, sample 7; this is not an original TempleOS source example.
+
+Aiwnios-verified HolyC example (not original TempleOS):
+I64 v2_count_below_limit_08(I64 limit, I64 bound) { I64 count = 0, i; for (i = 0; i < limit; i++) if (i < bound) count++; return count; }
+Example call: v2_count_below_limit_08(19, 17); expected integer result: 17. Checked with local Aiwnios: family count_below_limit, sample 8; this is not an original TempleOS source example.
+
+Aiwnios-verified HolyC example (not original TempleOS):
+I64 v2_count_below_limit_09(I64 limit, I64 bound) { I64 count = 0, i; for (i = 0; i < limit; i++) if (i < bound) count++; return count; }
+Example call: v2_count_below_limit_09(20, 18); expected integer result: 18. Checked with local Aiwnios: family count_below_limit, sample 9; this is not an original TempleOS source example.
+
+Aiwnios-verified HolyC example (not original TempleOS):
+I64 v2_count_below_limit_10(I64 limit, I64 bound) { I64 count = 0, i; for (i = 0; i < limit; i++) if (i < bound) count++; return count; }
+Example call: v2_count_below_limit_10(21, 19); expected integer result: 19. Checked with local Aiwnios: family count_below_limit, sample 10; this is not an original TempleOS source example.
+
+Aiwnios-verified HolyC example (not original TempleOS):
+I64 v2_min_max_span_01(I64 a, I64 b, I64 c) { I64 low = a, high = a; if (b < low) low = b; if (c < low) low = c; if (b > high) high = b; if (c > high) high = c; return high - low; }
+Example call: v2_min_max_span_01(2, 23, 10); expected integer result: 21. Checked with local Aiwnios: family min_max_span, sample 1; this is not an original TempleOS source example.
+
+Aiwnios-verified HolyC example (not original TempleOS):
+I64 v2_min_max_span_02(I64 a, I64 b, I64 c) { I64 low = a, high = a; if (b < low) low = b; if (c < low) low = c; if (b > high) high = b; if (c > high) high = c; return high - low; }
+Example call: v2_min_max_span_02(3, 24, 13); expected integer result: 21. Checked with local Aiwnios: family min_max_span, sample 2; this is not an original TempleOS source example.
+
+Aiwnios-verified HolyC example (not original TempleOS):
+I64 v2_min_max_span_03(I64 a, I64 b, I64 c) { I64 low = a, high = a; if (b < low) low = b; if (c < low) low = c; if (b > high) high = b; if (c > high) high = c; return high - low; }
+Example call: v2_min_max_span_03(4, 25, 16); expected integer result: 21. Checked with local Aiwnios: family min_max_span, sample 3; this is not an original TempleOS source example.
+
+Aiwnios-verified HolyC example (not original TempleOS):
+I64 v2_min_max_span_04(I64 a, I64 b, I64 c) { I64 low = a, high = a; if (b < low) low = b; if (c < low) low = c; if (b > high) high = b; if (c > high) high = c; return high - low; }
+Example call: v2_min_max_span_04(5, 26, 19); expected integer result: 21. Checked with local Aiwnios: family min_max_span, sample 4; this is not an original TempleOS source example.
+
+Aiwnios-verified HolyC example (not original TempleOS):
+I64 v2_min_max_span_05(I64 a, I64 b, I64 c) { I64 low = a, high = a; if (b < low) low = b; if (c < low) low = c; if (b > high) high = b; if (c > high) high = c; return high - low; }
+Example call: v2_min_max_span_05(6, 27, 22); expected integer result: 21. Checked with local Aiwnios: family min_max_span, sample 5; this is not an original TempleOS source example.
+
+Aiwnios-verified HolyC example (not original TempleOS):
+I64 v2_min_max_span_06(I64 a, I64 b, I64 c) { I64 low = a, high = a; if (b < low) low = b; if (c < low) low = c; if (b > high) high = b; if (c > high) high = c; return high - low; }
+Example call: v2_min_max_span_06(7, 28, 25); expected integer result: 21. Checked with local Aiwnios: family min_max_span, sample 6; this is not an original TempleOS source example.
+
+Aiwnios-verified HolyC example (not original TempleOS):
+I64 v2_min_max_span_07(I64 a, I64 b, I64 c) { I64 low = a, high = a; if (b < low) low = b; if (c < low) low = c; if (b > high) high = b; if (c > high) high = c; return high - low; }
+Example call: v2_min_max_span_07(8, 29, 28); expected integer result: 21. Checked with local Aiwnios: family min_max_span, sample 7; this is not an original TempleOS source example.
+
+Aiwnios-verified HolyC example (not original TempleOS):
+I64 v2_min_max_span_08(I64 a, I64 b, I64 c) { I64 low = a, high = a; if (b < low) low = b; if (c < low) low = c; if (b > high) high = b; if (c > high) high = c; return high - low; }
+Example call: v2_min_max_span_08(9, 30, 31); expected integer result: 22. Checked with local Aiwnios: family min_max_span, sample 8; this is not an original TempleOS source example.
+
+Aiwnios-verified HolyC example (not original TempleOS):
+I64 v2_min_max_span_09(I64 a, I64 b, I64 c) { I64 low = a, high = a; if (b < low) low = b; if (c < low) low = c; if (b > high) high = b; if (c > high) high = c; return high - low; }
+Example call: v2_min_max_span_09(10, 31, 34); expected integer result: 24. Checked with local Aiwnios: family min_max_span, sample 9; this is not an original TempleOS source example.
+
+Aiwnios-verified HolyC example (not original TempleOS):
+I64 v2_min_max_span_10(I64 a, I64 b, I64 c) { I64 low = a, high = a; if (b < low) low = b; if (c < low) low = c; if (b > high) high = b; if (c > high) high = c; return high - low; }
+Example call: v2_min_max_span_10(11, 32, 37); expected integer result: 26. Checked with local Aiwnios: family min_max_span, sample 10; this is not an original TempleOS source example.
+
+Aiwnios-verified HolyC example (not original TempleOS):
+I64 v2_checked_accumulate_01(I64 initial, I64 add, I64 cap) { I64 total = initial, i; for (i = 0; i < 100 && total < cap; i++) total += add; if (total > cap) total = cap; return total; }
+Example call: v2_checked_accumulate_01(2, 5, 17); expected integer result: 17. Checked with local Aiwnios: family checked_accumulate, sample 1; this is not an original TempleOS source example.
+
+Aiwnios-verified HolyC example (not original TempleOS):
+I64 v2_checked_accumulate_02(I64 initial, I64 add, I64 cap) { I64 total = initial, i; for (i = 0; i < 100 && total < cap; i++) total += add; if (total > cap) total = cap; return total; }
+Example call: v2_checked_accumulate_02(3, 5, 23); expected integer result: 23. Checked with local Aiwnios: family checked_accumulate, sample 2; this is not an original TempleOS source example.
+
+Aiwnios-verified HolyC example (not original TempleOS):
+I64 v2_checked_accumulate_03(I64 initial, I64 add, I64 cap) { I64 total = initial, i; for (i = 0; i < 100 && total < cap; i++) total += add; if (total > cap) total = cap; return total; }
+Example call: v2_checked_accumulate_03(4, 5, 29); expected integer result: 29. Checked with local Aiwnios: family checked_accumulate, sample 3; this is not an original TempleOS source example.
+
+Aiwnios-verified HolyC example (not original TempleOS):
+I64 v2_checked_accumulate_04(I64 initial, I64 add, I64 cap) { I64 total = initial, i; for (i = 0; i < 100 && total < cap; i++) total += add; if (total > cap) total = cap; return total; }
+Example call: v2_checked_accumulate_04(5, 5, 35); expected integer result: 35. Checked with local Aiwnios: family checked_accumulate, sample 4; this is not an original TempleOS source example.
+
+Aiwnios-verified HolyC example (not original TempleOS):
+I64 v2_checked_accumulate_05(I64 initial, I64 add, I64 cap) { I64 total = initial, i; for (i = 0; i < 100 && total < cap; i++) total += add; if (total > cap) total = cap; return total; }
+Example call: v2_checked_accumulate_05(6, 5, 41); expected integer result: 41. Checked with local Aiwnios: family checked_accumulate, sample 5; this is not an original TempleOS source example.
+
+Aiwnios-verified HolyC example (not original TempleOS):
+I64 v2_checked_accumulate_06(I64 initial, I64 add, I64 cap) { I64 total = initial, i; for (i = 0; i < 100 && total < cap; i++) total += add; if (total > cap) total = cap; return total; }
+Example call: v2_checked_accumulate_06(7, 5, 47); expected integer result: 47. Checked with local Aiwnios: family checked_accumulate, sample 6; this is not an original TempleOS source example.
+
+Aiwnios-verified HolyC example (not original TempleOS):
+I64 v2_checked_accumulate_07(I64 initial, I64 add, I64 cap) { I64 total = initial, i; for (i = 0; i < 100 && total < cap; i++) total += add; if (total > cap) total = cap; return total; }
+Example call: v2_checked_accumulate_07(8, 5, 53); expected integer result: 53. Checked with local Aiwnios: family checked_accumulate, sample 7; this is not an original TempleOS source example.
+
+Aiwnios-verified HolyC example (not original TempleOS):
+I64 v2_checked_accumulate_08(I64 initial, I64 add, I64 cap) { I64 total = initial, i; for (i = 0; i < 100 && total < cap; i++) total += add; if (total > cap) total = cap; return total; }
+Example call: v2_checked_accumulate_08(9, 5, 59); expected integer result: 59. Checked with local Aiwnios: family checked_accumulate, sample 8; this is not an original TempleOS source example.
+
+Aiwnios-verified HolyC example (not original TempleOS):
+I64 v2_checked_accumulate_09(I64 initial, I64 add, I64 cap) { I64 total = initial, i; for (i = 0; i < 100 && total < cap; i++) total += add; if (total > cap) total = cap; return total; }
+Example call: v2_checked_accumulate_09(10, 5, 65); expected integer result: 65. Checked with local Aiwnios: family checked_accumulate, sample 9; this is not an original TempleOS source example.
+
+Aiwnios-verified HolyC example (not original TempleOS):
+I64 v2_checked_accumulate_10(I64 initial, I64 add, I64 cap) { I64 total = initial, i; for (i = 0; i < 100 && total < cap; i++) total += add; if (total > cap) total = cap; return total; }
+Example call: v2_checked_accumulate_10(11, 5, 71); expected integer result: 71. Checked with local Aiwnios: family checked_accumulate, sample 10; this is not an original TempleOS source example.

@@ -1,0 +1,79 @@
+Problem: A cart moves at 2 units per hour for 1 hours; find the distance. Work: distance = 2 * 1 = 2 units. Answer: 2. Check family constant_rate by substituting 2 into the stated relation.
+
+Problem: A cart moves at 3 units per hour for 2 hours; find the distance. Work: distance = 3 * 2 = 6 units. Answer: 6. Check family constant_rate by substituting 6 into the stated relation.
+
+Problem: A cart moves at 4 units per hour for 3 hours; find the distance. Work: distance = 4 * 3 = 12 units. Answer: 12. Check family constant_rate by substituting 12 into the stated relation.
+
+Problem: A cart moves at 5 units per hour for 4 hours; find the distance. Work: distance = 5 * 4 = 20 units. Answer: 20. Check family constant_rate by substituting 20 into the stated relation.
+
+Problem: A cart moves at 6 units per hour for 5 hours; find the distance. Work: distance = 6 * 5 = 30 units. Answer: 30. Check family constant_rate by substituting 30 into the stated relation.
+
+Problem: A cart moves at 7 units per hour for 6 hours; find the distance. Work: distance = 7 * 6 = 42 units. Answer: 42. Check family constant_rate by substituting 42 into the stated relation.
+
+Problem: A cart moves at 8 units per hour for 7 hours; find the distance. Work: distance = 8 * 7 = 56 units. Answer: 56. Check family constant_rate by substituting 56 into the stated relation.
+
+Problem: A cart moves at 9 units per hour for 8 hours; find the distance. Work: distance = 9 * 8 = 72 units. Answer: 72. Check family constant_rate by substituting 72 into the stated relation.
+
+Problem: A cart moves at 10 units per hour for 9 hours; find the distance. Work: distance = 10 * 9 = 90 units. Answer: 90. Check family constant_rate by substituting 90 into the stated relation.
+
+Problem: A cart moves at 11 units per hour for 10 hours; find the distance. Work: distance = 11 * 10 = 110 units. Answer: 110. Check family constant_rate by substituting 110 into the stated relation.
+
+Problem: Find the area of a triangle with base 4 and height 6. Work: area = 4 * 6 / 2 = 12 square units. Answer: 12. Check family triangle_area by substituting 12 into the stated relation.
+
+Problem: Find the area of a triangle with base 6 and height 7. Work: area = 6 * 7 / 2 = 21 square units. Answer: 21. Check family triangle_area by substituting 21 into the stated relation.
+
+Problem: Find the area of a triangle with base 8 and height 8. Work: area = 8 * 8 / 2 = 32 square units. Answer: 32. Check family triangle_area by substituting 32 into the stated relation.
+
+Problem: Find the area of a triangle with base 10 and height 9. Work: area = 10 * 9 / 2 = 45 square units. Answer: 45. Check family triangle_area by substituting 45 into the stated relation.
+
+Problem: Find the area of a triangle with base 12 and height 10. Work: area = 12 * 10 / 2 = 60 square units. Answer: 60. Check family triangle_area by substituting 60 into the stated relation.
+
+Problem: Find the area of a triangle with base 14 and height 11. Work: area = 14 * 11 / 2 = 77 square units. Answer: 77. Check family triangle_area by substituting 77 into the stated relation.
+
+Problem: Find the area of a triangle with base 16 and height 12. Work: area = 16 * 12 / 2 = 96 square units. Answer: 96. Check family triangle_area by substituting 96 into the stated relation.
+
+Problem: Find the area of a triangle with base 18 and height 13. Work: area = 18 * 13 / 2 = 117 square units. Answer: 117. Check family triangle_area by substituting 117 into the stated relation.
+
+Problem: Find the area of a triangle with base 20 and height 14. Work: area = 20 * 14 / 2 = 140 square units. Answer: 140. Check family triangle_area by substituting 140 into the stated relation.
+
+Problem: Find the area of a triangle with base 22 and height 15. Work: area = 22 * 15 / 2 = 165 square units. Answer: 165. Check family triangle_area by substituting 165 into the stated relation.
+
+Problem: Find the perimeter of a square with side length 16. Work: perimeter = 4 * 16 = 64 units. Answer: 64. Check family square_perimeter by substituting 64 into the stated relation.
+
+Problem: Find the perimeter of a square with side length 17. Work: perimeter = 4 * 17 = 68 units. Answer: 68. Check family square_perimeter by substituting 68 into the stated relation.
+
+Problem: Find the perimeter of a square with side length 18. Work: perimeter = 4 * 18 = 72 units. Answer: 72. Check family square_perimeter by substituting 72 into the stated relation.
+
+Problem: Find the perimeter of a square with side length 19. Work: perimeter = 4 * 19 = 76 units. Answer: 76. Check family square_perimeter by substituting 76 into the stated relation.
+
+Problem: Find the perimeter of a square with side length 20. Work: perimeter = 4 * 20 = 80 units. Answer: 80. Check family square_perimeter by substituting 80 into the stated relation.
+
+Problem: Find the perimeter of a square with side length 21. Work: perimeter = 4 * 21 = 84 units. Answer: 84. Check family square_perimeter by substituting 84 into the stated relation.
+
+Problem: Find the perimeter of a square with side length 22. Work: perimeter = 4 * 22 = 88 units. Answer: 88. Check family square_perimeter by substituting 88 into the stated relation.
+
+Problem: Find the perimeter of a square with side length 23. Work: perimeter = 4 * 23 = 92 units. Answer: 92. Check family square_perimeter by substituting 92 into the stated relation.
+
+Problem: Find the perimeter of a square with side length 24. Work: perimeter = 4 * 24 = 96 units. Answer: 96. Check family square_perimeter by substituting 96 into the stated relation.
+
+Problem: Find the perimeter of a square with side length 25. Work: perimeter = 4 * 25 = 100 units. Answer: 100. Check family square_perimeter by substituting 100 into the stated relation.
+
+Problem: Find the nonnegative integer square root of 25. Work: 5 * 5 = 25, so the nonnegative square root is 5. Answer: 5. Check family integer_square_root by substituting 5 into the stated relation.
+
+Problem: Find the nonnegative integer square root of 36. Work: 6 * 6 = 36, so the nonnegative square root is 6. Answer: 6. Check family integer_square_root by substituting 6 into the stated relation.
+
+Problem: Find the nonnegative integer square root of 49. Work: 7 * 7 = 49, so the nonnegative square root is 7. Answer: 7. Check family integer_square_root by substituting 7 into the stated relation.
+
+Problem: Find the nonnegative integer square root of 64. Work: 8 * 8 = 64, so the nonnegative square root is 8. Answer: 8. Check family integer_square_root by substituting 8 into the stated relation.
+
+Problem: Find the nonnegative integer square root of 81. Work: 9 * 9 = 81, so the nonnegative square root is 9. Answer: 9. Check family integer_square_root by substituting 9 into the stated relation.
+
+Problem: Find the nonnegative integer square root of 100. Work: 10 * 10 = 100, so the nonnegative square root is 10. Answer: 10. Check family integer_square_root by substituting 10 into the stated relation.
+
+Problem: Find the nonnegative integer square root of 121. Work: 11 * 11 = 121, so the nonnegative square root is 11. Answer: 11. Check family integer_square_root by substituting 11 into the stated relation.
+
+Problem: Find the nonnegative integer square root of 144. Work: 12 * 12 = 144, so the nonnegative square root is 12. Answer: 12. Check family integer_square_root by substituting 12 into the stated relation.
+
+Problem: Find the nonnegative integer square root of 169. Work: 13 * 13 = 169, so the nonnegative square root is 13. Answer: 13. Check family integer_square_root by substituting 13 into the stated relation.
+
+Problem: Find the nonnegative integer square root of 196. Work: 14 * 14 = 196, so the nonnegative square root is 14. Answer: 14. Check family integer_square_root by substituting 14 into the stated relation.

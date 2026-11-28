@@ -1,0 +1,79 @@
+Water report 1: The reading beside Harbor Desk is attached to a time and a named instrument. Mara will inspect the lamp before the noon bell; the next reader will repeat the method. The report keeps a blank field when the instrument cannot provide a reliable value.
+
+Water report 2: The reading beside Pine Workshop is attached to a time and a named instrument. Ivo will count the crate after the rain passed; the next reader will repeat the method. The report keeps a blank field when the instrument cannot provide a reliable value.
+
+Water report 3: The reading beside East Archive is attached to a time and a named instrument. Nell will label the ledger while the room was empty; the next reader will repeat the method. The report keeps a blank field when the instrument cannot provide a reliable value.
+
+Water report 4: The reading beside Rill Station is attached to a time and a named instrument. Oren will weigh the valve during the first shift; the next reader will repeat the method. The report keeps a blank field when the instrument cannot provide a reliable value.
+
+Water report 5: The reading beside Map Room is attached to a time and a named instrument. Tavi will test the compass before the door was locked; the next reader will repeat the method. The report keeps a blank field when the instrument cannot provide a reliable value.
+
+Water report 6: The reading beside Field Annex is attached to a time and a named instrument. Lena will sort the cart when the path cleared; the next reader will repeat the method. The report keeps a blank field when the instrument cannot provide a reliable value.
+
+Water report 7: The reading beside Clock House is attached to a time and a named instrument. Cato will dry the signal flag after the reading settled; the next reader will repeat the method. The report keeps a blank field when the instrument cannot provide a reliable value.
+
+Water report 8: The reading beside North Garden is attached to a time and a named instrument. Rin will measure the seed tray at the end of the route; the next reader will repeat the method. The report keeps a blank field when the instrument cannot provide a reliable value.
+
+Water report 9: The reading beside Canal Office is attached to a time and a named instrument. Jules will pack the water jar before the next delivery; the next reader will repeat the method. The report keeps a blank field when the instrument cannot provide a reliable value.
+
+Water report 10: The reading beside Stone Library is attached to a time and a named instrument. Sela will return the tool case once the air cooled; the next reader will repeat the method. The report keeps a blank field when the instrument cannot provide a reliable value.
+
+Evening note 1: As the room at Harbor Desk quiets, Mara will inspect the lamp before the noon bell. The closing list records which lights are off, which doors are checked, and who has the key. An unfinished task remains visible for the morning crew.
+
+Evening note 2: As the room at Pine Workshop quiets, Ivo will count the crate after the rain passed. The closing list records which lights are off, which doors are checked, and who has the key. An unfinished task remains visible for the morning crew.
+
+Evening note 3: As the room at East Archive quiets, Nell will label the ledger while the room was empty. The closing list records which lights are off, which doors are checked, and who has the key. An unfinished task remains visible for the morning crew.
+
+Evening note 4: As the room at Rill Station quiets, Oren will weigh the valve during the first shift. The closing list records which lights are off, which doors are checked, and who has the key. An unfinished task remains visible for the morning crew.
+
+Evening note 5: As the room at Map Room quiets, Tavi will test the compass before the door was locked. The closing list records which lights are off, which doors are checked, and who has the key. An unfinished task remains visible for the morning crew.
+
+Evening note 6: As the room at Field Annex quiets, Lena will sort the cart when the path cleared. The closing list records which lights are off, which doors are checked, and who has the key. An unfinished task remains visible for the morning crew.
+
+Evening note 7: As the room at Clock House quiets, Cato will dry the signal flag after the reading settled. The closing list records which lights are off, which doors are checked, and who has the key. An unfinished task remains visible for the morning crew.
+
+Evening note 8: As the room at North Garden quiets, Rin will measure the seed tray at the end of the route. The closing list records which lights are off, which doors are checked, and who has the key. An unfinished task remains visible for the morning crew.
+
+Evening note 9: As the room at Canal Office quiets, Jules will pack the water jar before the next delivery. The closing list records which lights are off, which doors are checked, and who has the key. An unfinished task remains visible for the morning crew.
+
+Evening note 10: As the room at Stone Library quiets, Sela will return the tool case once the air cooled. The closing list records which lights are off, which doors are checked, and who has the key. An unfinished task remains visible for the morning crew.
+
+Delivery status 1: The carrier brought the lamp to Harbor Desk. Mara will inspect it before the noon bell, compare the parcel label with the request, and record any mismatch. The package remains sealed until the recipient confirms the destination and quantity.
+
+Delivery status 2: The carrier brought the crate to Pine Workshop. Ivo will count it after the rain passed, compare the parcel label with the request, and record any mismatch. The package remains sealed until the recipient confirms the destination and quantity.
+
+Delivery status 3: The carrier brought the ledger to East Archive. Nell will label it while the room was empty, compare the parcel label with the request, and record any mismatch. The package remains sealed until the recipient confirms the destination and quantity.
+
+Delivery status 4: The carrier brought the valve to Rill Station. Oren will weigh it during the first shift, compare the parcel label with the request, and record any mismatch. The package remains sealed until the recipient confirms the destination and quantity.
+
+Delivery status 5: The carrier brought the compass to Map Room. Tavi will test it before the door was locked, compare the parcel label with the request, and record any mismatch. The package remains sealed until the recipient confirms the destination and quantity.
+
+Delivery status 6: The carrier brought the cart to Field Annex. Lena will sort it when the path cleared, compare the parcel label with the request, and record any mismatch. The package remains sealed until the recipient confirms the destination and quantity.
+
+Delivery status 7: The carrier brought the signal flag to Clock House. Cato will dry it after the reading settled, compare the parcel label with the request, and record any mismatch. The package remains sealed until the recipient confirms the destination and quantity.
+
+Delivery status 8: The carrier brought the seed tray to North Garden. Rin will measure it at the end of the route, compare the parcel label with the request, and record any mismatch. The package remains sealed until the recipient confirms the destination and quantity.
+
+Delivery status 9: The carrier brought the water jar to Canal Office. Jules will pack it before the next delivery, compare the parcel label with the request, and record any mismatch. The package remains sealed until the recipient confirms the destination and quantity.
+
+Delivery status 10: The carrier brought the tool case to Stone Library. Sela will return it once the air cooled, compare the parcel label with the request, and record any mismatch. The package remains sealed until the recipient confirms the destination and quantity.
+
+Decision memo 1: The available notes support a small action at Harbor Desk: Mara will inspect the lamp before the noon bell. The decision is reversible and has a review date. The memo separates observed facts from assumptions so a later reader can reassess it.
+
+Decision memo 2: The available notes support a small action at Pine Workshop: Ivo will count the crate after the rain passed. The decision is reversible and has a review date. The memo separates observed facts from assumptions so a later reader can reassess it.
+
+Decision memo 3: The available notes support a small action at East Archive: Nell will label the ledger while the room was empty. The decision is reversible and has a review date. The memo separates observed facts from assumptions so a later reader can reassess it.
+
+Decision memo 4: The available notes support a small action at Rill Station: Oren will weigh the valve during the first shift. The decision is reversible and has a review date. The memo separates observed facts from assumptions so a later reader can reassess it.
+
+Decision memo 5: The available notes support a small action at Map Room: Tavi will test the compass before the door was locked. The decision is reversible and has a review date. The memo separates observed facts from assumptions so a later reader can reassess it.
+
+Decision memo 6: The available notes support a small action at Field Annex: Lena will sort the cart when the path cleared. The decision is reversible and has a review date. The memo separates observed facts from assumptions so a later reader can reassess it.
+
+Decision memo 7: The available notes support a small action at Clock House: Cato will dry the signal flag after the reading settled. The decision is reversible and has a review date. The memo separates observed facts from assumptions so a later reader can reassess it.
+
+Decision memo 8: The available notes support a small action at North Garden: Rin will measure the seed tray at the end of the route. The decision is reversible and has a review date. The memo separates observed facts from assumptions so a later reader can reassess it.
+
+Decision memo 9: The available notes support a small action at Canal Office: Jules will pack the water jar before the next delivery. The decision is reversible and has a review date. The memo separates observed facts from assumptions so a later reader can reassess it.
+
+Decision memo 10: The available notes support a small action at Stone Library: Sela will return the tool case once the air cooled. The decision is reversible and has a review date. The memo separates observed facts from assumptions so a later reader can reassess it.

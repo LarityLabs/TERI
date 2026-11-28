@@ -1,5 +1,5 @@
 # Tokenizer
 
-The historical model uses byte values 0 through 127 as token IDs. Bytes above 127 are replaced with the ASCII question mark before training. The vocabulary has 128 entries and does not provide a reversible encoding for arbitrary source bytes.
+TERI currently implements tokenizer code 1, an ASCII-128 byte tokenizer used by the historical baseline, the configuration-driven trainer, and the HolyC inference engine. Byte values 0 through 127 map to token IDs directly. Bytes above 127 are replaced with ASCII `?` (token ID 63) before training or inference, so this encoding is not reversible for arbitrary source bytes.
 
-No TERI tokenizer has been implemented. Comparisons between byte-level, subword, and HolyC-aware encodings remain planned. Any production tokenizer must have a native HolyC implementation and exact round-trip fixtures for its supported byte range.
+The implementation is deliberately small and has native HolyC support. It is not a learned or subword tokenizer, and it does not provide broad Unicode coverage. Any future tokenizer code must define its byte and Unicode behavior, ship equivalent Python and HolyC implementations, and include exact cross-runtime fixtures before it is used for a release model.

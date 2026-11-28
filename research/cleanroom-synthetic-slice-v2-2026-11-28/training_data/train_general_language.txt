@@ -1,0 +1,239 @@
+Field note 1: At Harbor Desk, Mara will inspect the lamp before the noon bell. The entry names the observer and leaves a space for a second reading. If the two readings differ, the team will record both values and inspect the instrument before choosing a result.
+
+Field note 2: At Pine Workshop, Ivo will count the crate after the rain passed. The entry names the observer and leaves a space for a second reading. If the two readings differ, the team will record both values and inspect the instrument before choosing a result.
+
+Field note 3: At East Archive, Nell will label the ledger while the room was empty. The entry names the observer and leaves a space for a second reading. If the two readings differ, the team will record both values and inspect the instrument before choosing a result.
+
+Field note 4: At Rill Station, Oren will weigh the valve during the first shift. The entry names the observer and leaves a space for a second reading. If the two readings differ, the team will record both values and inspect the instrument before choosing a result.
+
+Field note 5: At Map Room, Tavi will test the compass before the door was locked. The entry names the observer and leaves a space for a second reading. If the two readings differ, the team will record both values and inspect the instrument before choosing a result.
+
+Field note 6: At Field Annex, Lena will sort the cart when the path cleared. The entry names the observer and leaves a space for a second reading. If the two readings differ, the team will record both values and inspect the instrument before choosing a result.
+
+Field note 7: At Clock House, Cato will dry the signal flag after the reading settled. The entry names the observer and leaves a space for a second reading. If the two readings differ, the team will record both values and inspect the instrument before choosing a result.
+
+Field note 8: At North Garden, Rin will measure the seed tray at the end of the route. The entry names the observer and leaves a space for a second reading. If the two readings differ, the team will record both values and inspect the instrument before choosing a result.
+
+Field note 9: At Canal Office, Jules will pack the water jar before the next delivery. The entry names the observer and leaves a space for a second reading. If the two readings differ, the team will record both values and inspect the instrument before choosing a result.
+
+Field note 10: At Stone Library, Sela will return the tool case once the air cooled. The entry names the observer and leaves a space for a second reading. If the two readings differ, the team will record both values and inspect the instrument before choosing a result.
+
+Handoff 1: Mara leaves the lamp at Harbor Desk with a written condition report. The next worker should inspect it before the noon bell, compare the result with the last recorded state, and add a dated note before moving it. A missing label means the item stays in the marked holding area.
+
+Handoff 2: Ivo leaves the crate at Pine Workshop with a written condition report. The next worker should count it after the rain passed, compare the result with the last recorded state, and add a dated note before moving it. A missing label means the item stays in the marked holding area.
+
+Handoff 3: Nell leaves the ledger at East Archive with a written condition report. The next worker should label it while the room was empty, compare the result with the last recorded state, and add a dated note before moving it. A missing label means the item stays in the marked holding area.
+
+Handoff 4: Oren leaves the valve at Rill Station with a written condition report. The next worker should weigh it during the first shift, compare the result with the last recorded state, and add a dated note before moving it. A missing label means the item stays in the marked holding area.
+
+Handoff 5: Tavi leaves the compass at Map Room with a written condition report. The next worker should test it before the door was locked, compare the result with the last recorded state, and add a dated note before moving it. A missing label means the item stays in the marked holding area.
+
+Handoff 6: Lena leaves the cart at Field Annex with a written condition report. The next worker should sort it when the path cleared, compare the result with the last recorded state, and add a dated note before moving it. A missing label means the item stays in the marked holding area.
+
+Handoff 7: Cato leaves the signal flag at Clock House with a written condition report. The next worker should dry it after the reading settled, compare the result with the last recorded state, and add a dated note before moving it. A missing label means the item stays in the marked holding area.
+
+Handoff 8: Rin leaves the seed tray at North Garden with a written condition report. The next worker should measure it at the end of the route, compare the result with the last recorded state, and add a dated note before moving it. A missing label means the item stays in the marked holding area.
+
+Handoff 9: Jules leaves the water jar at Canal Office with a written condition report. The next worker should pack it before the next delivery, compare the result with the last recorded state, and add a dated note before moving it. A missing label means the item stays in the marked holding area.
+
+Handoff 10: Sela leaves the tool case at Stone Library with a written condition report. The next worker should return it once the air cooled, compare the result with the last recorded state, and add a dated note before moving it. A missing label means the item stays in the marked holding area.
+
+Route notice 1: The path beside Harbor Desk remains open, but the lamp must be moved before the next group arrives. Mara will inspect it before the noon bell and mark the destination on the route sheet. Travelers should follow the blue arrows and report any blocked crossing to the desk.
+
+Route notice 2: The path beside Pine Workshop remains open, but the crate must be moved before the next group arrives. Ivo will count it after the rain passed and mark the destination on the route sheet. Travelers should follow the blue arrows and report any blocked crossing to the desk.
+
+Route notice 3: The path beside East Archive remains open, but the ledger must be moved before the next group arrives. Nell will label it while the room was empty and mark the destination on the route sheet. Travelers should follow the blue arrows and report any blocked crossing to the desk.
+
+Route notice 4: The path beside Rill Station remains open, but the valve must be moved before the next group arrives. Oren will weigh it during the first shift and mark the destination on the route sheet. Travelers should follow the blue arrows and report any blocked crossing to the desk.
+
+Route notice 5: The path beside Map Room remains open, but the compass must be moved before the next group arrives. Tavi will test it before the door was locked and mark the destination on the route sheet. Travelers should follow the blue arrows and report any blocked crossing to the desk.
+
+Route notice 6: The path beside Field Annex remains open, but the cart must be moved before the next group arrives. Lena will sort it when the path cleared and mark the destination on the route sheet. Travelers should follow the blue arrows and report any blocked crossing to the desk.
+
+Route notice 7: The path beside Clock House remains open, but the signal flag must be moved before the next group arrives. Cato will dry it after the reading settled and mark the destination on the route sheet. Travelers should follow the blue arrows and report any blocked crossing to the desk.
+
+Route notice 8: The path beside North Garden remains open, but the seed tray must be moved before the next group arrives. Rin will measure it at the end of the route and mark the destination on the route sheet. Travelers should follow the blue arrows and report any blocked crossing to the desk.
+
+Route notice 9: The path beside Canal Office remains open, but the water jar must be moved before the next group arrives. Jules will pack it before the next delivery and mark the destination on the route sheet. Travelers should follow the blue arrows and report any blocked crossing to the desk.
+
+Route notice 10: The path beside Stone Library remains open, but the tool case must be moved before the next group arrives. Sela will return it once the air cooled and mark the destination on the route sheet. Travelers should follow the blue arrows and report any blocked crossing to the desk.
+
+Weather log 1: The team at Harbor Desk observed a change near the lamp. Mara will inspect it before the noon bell so the next report can distinguish a lasting change from a brief effect. The log records time, place, and method; it does not infer a cause from one observation.
+
+Weather log 2: The team at Pine Workshop observed a change near the crate. Ivo will count it after the rain passed so the next report can distinguish a lasting change from a brief effect. The log records time, place, and method; it does not infer a cause from one observation.
+
+Weather log 3: The team at East Archive observed a change near the ledger. Nell will label it while the room was empty so the next report can distinguish a lasting change from a brief effect. The log records time, place, and method; it does not infer a cause from one observation.
+
+Weather log 4: The team at Rill Station observed a change near the valve. Oren will weigh it during the first shift so the next report can distinguish a lasting change from a brief effect. The log records time, place, and method; it does not infer a cause from one observation.
+
+Weather log 5: The team at Map Room observed a change near the compass. Tavi will test it before the door was locked so the next report can distinguish a lasting change from a brief effect. The log records time, place, and method; it does not infer a cause from one observation.
+
+Weather log 6: The team at Field Annex observed a change near the cart. Lena will sort it when the path cleared so the next report can distinguish a lasting change from a brief effect. The log records time, place, and method; it does not infer a cause from one observation.
+
+Weather log 7: The team at Clock House observed a change near the signal flag. Cato will dry it after the reading settled so the next report can distinguish a lasting change from a brief effect. The log records time, place, and method; it does not infer a cause from one observation.
+
+Weather log 8: The team at North Garden observed a change near the seed tray. Rin will measure it at the end of the route so the next report can distinguish a lasting change from a brief effect. The log records time, place, and method; it does not infer a cause from one observation.
+
+Weather log 9: The team at Canal Office observed a change near the water jar. Jules will pack it before the next delivery so the next report can distinguish a lasting change from a brief effect. The log records time, place, and method; it does not infer a cause from one observation.
+
+Weather log 10: The team at Stone Library observed a change near the tool case. Sela will return it once the air cooled so the next report can distinguish a lasting change from a brief effect. The log records time, place, and method; it does not infer a cause from one observation.
+
+Repair summary 1: Mara found that the lamp at Harbor Desk needs a measured check. The repairer will inspect it before the noon bell, record the tool used, and repeat the check after the adjustment. The item returns to service only when the written result meets the posted limit.
+
+Repair summary 2: Ivo found that the crate at Pine Workshop needs a measured check. The repairer will count it after the rain passed, record the tool used, and repeat the check after the adjustment. The item returns to service only when the written result meets the posted limit.
+
+Repair summary 3: Nell found that the ledger at East Archive needs a measured check. The repairer will label it while the room was empty, record the tool used, and repeat the check after the adjustment. The item returns to service only when the written result meets the posted limit.
+
+Repair summary 4: Oren found that the valve at Rill Station needs a measured check. The repairer will weigh it during the first shift, record the tool used, and repeat the check after the adjustment. The item returns to service only when the written result meets the posted limit.
+
+Repair summary 5: Tavi found that the compass at Map Room needs a measured check. The repairer will test it before the door was locked, record the tool used, and repeat the check after the adjustment. The item returns to service only when the written result meets the posted limit.
+
+Repair summary 6: Lena found that the cart at Field Annex needs a measured check. The repairer will sort it when the path cleared, record the tool used, and repeat the check after the adjustment. The item returns to service only when the written result meets the posted limit.
+
+Repair summary 7: Cato found that the signal flag at Clock House needs a measured check. The repairer will dry it after the reading settled, record the tool used, and repeat the check after the adjustment. The item returns to service only when the written result meets the posted limit.
+
+Repair summary 8: Rin found that the seed tray at North Garden needs a measured check. The repairer will measure it at the end of the route, record the tool used, and repeat the check after the adjustment. The item returns to service only when the written result meets the posted limit.
+
+Repair summary 9: Jules found that the water jar at Canal Office needs a measured check. The repairer will pack it before the next delivery, record the tool used, and repeat the check after the adjustment. The item returns to service only when the written result meets the posted limit.
+
+Repair summary 10: Sela found that the tool case at Stone Library needs a measured check. The repairer will return it once the air cooled, record the tool used, and repeat the check after the adjustment. The item returns to service only when the written result meets the posted limit.
+
+Inventory entry 1: One lamp is assigned to Harbor Desk. Mara will inspect it before the noon bell, then update the shelf card with its location and condition. The archive keeps the previous card until the new entry is reviewed, which makes later corrections traceable.
+
+Inventory entry 2: One crate is assigned to Pine Workshop. Ivo will count it after the rain passed, then update the shelf card with its location and condition. The archive keeps the previous card until the new entry is reviewed, which makes later corrections traceable.
+
+Inventory entry 3: One ledger is assigned to East Archive. Nell will label it while the room was empty, then update the shelf card with its location and condition. The archive keeps the previous card until the new entry is reviewed, which makes later corrections traceable.
+
+Inventory entry 4: One valve is assigned to Rill Station. Oren will weigh it during the first shift, then update the shelf card with its location and condition. The archive keeps the previous card until the new entry is reviewed, which makes later corrections traceable.
+
+Inventory entry 5: One compass is assigned to Map Room. Tavi will test it before the door was locked, then update the shelf card with its location and condition. The archive keeps the previous card until the new entry is reviewed, which makes later corrections traceable.
+
+Inventory entry 6: One cart is assigned to Field Annex. Lena will sort it when the path cleared, then update the shelf card with its location and condition. The archive keeps the previous card until the new entry is reviewed, which makes later corrections traceable.
+
+Inventory entry 7: One signal flag is assigned to Clock House. Cato will dry it after the reading settled, then update the shelf card with its location and condition. The archive keeps the previous card until the new entry is reviewed, which makes later corrections traceable.
+
+Inventory entry 8: One seed tray is assigned to North Garden. Rin will measure it at the end of the route, then update the shelf card with its location and condition. The archive keeps the previous card until the new entry is reviewed, which makes later corrections traceable.
+
+Inventory entry 9: One water jar is assigned to Canal Office. Jules will pack it before the next delivery, then update the shelf card with its location and condition. The archive keeps the previous card until the new entry is reviewed, which makes later corrections traceable.
+
+Inventory entry 10: One tool case is assigned to Stone Library. Sela will return it once the air cooled, then update the shelf card with its location and condition. The archive keeps the previous card until the new entry is reviewed, which makes later corrections traceable.
+
+Meeting record 1: The group asked Mara to inspect the lamp at Harbor Desk before the noon bell. The decision has an owner and a review point. If a new measurement changes the plan, the owner will append a reason instead of replacing the earlier record.
+
+Meeting record 2: The group asked Ivo to count the crate at Pine Workshop after the rain passed. The decision has an owner and a review point. If a new measurement changes the plan, the owner will append a reason instead of replacing the earlier record.
+
+Meeting record 3: The group asked Nell to label the ledger at East Archive while the room was empty. The decision has an owner and a review point. If a new measurement changes the plan, the owner will append a reason instead of replacing the earlier record.
+
+Meeting record 4: The group asked Oren to weigh the valve at Rill Station during the first shift. The decision has an owner and a review point. If a new measurement changes the plan, the owner will append a reason instead of replacing the earlier record.
+
+Meeting record 5: The group asked Tavi to test the compass at Map Room before the door was locked. The decision has an owner and a review point. If a new measurement changes the plan, the owner will append a reason instead of replacing the earlier record.
+
+Meeting record 6: The group asked Lena to sort the cart at Field Annex when the path cleared. The decision has an owner and a review point. If a new measurement changes the plan, the owner will append a reason instead of replacing the earlier record.
+
+Meeting record 7: The group asked Cato to dry the signal flag at Clock House after the reading settled. The decision has an owner and a review point. If a new measurement changes the plan, the owner will append a reason instead of replacing the earlier record.
+
+Meeting record 8: The group asked Rin to measure the seed tray at North Garden at the end of the route. The decision has an owner and a review point. If a new measurement changes the plan, the owner will append a reason instead of replacing the earlier record.
+
+Meeting record 9: The group asked Jules to pack the water jar at Canal Office before the next delivery. The decision has an owner and a review point. If a new measurement changes the plan, the owner will append a reason instead of replacing the earlier record.
+
+Meeting record 10: The group asked Sela to return the tool case at Stone Library once the air cooled. The decision has an owner and a review point. If a new measurement changes the plan, the owner will append a reason instead of replacing the earlier record.
+
+Garden plan 1: The lamp near Harbor Desk is part of today's care list. Mara will inspect it before the noon bell and note any change in the soil or surrounding path. The gardener will compare the next visit with this entry before changing the watering schedule.
+
+Garden plan 2: The crate near Pine Workshop is part of today's care list. Ivo will count it after the rain passed and note any change in the soil or surrounding path. The gardener will compare the next visit with this entry before changing the watering schedule.
+
+Garden plan 3: The ledger near East Archive is part of today's care list. Nell will label it while the room was empty and note any change in the soil or surrounding path. The gardener will compare the next visit with this entry before changing the watering schedule.
+
+Garden plan 4: The valve near Rill Station is part of today's care list. Oren will weigh it during the first shift and note any change in the soil or surrounding path. The gardener will compare the next visit with this entry before changing the watering schedule.
+
+Garden plan 5: The compass near Map Room is part of today's care list. Tavi will test it before the door was locked and note any change in the soil or surrounding path. The gardener will compare the next visit with this entry before changing the watering schedule.
+
+Garden plan 6: The cart near Field Annex is part of today's care list. Lena will sort it when the path cleared and note any change in the soil or surrounding path. The gardener will compare the next visit with this entry before changing the watering schedule.
+
+Garden plan 7: The signal flag near Clock House is part of today's care list. Cato will dry it after the reading settled and note any change in the soil or surrounding path. The gardener will compare the next visit with this entry before changing the watering schedule.
+
+Garden plan 8: The seed tray near North Garden is part of today's care list. Rin will measure it at the end of the route and note any change in the soil or surrounding path. The gardener will compare the next visit with this entry before changing the watering schedule.
+
+Garden plan 9: The water jar near Canal Office is part of today's care list. Jules will pack it before the next delivery and note any change in the soil or surrounding path. The gardener will compare the next visit with this entry before changing the watering schedule.
+
+Garden plan 10: The tool case near Stone Library is part of today's care list. Sela will return it once the air cooled and note any change in the soil or surrounding path. The gardener will compare the next visit with this entry before changing the watering schedule.
+
+Exchange note 1: A visitor at Harbor Desk asked where the lamp should go. Mara will inspect it before the noon bell and give the visitor a clear destination. The exchange is complete when both people can point to the same place on the posted map.
+
+Exchange note 2: A visitor at Pine Workshop asked where the crate should go. Ivo will count it after the rain passed and give the visitor a clear destination. The exchange is complete when both people can point to the same place on the posted map.
+
+Exchange note 3: A visitor at East Archive asked where the ledger should go. Nell will label it while the room was empty and give the visitor a clear destination. The exchange is complete when both people can point to the same place on the posted map.
+
+Exchange note 4: A visitor at Rill Station asked where the valve should go. Oren will weigh it during the first shift and give the visitor a clear destination. The exchange is complete when both people can point to the same place on the posted map.
+
+Exchange note 5: A visitor at Map Room asked where the compass should go. Tavi will test it before the door was locked and give the visitor a clear destination. The exchange is complete when both people can point to the same place on the posted map.
+
+Exchange note 6: A visitor at Field Annex asked where the cart should go. Lena will sort it when the path cleared and give the visitor a clear destination. The exchange is complete when both people can point to the same place on the posted map.
+
+Exchange note 7: A visitor at Clock House asked where the signal flag should go. Cato will dry it after the reading settled and give the visitor a clear destination. The exchange is complete when both people can point to the same place on the posted map.
+
+Exchange note 8: A visitor at North Garden asked where the seed tray should go. Rin will measure it at the end of the route and give the visitor a clear destination. The exchange is complete when both people can point to the same place on the posted map.
+
+Exchange note 9: A visitor at Canal Office asked where the water jar should go. Jules will pack it before the next delivery and give the visitor a clear destination. The exchange is complete when both people can point to the same place on the posted map.
+
+Exchange note 10: A visitor at Stone Library asked where the tool case should go. Sela will return it once the air cooled and give the visitor a clear destination. The exchange is complete when both people can point to the same place on the posted map.
+
+Library request 1: The catalog entry for the lamp at Harbor Desk needs a current location. Mara will inspect it before the noon bell, check the shelf code, and add a return date. Readers can request a search if the item is not in the marked location.
+
+Library request 2: The catalog entry for the crate at Pine Workshop needs a current location. Ivo will count it after the rain passed, check the shelf code, and add a return date. Readers can request a search if the item is not in the marked location.
+
+Library request 3: The catalog entry for the ledger at East Archive needs a current location. Nell will label it while the room was empty, check the shelf code, and add a return date. Readers can request a search if the item is not in the marked location.
+
+Library request 4: The catalog entry for the valve at Rill Station needs a current location. Oren will weigh it during the first shift, check the shelf code, and add a return date. Readers can request a search if the item is not in the marked location.
+
+Library request 5: The catalog entry for the compass at Map Room needs a current location. Tavi will test it before the door was locked, check the shelf code, and add a return date. Readers can request a search if the item is not in the marked location.
+
+Library request 6: The catalog entry for the cart at Field Annex needs a current location. Lena will sort it when the path cleared, check the shelf code, and add a return date. Readers can request a search if the item is not in the marked location.
+
+Library request 7: The catalog entry for the signal flag at Clock House needs a current location. Cato will dry it after the reading settled, check the shelf code, and add a return date. Readers can request a search if the item is not in the marked location.
+
+Library request 8: The catalog entry for the seed tray at North Garden needs a current location. Rin will measure it at the end of the route, check the shelf code, and add a return date. Readers can request a search if the item is not in the marked location.
+
+Library request 9: The catalog entry for the water jar at Canal Office needs a current location. Jules will pack it before the next delivery, check the shelf code, and add a return date. Readers can request a search if the item is not in the marked location.
+
+Library request 10: The catalog entry for the tool case at Stone Library needs a current location. Sela will return it once the air cooled, check the shelf code, and add a return date. Readers can request a search if the item is not in the marked location.
+
+Safety brief 1: Before handling the lamp at Harbor Desk, Mara will inspect it before the noon bell. The worker checks that the aisle is clear and records any defect before use. A result outside the safe range is reported to the lead without delay.
+
+Safety brief 2: Before handling the crate at Pine Workshop, Ivo will count it after the rain passed. The worker checks that the aisle is clear and records any defect before use. A result outside the safe range is reported to the lead without delay.
+
+Safety brief 3: Before handling the ledger at East Archive, Nell will label it while the room was empty. The worker checks that the aisle is clear and records any defect before use. A result outside the safe range is reported to the lead without delay.
+
+Safety brief 4: Before handling the valve at Rill Station, Oren will weigh it during the first shift. The worker checks that the aisle is clear and records any defect before use. A result outside the safe range is reported to the lead without delay.
+
+Safety brief 5: Before handling the compass at Map Room, Tavi will test it before the door was locked. The worker checks that the aisle is clear and records any defect before use. A result outside the safe range is reported to the lead without delay.
+
+Safety brief 6: Before handling the cart at Field Annex, Lena will sort it when the path cleared. The worker checks that the aisle is clear and records any defect before use. A result outside the safe range is reported to the lead without delay.
+
+Safety brief 7: Before handling the signal flag at Clock House, Cato will dry it after the reading settled. The worker checks that the aisle is clear and records any defect before use. A result outside the safe range is reported to the lead without delay.
+
+Safety brief 8: Before handling the seed tray at North Garden, Rin will measure it at the end of the route. The worker checks that the aisle is clear and records any defect before use. A result outside the safe range is reported to the lead without delay.
+
+Safety brief 9: Before handling the water jar at Canal Office, Jules will pack it before the next delivery. The worker checks that the aisle is clear and records any defect before use. A result outside the safe range is reported to the lead without delay.
+
+Safety brief 10: Before handling the tool case at Stone Library, Sela will return it once the air cooled. The worker checks that the aisle is clear and records any defect before use. A result outside the safe range is reported to the lead without delay.
+
+Travel note 1: The route ends at Harbor Desk, where Mara will inspect the lamp before the noon bell. The traveler keeps the map dry and records the final location before leaving. A changed route is noted with a reason so another person can repeat it.
+
+Travel note 2: The route ends at Pine Workshop, where Ivo will count the crate after the rain passed. The traveler keeps the map dry and records the final location before leaving. A changed route is noted with a reason so another person can repeat it.
+
+Travel note 3: The route ends at East Archive, where Nell will label the ledger while the room was empty. The traveler keeps the map dry and records the final location before leaving. A changed route is noted with a reason so another person can repeat it.
+
+Travel note 4: The route ends at Rill Station, where Oren will weigh the valve during the first shift. The traveler keeps the map dry and records the final location before leaving. A changed route is noted with a reason so another person can repeat it.
+
+Travel note 5: The route ends at Map Room, where Tavi will test the compass before the door was locked. The traveler keeps the map dry and records the final location before leaving. A changed route is noted with a reason so another person can repeat it.
+
+Travel note 6: The route ends at Field Annex, where Lena will sort the cart when the path cleared. The traveler keeps the map dry and records the final location before leaving. A changed route is noted with a reason so another person can repeat it.
+
+Travel note 7: The route ends at Clock House, where Cato will dry the signal flag after the reading settled. The traveler keeps the map dry and records the final location before leaving. A changed route is noted with a reason so another person can repeat it.
+
+Travel note 8: The route ends at North Garden, where Rin will measure the seed tray at the end of the route. The traveler keeps the map dry and records the final location before leaving. A changed route is noted with a reason so another person can repeat it.
+
+Travel note 9: The route ends at Canal Office, where Jules will pack the water jar before the next delivery. The traveler keeps the map dry and records the final location before leaving. A changed route is noted with a reason so another person can repeat it.
+
+Travel note 10: The route ends at Stone Library, where Sela will return the tool case once the air cooled. The traveler keeps the map dry and records the final location before leaving. A changed route is noted with a reason so another person can repeat it.

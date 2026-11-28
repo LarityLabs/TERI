@@ -1,0 +1,409 @@
+Python task: Run this csv row parse example for variant 1; inspect the result and retain the input data in named variables.
+Python code:
+import csv
+from io import StringIO
+row = next(csv.reader(StringIO('part-12-0,2,16')))
+print(row[0], int(row[1]) * int(row[2]))
+Expected standard output: part-12-0 32
+Record family csv_row_parse, sample 1: all inputs are declared in this example.
+
+Python task: Run this csv row parse example for variant 2; inspect the result and retain the input data in named variables.
+Python code:
+import csv
+from io import StringIO
+row = next(csv.reader(StringIO('part-12-1,3,16')))
+print(row[0], int(row[1]) * int(row[2]))
+Expected standard output: part-12-1 48
+Record family csv_row_parse, sample 2: all inputs are declared in this example.
+
+Python task: Run this csv row parse example for variant 3; inspect the result and retain the input data in named variables.
+Python code:
+import csv
+from io import StringIO
+row = next(csv.reader(StringIO('part-12-2,4,16')))
+print(row[0], int(row[1]) * int(row[2]))
+Expected standard output: part-12-2 64
+Record family csv_row_parse, sample 3: all inputs are declared in this example.
+
+Python task: Run this csv row parse example for variant 4; inspect the result and retain the input data in named variables.
+Python code:
+import csv
+from io import StringIO
+row = next(csv.reader(StringIO('part-12-3,5,16')))
+print(row[0], int(row[1]) * int(row[2]))
+Expected standard output: part-12-3 80
+Record family csv_row_parse, sample 4: all inputs are declared in this example.
+
+Python task: Run this csv row parse example for variant 5; inspect the result and retain the input data in named variables.
+Python code:
+import csv
+from io import StringIO
+row = next(csv.reader(StringIO('part-12-4,6,16')))
+print(row[0], int(row[1]) * int(row[2]))
+Expected standard output: part-12-4 96
+Record family csv_row_parse, sample 5: all inputs are declared in this example.
+
+Python task: Run this csv row parse example for variant 6; inspect the result and retain the input data in named variables.
+Python code:
+import csv
+from io import StringIO
+row = next(csv.reader(StringIO('part-12-5,7,16')))
+print(row[0], int(row[1]) * int(row[2]))
+Expected standard output: part-12-5 112
+Record family csv_row_parse, sample 6: all inputs are declared in this example.
+
+Python task: Run this csv row parse example for variant 7; inspect the result and retain the input data in named variables.
+Python code:
+import csv
+from io import StringIO
+row = next(csv.reader(StringIO('part-12-6,8,16')))
+print(row[0], int(row[1]) * int(row[2]))
+Expected standard output: part-12-6 128
+Record family csv_row_parse, sample 7: all inputs are declared in this example.
+
+Python task: Run this csv row parse example for variant 8; inspect the result and retain the input data in named variables.
+Python code:
+import csv
+from io import StringIO
+row = next(csv.reader(StringIO('part-12-7,9,16')))
+print(row[0], int(row[1]) * int(row[2]))
+Expected standard output: part-12-7 144
+Record family csv_row_parse, sample 8: all inputs are declared in this example.
+
+Python task: Run this csv row parse example for variant 9; inspect the result and retain the input data in named variables.
+Python code:
+import csv
+from io import StringIO
+row = next(csv.reader(StringIO('part-12-8,10,16')))
+print(row[0], int(row[1]) * int(row[2]))
+Expected standard output: part-12-8 160
+Record family csv_row_parse, sample 9: all inputs are declared in this example.
+
+Python task: Run this csv row parse example for variant 10; inspect the result and retain the input data in named variables.
+Python code:
+import csv
+from io import StringIO
+row = next(csv.reader(StringIO('part-12-9,11,16')))
+print(row[0], int(row[1]) * int(row[2]))
+Expected standard output: part-12-9 176
+Record family csv_row_parse, sample 10: all inputs are declared in this example.
+
+Python task: Run this stack push pop example for variant 1; inspect the result and retain the input data in named variables.
+Python code:
+stack = [2, 15, 29]
+stack.append(7)
+removed = stack.pop()
+print(removed, stack[-1])
+Expected standard output: 7 29
+Record family stack_push_pop, sample 1: all inputs are declared in this example.
+
+Python task: Run this stack push pop example for variant 2; inspect the result and retain the input data in named variables.
+Python code:
+stack = [3, 16, 30]
+stack.append(8)
+removed = stack.pop()
+print(removed, stack[-1])
+Expected standard output: 8 30
+Record family stack_push_pop, sample 2: all inputs are declared in this example.
+
+Python task: Run this stack push pop example for variant 3; inspect the result and retain the input data in named variables.
+Python code:
+stack = [4, 17, 31]
+stack.append(9)
+removed = stack.pop()
+print(removed, stack[-1])
+Expected standard output: 9 31
+Record family stack_push_pop, sample 3: all inputs are declared in this example.
+
+Python task: Run this stack push pop example for variant 4; inspect the result and retain the input data in named variables.
+Python code:
+stack = [5, 18, 32]
+stack.append(10)
+removed = stack.pop()
+print(removed, stack[-1])
+Expected standard output: 10 32
+Record family stack_push_pop, sample 4: all inputs are declared in this example.
+
+Python task: Run this stack push pop example for variant 5; inspect the result and retain the input data in named variables.
+Python code:
+stack = [6, 19, 33]
+stack.append(11)
+removed = stack.pop()
+print(removed, stack[-1])
+Expected standard output: 11 33
+Record family stack_push_pop, sample 5: all inputs are declared in this example.
+
+Python task: Run this stack push pop example for variant 6; inspect the result and retain the input data in named variables.
+Python code:
+stack = [7, 20, 34]
+stack.append(12)
+removed = stack.pop()
+print(removed, stack[-1])
+Expected standard output: 12 34
+Record family stack_push_pop, sample 6: all inputs are declared in this example.
+
+Python task: Run this stack push pop example for variant 7; inspect the result and retain the input data in named variables.
+Python code:
+stack = [8, 21, 35]
+stack.append(13)
+removed = stack.pop()
+print(removed, stack[-1])
+Expected standard output: 13 35
+Record family stack_push_pop, sample 7: all inputs are declared in this example.
+
+Python task: Run this stack push pop example for variant 8; inspect the result and retain the input data in named variables.
+Python code:
+stack = [9, 22, 36]
+stack.append(14)
+removed = stack.pop()
+print(removed, stack[-1])
+Expected standard output: 14 36
+Record family stack_push_pop, sample 8: all inputs are declared in this example.
+
+Python task: Run this stack push pop example for variant 9; inspect the result and retain the input data in named variables.
+Python code:
+stack = [10, 23, 37]
+stack.append(15)
+removed = stack.pop()
+print(removed, stack[-1])
+Expected standard output: 15 37
+Record family stack_push_pop, sample 9: all inputs are declared in this example.
+
+Python task: Run this stack push pop example for variant 10; inspect the result and retain the input data in named variables.
+Python code:
+stack = [11, 24, 38]
+stack.append(16)
+removed = stack.pop()
+print(removed, stack[-1])
+Expected standard output: 16 38
+Record family stack_push_pop, sample 10: all inputs are declared in this example.
+
+Python task: Run this prime test example for variant 1; inspect the result and retain the input data in named variables.
+Python code:
+value = 57
+prime = value > 1 and all(value % divisor for divisor in range(2, int(value ** 0.5) + 1))
+print(prime)
+Expected standard output: False
+Record family prime_test, sample 1: all inputs are declared in this example.
+
+Python task: Run this prime test example for variant 2; inspect the result and retain the input data in named variables.
+Python code:
+value = 59
+prime = value > 1 and all(value % divisor for divisor in range(2, int(value ** 0.5) + 1))
+print(prime)
+Expected standard output: True
+Record family prime_test, sample 2: all inputs are declared in this example.
+
+Python task: Run this prime test example for variant 3; inspect the result and retain the input data in named variables.
+Python code:
+value = 61
+prime = value > 1 and all(value % divisor for divisor in range(2, int(value ** 0.5) + 1))
+print(prime)
+Expected standard output: True
+Record family prime_test, sample 3: all inputs are declared in this example.
+
+Python task: Run this prime test example for variant 4; inspect the result and retain the input data in named variables.
+Python code:
+value = 63
+prime = value > 1 and all(value % divisor for divisor in range(2, int(value ** 0.5) + 1))
+print(prime)
+Expected standard output: False
+Record family prime_test, sample 4: all inputs are declared in this example.
+
+Python task: Run this prime test example for variant 5; inspect the result and retain the input data in named variables.
+Python code:
+value = 65
+prime = value > 1 and all(value % divisor for divisor in range(2, int(value ** 0.5) + 1))
+print(prime)
+Expected standard output: False
+Record family prime_test, sample 5: all inputs are declared in this example.
+
+Python task: Run this prime test example for variant 6; inspect the result and retain the input data in named variables.
+Python code:
+value = 67
+prime = value > 1 and all(value % divisor for divisor in range(2, int(value ** 0.5) + 1))
+print(prime)
+Expected standard output: True
+Record family prime_test, sample 6: all inputs are declared in this example.
+
+Python task: Run this prime test example for variant 7; inspect the result and retain the input data in named variables.
+Python code:
+value = 69
+prime = value > 1 and all(value % divisor for divisor in range(2, int(value ** 0.5) + 1))
+print(prime)
+Expected standard output: False
+Record family prime_test, sample 7: all inputs are declared in this example.
+
+Python task: Run this prime test example for variant 8; inspect the result and retain the input data in named variables.
+Python code:
+value = 71
+prime = value > 1 and all(value % divisor for divisor in range(2, int(value ** 0.5) + 1))
+print(prime)
+Expected standard output: True
+Record family prime_test, sample 8: all inputs are declared in this example.
+
+Python task: Run this prime test example for variant 9; inspect the result and retain the input data in named variables.
+Python code:
+value = 73
+prime = value > 1 and all(value % divisor for divisor in range(2, int(value ** 0.5) + 1))
+print(prime)
+Expected standard output: True
+Record family prime_test, sample 9: all inputs are declared in this example.
+
+Python task: Run this prime test example for variant 10; inspect the result and retain the input data in named variables.
+Python code:
+value = 75
+prime = value > 1 and all(value % divisor for divisor in range(2, int(value ** 0.5) + 1))
+print(prime)
+Expected standard output: False
+Record family prime_test, sample 10: all inputs are declared in this example.
+
+Python task: Run this binary search example for variant 1; inspect the result and retain the input data in named variables.
+Python code:
+values = [3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33, 36, 39, 42, 45, 48, 51, 54, 57, 60, 63]
+target = 48
+low, high = 0, len(values)
+while low < high:
+    middle = (low + high) // 2
+    if values[middle] < target:
+        low = middle + 1
+    else:
+        high = middle
+print(low if low < len(values) and values[low] == target else -1)
+Expected standard output: 15
+Record family binary_search, sample 1: all inputs are declared in this example.
+
+Python task: Run this binary search example for variant 2; inspect the result and retain the input data in named variables.
+Python code:
+values = [3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33, 36, 39, 42, 45, 48, 51, 54, 57, 60, 63]
+target = 51
+low, high = 0, len(values)
+while low < high:
+    middle = (low + high) // 2
+    if values[middle] < target:
+        low = middle + 1
+    else:
+        high = middle
+print(low if low < len(values) and values[low] == target else -1)
+Expected standard output: 16
+Record family binary_search, sample 2: all inputs are declared in this example.
+
+Python task: Run this binary search example for variant 3; inspect the result and retain the input data in named variables.
+Python code:
+values = [3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33, 36, 39, 42, 45, 48, 51, 54, 57, 60, 63]
+target = 54
+low, high = 0, len(values)
+while low < high:
+    middle = (low + high) // 2
+    if values[middle] < target:
+        low = middle + 1
+    else:
+        high = middle
+print(low if low < len(values) and values[low] == target else -1)
+Expected standard output: 17
+Record family binary_search, sample 3: all inputs are declared in this example.
+
+Python task: Run this binary search example for variant 4; inspect the result and retain the input data in named variables.
+Python code:
+values = [3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33, 36, 39, 42, 45, 48, 51, 54, 57, 60, 63]
+target = 57
+low, high = 0, len(values)
+while low < high:
+    middle = (low + high) // 2
+    if values[middle] < target:
+        low = middle + 1
+    else:
+        high = middle
+print(low if low < len(values) and values[low] == target else -1)
+Expected standard output: 18
+Record family binary_search, sample 4: all inputs are declared in this example.
+
+Python task: Run this binary search example for variant 5; inspect the result and retain the input data in named variables.
+Python code:
+values = [3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33, 36, 39, 42, 45, 48, 51, 54, 57, 60, 63]
+target = 60
+low, high = 0, len(values)
+while low < high:
+    middle = (low + high) // 2
+    if values[middle] < target:
+        low = middle + 1
+    else:
+        high = middle
+print(low if low < len(values) and values[low] == target else -1)
+Expected standard output: 19
+Record family binary_search, sample 5: all inputs are declared in this example.
+
+Python task: Run this binary search example for variant 6; inspect the result and retain the input data in named variables.
+Python code:
+values = [3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33, 36, 39, 42, 45, 48, 51, 54, 57, 60, 63]
+target = 63
+low, high = 0, len(values)
+while low < high:
+    middle = (low + high) // 2
+    if values[middle] < target:
+        low = middle + 1
+    else:
+        high = middle
+print(low if low < len(values) and values[low] == target else -1)
+Expected standard output: 20
+Record family binary_search, sample 6: all inputs are declared in this example.
+
+Python task: Run this binary search example for variant 7; inspect the result and retain the input data in named variables.
+Python code:
+values = [3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33, 36, 39, 42, 45, 48, 51, 54, 57, 60, 63]
+target = 3
+low, high = 0, len(values)
+while low < high:
+    middle = (low + high) // 2
+    if values[middle] < target:
+        low = middle + 1
+    else:
+        high = middle
+print(low if low < len(values) and values[low] == target else -1)
+Expected standard output: 0
+Record family binary_search, sample 7: all inputs are declared in this example.
+
+Python task: Run this binary search example for variant 8; inspect the result and retain the input data in named variables.
+Python code:
+values = [3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33, 36, 39, 42, 45, 48, 51, 54, 57, 60, 63]
+target = 6
+low, high = 0, len(values)
+while low < high:
+    middle = (low + high) // 2
+    if values[middle] < target:
+        low = middle + 1
+    else:
+        high = middle
+print(low if low < len(values) and values[low] == target else -1)
+Expected standard output: 1
+Record family binary_search, sample 8: all inputs are declared in this example.
+
+Python task: Run this binary search example for variant 9; inspect the result and retain the input data in named variables.
+Python code:
+values = [3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33, 36, 39, 42, 45, 48, 51, 54, 57, 60, 63]
+target = 9
+low, high = 0, len(values)
+while low < high:
+    middle = (low + high) // 2
+    if values[middle] < target:
+        low = middle + 1
+    else:
+        high = middle
+print(low if low < len(values) and values[low] == target else -1)
+Expected standard output: 2
+Record family binary_search, sample 9: all inputs are declared in this example.
+
+Python task: Run this binary search example for variant 10; inspect the result and retain the input data in named variables.
+Python code:
+values = [3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33, 36, 39, 42, 45, 48, 51, 54, 57, 60, 63]
+target = 12
+low, high = 0, len(values)
+while low < high:
+    middle = (low + high) // 2
+    if values[middle] < target:
+        low = middle + 1
+    else:
+        high = middle
+print(low if low < len(values) and values[low] == target else -1)
+Expected standard output: 3
+Record family binary_search, sample 10: all inputs are declared in this example.

@@ -62,6 +62,41 @@
       "status": "synthetic_training_mechanics_smoke_unqualified",
       "fresh_random_initialization": false,
       "quality_qualification": false
+    },
+    {
+      "id": "TERI-cleanroom-v2-step-1000-20261128",
+      "path": "experiments/cleanroom-v2-2026-11-28/checkpoint-1000.pt",
+      "sha256": "B8D586464FDDA7637414FE38DF6F9908C14FC0882681623556AD7EEFB3786D93",
+      "size_bytes": 2148581,
+      "step": 1000,
+      "parameters": 172544,
+      "architecture": "TERIModel architecture 1",
+      "tokenizer_code": 1,
+      "dataset_manifest": "research/cleanroom-synthetic-slice-v2-2026-11-28/training_manifest.json",
+      "dataset_manifest_sha256": "B8773F476B8FD2796A8A78B23192E4EFC010684A487CE8E05E7A4DE4B81F642B",
+      "seed": 20261128,
+      "hardware": "Windows x64, CPU-only PyTorch 2.7.1+cpu",
+      "fresh_random_initialization": true,
+      "historical_checkpoint_used_for_training": false,
+      "resume_verified": true,
+      "exported_model": "experiments/cleanroom-v2-2026-11-28/TERI-cleanroom-v2.teri",
+      "exported_model_sha256": "AAE147455EBA1B321ABE880A0527E682FFDB44E92B84BCCC55171155E39C7D5E",
+      "license": "Apache-2.0 to the extent of rights held by Larity Labs; no exclusive copyright claim over AI-generated output",
+      "release": "https://github.com/LarityLabs/TERI/releases/tag/cleanroom-v2-2026-11-28",
+      "status": "experimental_cleanroom_model_public_release",
+      "quality_qualification": false
+    },
+    {
+      "id": "TERI-cleanroom-v2-resume-check-step-1001-20261128",
+      "path": "experiments/cleanroom-v2-2026-11-28/resume-smoke/checkpoint-1001.pt",
+      "sha256": "46507C9796C6294EFAE84C0E56B776CE2AFB38021EF58F4E29666CBD88FAC1EF",
+      "size_bytes": 2148773,
+      "step": 1001,
+      "parameters": 172544,
+      "dataset_manifest_sha256": "B8773F476B8FD2796A8A78B23192E4EFC010684A487CE8E05E7A4DE4B81F642B",
+      "starting_checkpoint": "experiments/cleanroom-v2-2026-11-28/checkpoint-1000.pt",
+      "status": "local_resume_validation_only",
+      "quality_qualification": false
     }
   ]
 }

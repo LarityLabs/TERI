@@ -1,0 +1,479 @@
+DolDoc markup example, family colored_heading, variant 1:
+$WW,1$$FG,1$$TX+CX,"TERI topic 1 sample 1"$$FG$$$$WW,0$ This paragraph names amber and records the sample number 1.
+Generated markup family colored_heading sample 1; directive validation is recorded separately.
+
+DolDoc markup example, family colored_heading, variant 2:
+$WW,1$$FG,2$$TX+CX,"TERI topic 1 sample 2"$$FG$$$$WW,0$ This paragraph names birch and records the sample number 2.
+Generated markup family colored_heading sample 2; directive validation is recorded separately.
+
+DolDoc markup example, family colored_heading, variant 3:
+$WW,1$$FG,3$$TX+CX,"TERI topic 1 sample 3"$$FG$$$$WW,0$ This paragraph names cobalt and records the sample number 3.
+Generated markup family colored_heading sample 3; directive validation is recorded separately.
+
+DolDoc markup example, family colored_heading, variant 4:
+$WW,1$$FG,4$$TX+CX,"TERI topic 1 sample 4"$$FG$$$$WW,0$ This paragraph names delta and records the sample number 4.
+Generated markup family colored_heading sample 4; directive validation is recorded separately.
+
+DolDoc markup example, family colored_heading, variant 5:
+$WW,1$$FG,5$$TX+CX,"TERI topic 1 sample 5"$$FG$$$$WW,0$ This paragraph names ember and records the sample number 5.
+Generated markup family colored_heading sample 5; directive validation is recorded separately.
+
+DolDoc markup example, family colored_heading, variant 6:
+$WW,1$$FG,6$$TX+CX,"TERI topic 1 sample 6"$$FG$$$$WW,0$ This paragraph names fern and records the sample number 6.
+Generated markup family colored_heading sample 6; directive validation is recorded separately.
+
+DolDoc markup example, family colored_heading, variant 7:
+$WW,1$$FG,7$$TX+CX,"TERI topic 1 sample 7"$$FG$$$$WW,0$ This paragraph names granite and records the sample number 7.
+Generated markup family colored_heading sample 7; directive validation is recorded separately.
+
+DolDoc markup example, family colored_heading, variant 8:
+$WW,1$$FG,1$$TX+CX,"TERI topic 1 sample 8"$$FG$$$$WW,0$ This paragraph names harbor and records the sample number 8.
+Generated markup family colored_heading sample 8; directive validation is recorded separately.
+
+DolDoc markup example, family colored_heading, variant 9:
+$WW,1$$FG,2$$TX+CX,"TERI topic 1 sample 9"$$FG$$$$WW,0$ This paragraph names indigo and records the sample number 9.
+Generated markup family colored_heading sample 9; directive validation is recorded separately.
+
+DolDoc markup example, family colored_heading, variant 10:
+$WW,1$$FG,3$$TX+CX,"TERI topic 1 sample 10"$$FG$$$$WW,0$ This paragraph names juniper and records the sample number 10.
+Generated markup family colored_heading sample 10; directive validation is recorded separately.
+
+DolDoc markup example, family highlighted_term, variant 1:
+A plain sentence introduces $FG,2$amber$FG$ as a marked term in topic 2.
+Generated markup family highlighted_term sample 1; directive validation is recorded separately.
+
+DolDoc markup example, family highlighted_term, variant 2:
+A plain sentence introduces $FG,3$birch$FG$ as a marked term in topic 2.
+Generated markup family highlighted_term sample 2; directive validation is recorded separately.
+
+DolDoc markup example, family highlighted_term, variant 3:
+A plain sentence introduces $FG,4$cobalt$FG$ as a marked term in topic 2.
+Generated markup family highlighted_term sample 3; directive validation is recorded separately.
+
+DolDoc markup example, family highlighted_term, variant 4:
+A plain sentence introduces $FG,5$delta$FG$ as a marked term in topic 2.
+Generated markup family highlighted_term sample 4; directive validation is recorded separately.
+
+DolDoc markup example, family highlighted_term, variant 5:
+A plain sentence introduces $FG,6$ember$FG$ as a marked term in topic 2.
+Generated markup family highlighted_term sample 5; directive validation is recorded separately.
+
+DolDoc markup example, family highlighted_term, variant 6:
+A plain sentence introduces $FG,7$fern$FG$ as a marked term in topic 2.
+Generated markup family highlighted_term sample 6; directive validation is recorded separately.
+
+DolDoc markup example, family highlighted_term, variant 7:
+A plain sentence introduces $FG,1$granite$FG$ as a marked term in topic 2.
+Generated markup family highlighted_term sample 7; directive validation is recorded separately.
+
+DolDoc markup example, family highlighted_term, variant 8:
+A plain sentence introduces $FG,2$harbor$FG$ as a marked term in topic 2.
+Generated markup family highlighted_term sample 8; directive validation is recorded separately.
+
+DolDoc markup example, family highlighted_term, variant 9:
+A plain sentence introduces $FG,3$indigo$FG$ as a marked term in topic 2.
+Generated markup family highlighted_term sample 9; directive validation is recorded separately.
+
+DolDoc markup example, family highlighted_term, variant 10:
+A plain sentence introduces $FG,4$juniper$FG$ as a marked term in topic 2.
+Generated markup family highlighted_term sample 10; directive validation is recorded separately.
+
+DolDoc markup example, family background_alert, variant 1:
+$BK,1$Review sample 1 before release.$BK,0$ The background marker ends before this sentence.
+Generated markup family background_alert sample 1; directive validation is recorded separately.
+
+DolDoc markup example, family background_alert, variant 2:
+$BK,1$Review sample 2 before release.$BK,0$ The background marker ends before this sentence.
+Generated markup family background_alert sample 2; directive validation is recorded separately.
+
+DolDoc markup example, family background_alert, variant 3:
+$BK,1$Review sample 3 before release.$BK,0$ The background marker ends before this sentence.
+Generated markup family background_alert sample 3; directive validation is recorded separately.
+
+DolDoc markup example, family background_alert, variant 4:
+$BK,1$Review sample 4 before release.$BK,0$ The background marker ends before this sentence.
+Generated markup family background_alert sample 4; directive validation is recorded separately.
+
+DolDoc markup example, family background_alert, variant 5:
+$BK,1$Review sample 5 before release.$BK,0$ The background marker ends before this sentence.
+Generated markup family background_alert sample 5; directive validation is recorded separately.
+
+DolDoc markup example, family background_alert, variant 6:
+$BK,1$Review sample 6 before release.$BK,0$ The background marker ends before this sentence.
+Generated markup family background_alert sample 6; directive validation is recorded separately.
+
+DolDoc markup example, family background_alert, variant 7:
+$BK,1$Review sample 7 before release.$BK,0$ The background marker ends before this sentence.
+Generated markup family background_alert sample 7; directive validation is recorded separately.
+
+DolDoc markup example, family background_alert, variant 8:
+$BK,1$Review sample 8 before release.$BK,0$ The background marker ends before this sentence.
+Generated markup family background_alert sample 8; directive validation is recorded separately.
+
+DolDoc markup example, family background_alert, variant 9:
+$BK,1$Review sample 9 before release.$BK,0$ The background marker ends before this sentence.
+Generated markup family background_alert sample 9; directive validation is recorded separately.
+
+DolDoc markup example, family background_alert, variant 10:
+$BK,1$Review sample 10 before release.$BK,0$ The background marker ends before this sentence.
+Generated markup family background_alert sample 10; directive validation is recorded separately.
+
+DolDoc markup example, family page_break, variant 1:
+Page one records amber for topic 4.$PB$Page two stores sample 1 and the next action.
+Generated markup family page_break sample 1; directive validation is recorded separately.
+
+DolDoc markup example, family page_break, variant 2:
+Page one records birch for topic 4.$PB$Page two stores sample 2 and the next action.
+Generated markup family page_break sample 2; directive validation is recorded separately.
+
+DolDoc markup example, family page_break, variant 3:
+Page one records cobalt for topic 4.$PB$Page two stores sample 3 and the next action.
+Generated markup family page_break sample 3; directive validation is recorded separately.
+
+DolDoc markup example, family page_break, variant 4:
+Page one records delta for topic 4.$PB$Page two stores sample 4 and the next action.
+Generated markup family page_break sample 4; directive validation is recorded separately.
+
+DolDoc markup example, family page_break, variant 5:
+Page one records ember for topic 4.$PB$Page two stores sample 5 and the next action.
+Generated markup family page_break sample 5; directive validation is recorded separately.
+
+DolDoc markup example, family page_break, variant 6:
+Page one records fern for topic 4.$PB$Page two stores sample 6 and the next action.
+Generated markup family page_break sample 6; directive validation is recorded separately.
+
+DolDoc markup example, family page_break, variant 7:
+Page one records granite for topic 4.$PB$Page two stores sample 7 and the next action.
+Generated markup family page_break sample 7; directive validation is recorded separately.
+
+DolDoc markup example, family page_break, variant 8:
+Page one records harbor for topic 4.$PB$Page two stores sample 8 and the next action.
+Generated markup family page_break sample 8; directive validation is recorded separately.
+
+DolDoc markup example, family page_break, variant 9:
+Page one records indigo for topic 4.$PB$Page two stores sample 9 and the next action.
+Generated markup family page_break sample 9; directive validation is recorded separately.
+
+DolDoc markup example, family page_break, variant 10:
+Page one records juniper for topic 4.$PB$Page two stores sample 10 and the next action.
+Generated markup family page_break sample 10; directive validation is recorded separately.
+
+DolDoc markup example, family underlined_label, variant 1:
+$UL,1$label Node05Item01$UL,0$ identifies the item without changing the words around it.
+Generated markup family underlined_label sample 1; directive validation is recorded separately.
+
+DolDoc markup example, family underlined_label, variant 2:
+$UL,1$label Node05Item02$UL,0$ identifies the item without changing the words around it.
+Generated markup family underlined_label sample 2; directive validation is recorded separately.
+
+DolDoc markup example, family underlined_label, variant 3:
+$UL,1$label Node05Item03$UL,0$ identifies the item without changing the words around it.
+Generated markup family underlined_label sample 3; directive validation is recorded separately.
+
+DolDoc markup example, family underlined_label, variant 4:
+$UL,1$label Node05Item04$UL,0$ identifies the item without changing the words around it.
+Generated markup family underlined_label sample 4; directive validation is recorded separately.
+
+DolDoc markup example, family underlined_label, variant 5:
+$UL,1$label Node05Item05$UL,0$ identifies the item without changing the words around it.
+Generated markup family underlined_label sample 5; directive validation is recorded separately.
+
+DolDoc markup example, family underlined_label, variant 6:
+$UL,1$label Node05Item06$UL,0$ identifies the item without changing the words around it.
+Generated markup family underlined_label sample 6; directive validation is recorded separately.
+
+DolDoc markup example, family underlined_label, variant 7:
+$UL,1$label Node05Item07$UL,0$ identifies the item without changing the words around it.
+Generated markup family underlined_label sample 7; directive validation is recorded separately.
+
+DolDoc markup example, family underlined_label, variant 8:
+$UL,1$label Node05Item08$UL,0$ identifies the item without changing the words around it.
+Generated markup family underlined_label sample 8; directive validation is recorded separately.
+
+DolDoc markup example, family underlined_label, variant 9:
+$UL,1$label Node05Item09$UL,0$ identifies the item without changing the words around it.
+Generated markup family underlined_label sample 9; directive validation is recorded separately.
+
+DolDoc markup example, family underlined_label, variant 10:
+$UL,1$label Node05Item10$UL,0$ identifies the item without changing the words around it.
+Generated markup family underlined_label sample 10; directive validation is recorded separately.
+
+DolDoc markup example, family inverted_status, variant 1:
+$IV,1$Status 1: pending review.$IV,0$ The ordinary text follows the status field.
+Generated markup family inverted_status sample 1; directive validation is recorded separately.
+
+DolDoc markup example, family inverted_status, variant 2:
+$IV,1$Status 2: pending review.$IV,0$ The ordinary text follows the status field.
+Generated markup family inverted_status sample 2; directive validation is recorded separately.
+
+DolDoc markup example, family inverted_status, variant 3:
+$IV,1$Status 3: pending review.$IV,0$ The ordinary text follows the status field.
+Generated markup family inverted_status sample 3; directive validation is recorded separately.
+
+DolDoc markup example, family inverted_status, variant 4:
+$IV,1$Status 4: pending review.$IV,0$ The ordinary text follows the status field.
+Generated markup family inverted_status sample 4; directive validation is recorded separately.
+
+DolDoc markup example, family inverted_status, variant 5:
+$IV,1$Status 5: pending review.$IV,0$ The ordinary text follows the status field.
+Generated markup family inverted_status sample 5; directive validation is recorded separately.
+
+DolDoc markup example, family inverted_status, variant 6:
+$IV,1$Status 6: pending review.$IV,0$ The ordinary text follows the status field.
+Generated markup family inverted_status sample 6; directive validation is recorded separately.
+
+DolDoc markup example, family inverted_status, variant 7:
+$IV,1$Status 7: pending review.$IV,0$ The ordinary text follows the status field.
+Generated markup family inverted_status sample 7; directive validation is recorded separately.
+
+DolDoc markup example, family inverted_status, variant 8:
+$IV,1$Status 8: pending review.$IV,0$ The ordinary text follows the status field.
+Generated markup family inverted_status sample 8; directive validation is recorded separately.
+
+DolDoc markup example, family inverted_status, variant 9:
+$IV,1$Status 9: pending review.$IV,0$ The ordinary text follows the status field.
+Generated markup family inverted_status sample 9; directive validation is recorded separately.
+
+DolDoc markup example, family inverted_status, variant 10:
+$IV,1$Status 10: pending review.$IV,0$ The ordinary text follows the status field.
+Generated markup family inverted_status sample 10; directive validation is recorded separately.
+
+DolDoc markup example, family superscript_note, variant 1:
+A quantity of 10$SY,2$1$SY,0$ units is written with a raised sample index.
+Generated markup family superscript_note sample 1; directive validation is recorded separately.
+
+DolDoc markup example, family superscript_note, variant 2:
+A quantity of 10$SY,2$2$SY,0$ units is written with a raised sample index.
+Generated markup family superscript_note sample 2; directive validation is recorded separately.
+
+DolDoc markup example, family superscript_note, variant 3:
+A quantity of 10$SY,2$3$SY,0$ units is written with a raised sample index.
+Generated markup family superscript_note sample 3; directive validation is recorded separately.
+
+DolDoc markup example, family superscript_note, variant 4:
+A quantity of 10$SY,2$4$SY,0$ units is written with a raised sample index.
+Generated markup family superscript_note sample 4; directive validation is recorded separately.
+
+DolDoc markup example, family superscript_note, variant 5:
+A quantity of 10$SY,2$5$SY,0$ units is written with a raised sample index.
+Generated markup family superscript_note sample 5; directive validation is recorded separately.
+
+DolDoc markup example, family superscript_note, variant 6:
+A quantity of 10$SY,2$6$SY,0$ units is written with a raised sample index.
+Generated markup family superscript_note sample 6; directive validation is recorded separately.
+
+DolDoc markup example, family superscript_note, variant 7:
+A quantity of 10$SY,2$7$SY,0$ units is written with a raised sample index.
+Generated markup family superscript_note sample 7; directive validation is recorded separately.
+
+DolDoc markup example, family superscript_note, variant 8:
+A quantity of 10$SY,2$8$SY,0$ units is written with a raised sample index.
+Generated markup family superscript_note sample 8; directive validation is recorded separately.
+
+DolDoc markup example, family superscript_note, variant 9:
+A quantity of 10$SY,2$9$SY,0$ units is written with a raised sample index.
+Generated markup family superscript_note sample 9; directive validation is recorded separately.
+
+DolDoc markup example, family superscript_note, variant 10:
+A quantity of 10$SY,2$10$SY,0$ units is written with a raised sample index.
+Generated markup family superscript_note sample 10; directive validation is recorded separately.
+
+DolDoc markup example, family subscript_formula, variant 1:
+The note CO$SY,-2$1$SY,0$ uses a lowered sample index in this formula label.
+Generated markup family subscript_formula sample 1; directive validation is recorded separately.
+
+DolDoc markup example, family subscript_formula, variant 2:
+The note CO$SY,-2$2$SY,0$ uses a lowered sample index in this formula label.
+Generated markup family subscript_formula sample 2; directive validation is recorded separately.
+
+DolDoc markup example, family subscript_formula, variant 3:
+The note CO$SY,-2$3$SY,0$ uses a lowered sample index in this formula label.
+Generated markup family subscript_formula sample 3; directive validation is recorded separately.
+
+DolDoc markup example, family subscript_formula, variant 4:
+The note CO$SY,-2$4$SY,0$ uses a lowered sample index in this formula label.
+Generated markup family subscript_formula sample 4; directive validation is recorded separately.
+
+DolDoc markup example, family subscript_formula, variant 5:
+The note CO$SY,-2$5$SY,0$ uses a lowered sample index in this formula label.
+Generated markup family subscript_formula sample 5; directive validation is recorded separately.
+
+DolDoc markup example, family subscript_formula, variant 6:
+The note CO$SY,-2$6$SY,0$ uses a lowered sample index in this formula label.
+Generated markup family subscript_formula sample 6; directive validation is recorded separately.
+
+DolDoc markup example, family subscript_formula, variant 7:
+The note CO$SY,-2$7$SY,0$ uses a lowered sample index in this formula label.
+Generated markup family subscript_formula sample 7; directive validation is recorded separately.
+
+DolDoc markup example, family subscript_formula, variant 8:
+The note CO$SY,-2$8$SY,0$ uses a lowered sample index in this formula label.
+Generated markup family subscript_formula sample 8; directive validation is recorded separately.
+
+DolDoc markup example, family subscript_formula, variant 9:
+The note CO$SY,-2$9$SY,0$ uses a lowered sample index in this formula label.
+Generated markup family subscript_formula sample 9; directive validation is recorded separately.
+
+DolDoc markup example, family subscript_formula, variant 10:
+The note CO$SY,-2$10$SY,0$ uses a lowered sample index in this formula label.
+Generated markup family subscript_formula sample 10; directive validation is recorded separately.
+
+DolDoc markup example, family named_anchor, variant 1:
+$AN,"Node09Item01"$The anchor Node09Item01 marks this point in topic 9.
+Generated markup family named_anchor sample 1; directive validation is recorded separately.
+
+DolDoc markup example, family named_anchor, variant 2:
+$AN,"Node09Item02"$The anchor Node09Item02 marks this point in topic 9.
+Generated markup family named_anchor sample 2; directive validation is recorded separately.
+
+DolDoc markup example, family named_anchor, variant 3:
+$AN,"Node09Item03"$The anchor Node09Item03 marks this point in topic 9.
+Generated markup family named_anchor sample 3; directive validation is recorded separately.
+
+DolDoc markup example, family named_anchor, variant 4:
+$AN,"Node09Item04"$The anchor Node09Item04 marks this point in topic 9.
+Generated markup family named_anchor sample 4; directive validation is recorded separately.
+
+DolDoc markup example, family named_anchor, variant 5:
+$AN,"Node09Item05"$The anchor Node09Item05 marks this point in topic 9.
+Generated markup family named_anchor sample 5; directive validation is recorded separately.
+
+DolDoc markup example, family named_anchor, variant 6:
+$AN,"Node09Item06"$The anchor Node09Item06 marks this point in topic 9.
+Generated markup family named_anchor sample 6; directive validation is recorded separately.
+
+DolDoc markup example, family named_anchor, variant 7:
+$AN,"Node09Item07"$The anchor Node09Item07 marks this point in topic 9.
+Generated markup family named_anchor sample 7; directive validation is recorded separately.
+
+DolDoc markup example, family named_anchor, variant 8:
+$AN,"Node09Item08"$The anchor Node09Item08 marks this point in topic 9.
+Generated markup family named_anchor sample 8; directive validation is recorded separately.
+
+DolDoc markup example, family named_anchor, variant 9:
+$AN,"Node09Item09"$The anchor Node09Item09 marks this point in topic 9.
+Generated markup family named_anchor sample 9; directive validation is recorded separately.
+
+DolDoc markup example, family named_anchor, variant 10:
+$AN,"Node09Item10"$The anchor Node09Item10 marks this point in topic 9.
+Generated markup family named_anchor sample 10; directive validation is recorded separately.
+
+DolDoc markup example, family internal_link, variant 1:
+$LK,"Open Node10Item01",A="FI::/V2/Node10Item01.DD"$ is an internal document reference.
+Generated markup family internal_link sample 1; directive validation is recorded separately.
+
+DolDoc markup example, family internal_link, variant 2:
+$LK,"Open Node10Item02",A="FI::/V2/Node10Item02.DD"$ is an internal document reference.
+Generated markup family internal_link sample 2; directive validation is recorded separately.
+
+DolDoc markup example, family internal_link, variant 3:
+$LK,"Open Node10Item03",A="FI::/V2/Node10Item03.DD"$ is an internal document reference.
+Generated markup family internal_link sample 3; directive validation is recorded separately.
+
+DolDoc markup example, family internal_link, variant 4:
+$LK,"Open Node10Item04",A="FI::/V2/Node10Item04.DD"$ is an internal document reference.
+Generated markup family internal_link sample 4; directive validation is recorded separately.
+
+DolDoc markup example, family internal_link, variant 5:
+$LK,"Open Node10Item05",A="FI::/V2/Node10Item05.DD"$ is an internal document reference.
+Generated markup family internal_link sample 5; directive validation is recorded separately.
+
+DolDoc markup example, family internal_link, variant 6:
+$LK,"Open Node10Item06",A="FI::/V2/Node10Item06.DD"$ is an internal document reference.
+Generated markup family internal_link sample 6; directive validation is recorded separately.
+
+DolDoc markup example, family internal_link, variant 7:
+$LK,"Open Node10Item07",A="FI::/V2/Node10Item07.DD"$ is an internal document reference.
+Generated markup family internal_link sample 7; directive validation is recorded separately.
+
+DolDoc markup example, family internal_link, variant 8:
+$LK,"Open Node10Item08",A="FI::/V2/Node10Item08.DD"$ is an internal document reference.
+Generated markup family internal_link sample 8; directive validation is recorded separately.
+
+DolDoc markup example, family internal_link, variant 9:
+$LK,"Open Node10Item09",A="FI::/V2/Node10Item09.DD"$ is an internal document reference.
+Generated markup family internal_link sample 9; directive validation is recorded separately.
+
+DolDoc markup example, family internal_link, variant 10:
+$LK,"Open Node10Item10",A="FI::/V2/Node10Item10.DD"$ is an internal document reference.
+Generated markup family internal_link sample 10; directive validation is recorded separately.
+
+DolDoc markup example, family left_indent, variant 1:
+$ID,2$Indented note 1 records amber.$ID,-2$The margin returns to the base level.
+Generated markup family left_indent sample 1; directive validation is recorded separately.
+
+DolDoc markup example, family left_indent, variant 2:
+$ID,2$Indented note 2 records birch.$ID,-2$The margin returns to the base level.
+Generated markup family left_indent sample 2; directive validation is recorded separately.
+
+DolDoc markup example, family left_indent, variant 3:
+$ID,2$Indented note 3 records cobalt.$ID,-2$The margin returns to the base level.
+Generated markup family left_indent sample 3; directive validation is recorded separately.
+
+DolDoc markup example, family left_indent, variant 4:
+$ID,2$Indented note 4 records delta.$ID,-2$The margin returns to the base level.
+Generated markup family left_indent sample 4; directive validation is recorded separately.
+
+DolDoc markup example, family left_indent, variant 5:
+$ID,2$Indented note 5 records ember.$ID,-2$The margin returns to the base level.
+Generated markup family left_indent sample 5; directive validation is recorded separately.
+
+DolDoc markup example, family left_indent, variant 6:
+$ID,2$Indented note 6 records fern.$ID,-2$The margin returns to the base level.
+Generated markup family left_indent sample 6; directive validation is recorded separately.
+
+DolDoc markup example, family left_indent, variant 7:
+$ID,2$Indented note 7 records granite.$ID,-2$The margin returns to the base level.
+Generated markup family left_indent sample 7; directive validation is recorded separately.
+
+DolDoc markup example, family left_indent, variant 8:
+$ID,2$Indented note 8 records harbor.$ID,-2$The margin returns to the base level.
+Generated markup family left_indent sample 8; directive validation is recorded separately.
+
+DolDoc markup example, family left_indent, variant 9:
+$ID,2$Indented note 9 records indigo.$ID,-2$The margin returns to the base level.
+Generated markup family left_indent sample 9; directive validation is recorded separately.
+
+DolDoc markup example, family left_indent, variant 10:
+$ID,2$Indented note 10 records juniper.$ID,-2$The margin returns to the base level.
+Generated markup family left_indent sample 10; directive validation is recorded separately.
+
+DolDoc markup example, family centered_title, variant 1:
+$TX+CX,"Centered topic 12, sample 1"$The following line returns to ordinary left alignment.
+Generated markup family centered_title sample 1; directive validation is recorded separately.
+
+DolDoc markup example, family centered_title, variant 2:
+$TX+CX,"Centered topic 12, sample 2"$The following line returns to ordinary left alignment.
+Generated markup family centered_title sample 2; directive validation is recorded separately.
+
+DolDoc markup example, family centered_title, variant 3:
+$TX+CX,"Centered topic 12, sample 3"$The following line returns to ordinary left alignment.
+Generated markup family centered_title sample 3; directive validation is recorded separately.
+
+DolDoc markup example, family centered_title, variant 4:
+$TX+CX,"Centered topic 12, sample 4"$The following line returns to ordinary left alignment.
+Generated markup family centered_title sample 4; directive validation is recorded separately.
+
+DolDoc markup example, family centered_title, variant 5:
+$TX+CX,"Centered topic 12, sample 5"$The following line returns to ordinary left alignment.
+Generated markup family centered_title sample 5; directive validation is recorded separately.
+
+DolDoc markup example, family centered_title, variant 6:
+$TX+CX,"Centered topic 12, sample 6"$The following line returns to ordinary left alignment.
+Generated markup family centered_title sample 6; directive validation is recorded separately.
+
+DolDoc markup example, family centered_title, variant 7:
+$TX+CX,"Centered topic 12, sample 7"$The following line returns to ordinary left alignment.
+Generated markup family centered_title sample 7; directive validation is recorded separately.
+
+DolDoc markup example, family centered_title, variant 8:
+$TX+CX,"Centered topic 12, sample 8"$The following line returns to ordinary left alignment.
+Generated markup family centered_title sample 8; directive validation is recorded separately.
+
+DolDoc markup example, family centered_title, variant 9:
+$TX+CX,"Centered topic 12, sample 9"$The following line returns to ordinary left alignment.
+Generated markup family centered_title sample 9; directive validation is recorded separately.
+
+DolDoc markup example, family centered_title, variant 10:
+$TX+CX,"Centered topic 12, sample 10"$The following line returns to ordinary left alignment.
+Generated markup family centered_title sample 10; directive validation is recorded separately.

@@ -1,0 +1,79 @@
+Research limit 1: One check of the lamp at Harbor Desk can describe this visit but cannot establish a general pattern. Mara will inspect it before the noon bell and record the method. A later report should add independent visits before making a broader claim.
+
+Research limit 2: One check of the crate at Pine Workshop can describe this visit but cannot establish a general pattern. Ivo will count it after the rain passed and record the method. A later report should add independent visits before making a broader claim.
+
+Research limit 3: One check of the ledger at East Archive can describe this visit but cannot establish a general pattern. Nell will label it while the room was empty and record the method. A later report should add independent visits before making a broader claim.
+
+Research limit 4: One check of the valve at Rill Station can describe this visit but cannot establish a general pattern. Oren will weigh it during the first shift and record the method. A later report should add independent visits before making a broader claim.
+
+Research limit 5: One check of the compass at Map Room can describe this visit but cannot establish a general pattern. Tavi will test it before the door was locked and record the method. A later report should add independent visits before making a broader claim.
+
+Research limit 6: One check of the cart at Field Annex can describe this visit but cannot establish a general pattern. Lena will sort it when the path cleared and record the method. A later report should add independent visits before making a broader claim.
+
+Research limit 7: One check of the signal flag at Clock House can describe this visit but cannot establish a general pattern. Cato will dry it after the reading settled and record the method. A later report should add independent visits before making a broader claim.
+
+Research limit 8: One check of the seed tray at North Garden can describe this visit but cannot establish a general pattern. Rin will measure it at the end of the route and record the method. A later report should add independent visits before making a broader claim.
+
+Research limit 9: One check of the water jar at Canal Office can describe this visit but cannot establish a general pattern. Jules will pack it before the next delivery and record the method. A later report should add independent visits before making a broader claim.
+
+Research limit 10: One check of the tool case at Stone Library can describe this visit but cannot establish a general pattern. Sela will return it once the air cooled and record the method. A later report should add independent visits before making a broader claim.
+
+Schedule update 1: Mara plans to inspect the lamp at Harbor Desk before the noon bell. The task takes one time slot and must finish before the next handoff. If the start time changes, the schedule keeps both the original plan and the revised time.
+
+Schedule update 2: Ivo plans to count the crate at Pine Workshop after the rain passed. The task takes one time slot and must finish before the next handoff. If the start time changes, the schedule keeps both the original plan and the revised time.
+
+Schedule update 3: Nell plans to label the ledger at East Archive while the room was empty. The task takes one time slot and must finish before the next handoff. If the start time changes, the schedule keeps both the original plan and the revised time.
+
+Schedule update 4: Oren plans to weigh the valve at Rill Station during the first shift. The task takes one time slot and must finish before the next handoff. If the start time changes, the schedule keeps both the original plan and the revised time.
+
+Schedule update 5: Tavi plans to test the compass at Map Room before the door was locked. The task takes one time slot and must finish before the next handoff. If the start time changes, the schedule keeps both the original plan and the revised time.
+
+Schedule update 6: Lena plans to sort the cart at Field Annex when the path cleared. The task takes one time slot and must finish before the next handoff. If the start time changes, the schedule keeps both the original plan and the revised time.
+
+Schedule update 7: Cato plans to dry the signal flag at Clock House after the reading settled. The task takes one time slot and must finish before the next handoff. If the start time changes, the schedule keeps both the original plan and the revised time.
+
+Schedule update 8: Rin plans to measure the seed tray at North Garden at the end of the route. The task takes one time slot and must finish before the next handoff. If the start time changes, the schedule keeps both the original plan and the revised time.
+
+Schedule update 9: Jules plans to pack the water jar at Canal Office before the next delivery. The task takes one time slot and must finish before the next handoff. If the start time changes, the schedule keeps both the original plan and the revised time.
+
+Schedule update 10: Sela plans to return the tool case at Stone Library once the air cooled. The task takes one time slot and must finish before the next handoff. If the start time changes, the schedule keeps both the original plan and the revised time.
+
+Equipment care 1: Keep the lamp from Harbor Desk in its labeled case. Mara will inspect it before the noon bell, dry the contact surfaces, and sign the care record. A worn part is set aside for review instead of being placed back in the working box.
+
+Equipment care 2: Keep the crate from Pine Workshop in its labeled case. Ivo will count it after the rain passed, dry the contact surfaces, and sign the care record. A worn part is set aside for review instead of being placed back in the working box.
+
+Equipment care 3: Keep the ledger from East Archive in its labeled case. Nell will label it while the room was empty, dry the contact surfaces, and sign the care record. A worn part is set aside for review instead of being placed back in the working box.
+
+Equipment care 4: Keep the valve from Rill Station in its labeled case. Oren will weigh it during the first shift, dry the contact surfaces, and sign the care record. A worn part is set aside for review instead of being placed back in the working box.
+
+Equipment care 5: Keep the compass from Map Room in its labeled case. Tavi will test it before the door was locked, dry the contact surfaces, and sign the care record. A worn part is set aside for review instead of being placed back in the working box.
+
+Equipment care 6: Keep the cart from Field Annex in its labeled case. Lena will sort it when the path cleared, dry the contact surfaces, and sign the care record. A worn part is set aside for review instead of being placed back in the working box.
+
+Equipment care 7: Keep the signal flag from Clock House in its labeled case. Cato will dry it after the reading settled, dry the contact surfaces, and sign the care record. A worn part is set aside for review instead of being placed back in the working box.
+
+Equipment care 8: Keep the seed tray from North Garden in its labeled case. Rin will measure it at the end of the route, dry the contact surfaces, and sign the care record. A worn part is set aside for review instead of being placed back in the working box.
+
+Equipment care 9: Keep the water jar from Canal Office in its labeled case. Jules will pack it before the next delivery, dry the contact surfaces, and sign the care record. A worn part is set aside for review instead of being placed back in the working box.
+
+Equipment care 10: Keep the tool case from Stone Library in its labeled case. Sela will return it once the air cooled, dry the contact surfaces, and sign the care record. A worn part is set aside for review instead of being placed back in the working box.
+
+Visitor guidance 1: Ask at Harbor Desk before moving the lamp. Mara will inspect it before the noon bell and explain which route stays open. Visitors may observe the check from the marked line and can request a written summary afterward.
+
+Visitor guidance 2: Ask at Pine Workshop before moving the crate. Ivo will count it after the rain passed and explain which route stays open. Visitors may observe the check from the marked line and can request a written summary afterward.
+
+Visitor guidance 3: Ask at East Archive before moving the ledger. Nell will label it while the room was empty and explain which route stays open. Visitors may observe the check from the marked line and can request a written summary afterward.
+
+Visitor guidance 4: Ask at Rill Station before moving the valve. Oren will weigh it during the first shift and explain which route stays open. Visitors may observe the check from the marked line and can request a written summary afterward.
+
+Visitor guidance 5: Ask at Map Room before moving the compass. Tavi will test it before the door was locked and explain which route stays open. Visitors may observe the check from the marked line and can request a written summary afterward.
+
+Visitor guidance 6: Ask at Field Annex before moving the cart. Lena will sort it when the path cleared and explain which route stays open. Visitors may observe the check from the marked line and can request a written summary afterward.
+
+Visitor guidance 7: Ask at Clock House before moving the signal flag. Cato will dry it after the reading settled and explain which route stays open. Visitors may observe the check from the marked line and can request a written summary afterward.
+
+Visitor guidance 8: Ask at North Garden before moving the seed tray. Rin will measure it at the end of the route and explain which route stays open. Visitors may observe the check from the marked line and can request a written summary afterward.
+
+Visitor guidance 9: Ask at Canal Office before moving the water jar. Jules will pack it before the next delivery and explain which route stays open. Visitors may observe the check from the marked line and can request a written summary afterward.
+
+Visitor guidance 10: Ask at Stone Library before moving the tool case. Sela will return it once the air cooled and explain which route stays open. Visitors may observe the check from the marked line and can request a written summary afterward.

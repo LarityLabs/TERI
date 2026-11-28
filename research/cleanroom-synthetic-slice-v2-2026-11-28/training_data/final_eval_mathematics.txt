@@ -1,0 +1,79 @@
+Problem: Evaluate 2 to the power 2. Work: 2 raised to power 2 = 4. Answer: 4. Check family small_power by substituting 4 into the stated relation.
+
+Problem: Evaluate 3 to the power 2. Work: 3 raised to power 2 = 9. Answer: 9. Check family small_power by substituting 9 into the stated relation.
+
+Problem: Evaluate 4 to the power 2. Work: 4 raised to power 2 = 16. Answer: 16. Check family small_power by substituting 16 into the stated relation.
+
+Problem: Evaluate 5 to the power 2. Work: 5 raised to power 2 = 25. Answer: 25. Check family small_power by substituting 25 into the stated relation.
+
+Problem: Evaluate 6 to the power 2. Work: 6 raised to power 2 = 36. Answer: 36. Check family small_power by substituting 36 into the stated relation.
+
+Problem: Evaluate 7 to the power 2. Work: 7 raised to power 2 = 49. Answer: 49. Check family small_power by substituting 49 into the stated relation.
+
+Problem: Evaluate 8 to the power 2. Work: 8 raised to power 2 = 64. Answer: 64. Check family small_power by substituting 64 into the stated relation.
+
+Problem: Evaluate 9 to the power 2. Work: 9 raised to power 2 = 81. Answer: 81. Check family small_power by substituting 81 into the stated relation.
+
+Problem: Evaluate 10 to the power 2. Work: 10 raised to power 2 = 100. Answer: 100. Check family small_power by substituting 100 into the stated relation.
+
+Problem: Evaluate 11 to the power 2. Work: 11 raised to power 2 = 121. Answer: 121. Check family small_power by substituting 121 into the stated relation.
+
+Problem: Solve 3 * x - 9 = 3. Work: 3 * x - 9 = 3; add 9, then divide by 3; x = 4. Answer: 4. Check family two_step_equation by substituting 4 into the stated relation.
+
+Problem: Solve 4 * x - 9 = 11. Work: 4 * x - 9 = 11; add 9, then divide by 4; x = 5. Answer: 5. Check family two_step_equation by substituting 5 into the stated relation.
+
+Problem: Solve 5 * x - 9 = 21. Work: 5 * x - 9 = 21; add 9, then divide by 5; x = 6. Answer: 6. Check family two_step_equation by substituting 6 into the stated relation.
+
+Problem: Solve 6 * x - 9 = 33. Work: 6 * x - 9 = 33; add 9, then divide by 6; x = 7. Answer: 7. Check family two_step_equation by substituting 7 into the stated relation.
+
+Problem: Solve 7 * x - 9 = 47. Work: 7 * x - 9 = 47; add 9, then divide by 7; x = 8. Answer: 8. Check family two_step_equation by substituting 8 into the stated relation.
+
+Problem: Solve 8 * x - 9 = 63. Work: 8 * x - 9 = 63; add 9, then divide by 8; x = 9. Answer: 9. Check family two_step_equation by substituting 9 into the stated relation.
+
+Problem: Solve 9 * x - 9 = 81. Work: 9 * x - 9 = 81; add 9, then divide by 9; x = 10. Answer: 10. Check family two_step_equation by substituting 10 into the stated relation.
+
+Problem: Solve 10 * x - 9 = 101. Work: 10 * x - 9 = 101; add 9, then divide by 10; x = 11. Answer: 11. Check family two_step_equation by substituting 11 into the stated relation.
+
+Problem: Solve 11 * x - 9 = 123. Work: 11 * x - 9 = 123; add 9, then divide by 11; x = 12. Answer: 12. Check family two_step_equation by substituting 12 into the stated relation.
+
+Problem: Solve 12 * x - 9 = 147. Work: 12 * x - 9 = 147; add 9, then divide by 12; x = 13. Answer: 13. Check family two_step_equation by substituting 13 into the stated relation.
+
+Problem: A total of 10 units is split into 2 equal parts; find the amount in 1 parts. Work: one part = 10 / 2 = 5; 1 parts = 5. Answer: 5. Check family ratio_share by substituting 5 into the stated relation.
+
+Problem: A total of 18 units is split into 3 equal parts; find the amount in 2 parts. Work: one part = 18 / 3 = 6; 2 parts = 12. Answer: 12. Check family ratio_share by substituting 12 into the stated relation.
+
+Problem: A total of 28 units is split into 4 equal parts; find the amount in 3 parts. Work: one part = 28 / 4 = 7; 3 parts = 21. Answer: 21. Check family ratio_share by substituting 21 into the stated relation.
+
+Problem: A total of 40 units is split into 5 equal parts; find the amount in 4 parts. Work: one part = 40 / 5 = 8; 4 parts = 32. Answer: 32. Check family ratio_share by substituting 32 into the stated relation.
+
+Problem: A total of 54 units is split into 6 equal parts; find the amount in 1 parts. Work: one part = 54 / 6 = 9; 1 parts = 9. Answer: 9. Check family ratio_share by substituting 9 into the stated relation.
+
+Problem: A total of 70 units is split into 7 equal parts; find the amount in 2 parts. Work: one part = 70 / 7 = 10; 2 parts = 20. Answer: 20. Check family ratio_share by substituting 20 into the stated relation.
+
+Problem: A total of 88 units is split into 8 equal parts; find the amount in 3 parts. Work: one part = 88 / 8 = 11; 3 parts = 33. Answer: 33. Check family ratio_share by substituting 33 into the stated relation.
+
+Problem: A total of 108 units is split into 9 equal parts; find the amount in 4 parts. Work: one part = 108 / 9 = 12; 4 parts = 48. Answer: 48. Check family ratio_share by substituting 48 into the stated relation.
+
+Problem: A total of 130 units is split into 10 equal parts; find the amount in 1 parts. Work: one part = 130 / 10 = 13; 1 parts = 13. Answer: 13. Check family ratio_share by substituting 13 into the stated relation.
+
+Problem: A total of 154 units is split into 11 equal parts; find the amount in 2 parts. Work: one part = 154 / 11 = 14; 2 parts = 28. Answer: 28. Check family ratio_share by substituting 28 into the stated relation.
+
+Problem: Find the density when mass is 8 units and volume is 4 units. Work: density = 8 / 4 = 2 units per volume. Answer: 2. Check family density by substituting 2 into the stated relation.
+
+Problem: Find the density when mass is 12 units and volume is 4 units. Work: density = 12 / 4 = 3 units per volume. Answer: 3. Check family density by substituting 3 into the stated relation.
+
+Problem: Find the density when mass is 16 units and volume is 4 units. Work: density = 16 / 4 = 4 units per volume. Answer: 4. Check family density by substituting 4 into the stated relation.
+
+Problem: Find the density when mass is 20 units and volume is 4 units. Work: density = 20 / 4 = 5 units per volume. Answer: 5. Check family density by substituting 5 into the stated relation.
+
+Problem: Find the density when mass is 24 units and volume is 4 units. Work: density = 24 / 4 = 6 units per volume. Answer: 6. Check family density by substituting 6 into the stated relation.
+
+Problem: Find the density when mass is 28 units and volume is 4 units. Work: density = 28 / 4 = 7 units per volume. Answer: 7. Check family density by substituting 7 into the stated relation.
+
+Problem: Find the density when mass is 32 units and volume is 4 units. Work: density = 32 / 4 = 8 units per volume. Answer: 8. Check family density by substituting 8 into the stated relation.
+
+Problem: Find the density when mass is 36 units and volume is 4 units. Work: density = 36 / 4 = 9 units per volume. Answer: 9. Check family density by substituting 9 into the stated relation.
+
+Problem: Find the density when mass is 40 units and volume is 4 units. Work: density = 40 / 4 = 10 units per volume. Answer: 10. Check family density by substituting 10 into the stated relation.
+
+Problem: Find the density when mass is 44 units and volume is 4 units. Work: density = 44 / 4 = 11 units per volume. Answer: 11. Check family density by substituting 11 into the stated relation.

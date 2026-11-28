@@ -1,0 +1,189 @@
+DolDoc markup example, family tabular_text, variant 1:
+Code label	Value
+amber	1
+Total	18
+Generated markup family tabular_text sample 1; directive validation is recorded separately.
+
+DolDoc markup example, family tabular_text, variant 2:
+Code label	Value
+birch	2
+Total	19
+Generated markup family tabular_text sample 2; directive validation is recorded separately.
+
+DolDoc markup example, family tabular_text, variant 3:
+Code label	Value
+cobalt	3
+Total	20
+Generated markup family tabular_text sample 3; directive validation is recorded separately.
+
+DolDoc markup example, family tabular_text, variant 4:
+Code label	Value
+delta	4
+Total	21
+Generated markup family tabular_text sample 4; directive validation is recorded separately.
+
+DolDoc markup example, family tabular_text, variant 5:
+Code label	Value
+ember	5
+Total	22
+Generated markup family tabular_text sample 5; directive validation is recorded separately.
+
+DolDoc markup example, family tabular_text, variant 6:
+Code label	Value
+fern	6
+Total	23
+Generated markup family tabular_text sample 6; directive validation is recorded separately.
+
+DolDoc markup example, family tabular_text, variant 7:
+Code label	Value
+granite	7
+Total	24
+Generated markup family tabular_text sample 7; directive validation is recorded separately.
+
+DolDoc markup example, family tabular_text, variant 8:
+Code label	Value
+harbor	8
+Total	25
+Generated markup family tabular_text sample 8; directive validation is recorded separately.
+
+DolDoc markup example, family tabular_text, variant 9:
+Code label	Value
+indigo	9
+Total	26
+Generated markup family tabular_text sample 9; directive validation is recorded separately.
+
+DolDoc markup example, family tabular_text, variant 10:
+Code label	Value
+juniper	10
+Total	27
+Generated markup family tabular_text sample 10; directive validation is recorded separately.
+
+DolDoc markup example, family two_page_note, variant 1:
+Opening for sample 1.$PB$Closing for sample 1 describes amber.
+Generated markup family two_page_note sample 1; directive validation is recorded separately.
+
+DolDoc markup example, family two_page_note, variant 2:
+Opening for sample 2.$PB$Closing for sample 2 describes birch.
+Generated markup family two_page_note sample 2; directive validation is recorded separately.
+
+DolDoc markup example, family two_page_note, variant 3:
+Opening for sample 3.$PB$Closing for sample 3 describes cobalt.
+Generated markup family two_page_note sample 3; directive validation is recorded separately.
+
+DolDoc markup example, family two_page_note, variant 4:
+Opening for sample 4.$PB$Closing for sample 4 describes delta.
+Generated markup family two_page_note sample 4; directive validation is recorded separately.
+
+DolDoc markup example, family two_page_note, variant 5:
+Opening for sample 5.$PB$Closing for sample 5 describes ember.
+Generated markup family two_page_note sample 5; directive validation is recorded separately.
+
+DolDoc markup example, family two_page_note, variant 6:
+Opening for sample 6.$PB$Closing for sample 6 describes fern.
+Generated markup family two_page_note sample 6; directive validation is recorded separately.
+
+DolDoc markup example, family two_page_note, variant 7:
+Opening for sample 7.$PB$Closing for sample 7 describes granite.
+Generated markup family two_page_note sample 7; directive validation is recorded separately.
+
+DolDoc markup example, family two_page_note, variant 8:
+Opening for sample 8.$PB$Closing for sample 8 describes harbor.
+Generated markup family two_page_note sample 8; directive validation is recorded separately.
+
+DolDoc markup example, family two_page_note, variant 9:
+Opening for sample 9.$PB$Closing for sample 9 describes indigo.
+Generated markup family two_page_note sample 9; directive validation is recorded separately.
+
+DolDoc markup example, family two_page_note, variant 10:
+Opening for sample 10.$PB$Closing for sample 10 describes juniper.
+Generated markup family two_page_note sample 10; directive validation is recorded separately.
+
+DolDoc markup example, family document_heading, variant 1:
+$WW,1$$FG,5$$TX+CX,"Topic 19: amber"$$FG$$
+The document body explains sample 1 with a short, readable sentence.
+Generated markup family document_heading sample 1; directive validation is recorded separately.
+
+DolDoc markup example, family document_heading, variant 2:
+$WW,1$$FG,5$$TX+CX,"Topic 19: birch"$$FG$$
+The document body explains sample 2 with a short, readable sentence.
+Generated markup family document_heading sample 2; directive validation is recorded separately.
+
+DolDoc markup example, family document_heading, variant 3:
+$WW,1$$FG,5$$TX+CX,"Topic 19: cobalt"$$FG$$
+The document body explains sample 3 with a short, readable sentence.
+Generated markup family document_heading sample 3; directive validation is recorded separately.
+
+DolDoc markup example, family document_heading, variant 4:
+$WW,1$$FG,5$$TX+CX,"Topic 19: delta"$$FG$$
+The document body explains sample 4 with a short, readable sentence.
+Generated markup family document_heading sample 4; directive validation is recorded separately.
+
+DolDoc markup example, family document_heading, variant 5:
+$WW,1$$FG,5$$TX+CX,"Topic 19: ember"$$FG$$
+The document body explains sample 5 with a short, readable sentence.
+Generated markup family document_heading sample 5; directive validation is recorded separately.
+
+DolDoc markup example, family document_heading, variant 6:
+$WW,1$$FG,5$$TX+CX,"Topic 19: fern"$$FG$$
+The document body explains sample 6 with a short, readable sentence.
+Generated markup family document_heading sample 6; directive validation is recorded separately.
+
+DolDoc markup example, family document_heading, variant 7:
+$WW,1$$FG,5$$TX+CX,"Topic 19: granite"$$FG$$
+The document body explains sample 7 with a short, readable sentence.
+Generated markup family document_heading sample 7; directive validation is recorded separately.
+
+DolDoc markup example, family document_heading, variant 8:
+$WW,1$$FG,5$$TX+CX,"Topic 19: harbor"$$FG$$
+The document body explains sample 8 with a short, readable sentence.
+Generated markup family document_heading sample 8; directive validation is recorded separately.
+
+DolDoc markup example, family document_heading, variant 9:
+$WW,1$$FG,5$$TX+CX,"Topic 19: indigo"$$FG$$
+The document body explains sample 9 with a short, readable sentence.
+Generated markup family document_heading sample 9; directive validation is recorded separately.
+
+DolDoc markup example, family document_heading, variant 10:
+$WW,1$$FG,5$$TX+CX,"Topic 19: juniper"$$FG$$
+The document body explains sample 10 with a short, readable sentence.
+Generated markup family document_heading sample 10; directive validation is recorded separately.
+
+DolDoc markup example, family link_and_emphasis, variant 1:
+$LK,"Reference Node20Item01",A="FI::/V2/Node20Item01.DD"$ and $FG,6$status 1$FG$ are separate inline controls.
+Generated markup family link_and_emphasis sample 1; directive validation is recorded separately.
+
+DolDoc markup example, family link_and_emphasis, variant 2:
+$LK,"Reference Node20Item02",A="FI::/V2/Node20Item02.DD"$ and $FG,7$status 2$FG$ are separate inline controls.
+Generated markup family link_and_emphasis sample 2; directive validation is recorded separately.
+
+DolDoc markup example, family link_and_emphasis, variant 3:
+$LK,"Reference Node20Item03",A="FI::/V2/Node20Item03.DD"$ and $FG,1$status 3$FG$ are separate inline controls.
+Generated markup family link_and_emphasis sample 3; directive validation is recorded separately.
+
+DolDoc markup example, family link_and_emphasis, variant 4:
+$LK,"Reference Node20Item04",A="FI::/V2/Node20Item04.DD"$ and $FG,2$status 4$FG$ are separate inline controls.
+Generated markup family link_and_emphasis sample 4; directive validation is recorded separately.
+
+DolDoc markup example, family link_and_emphasis, variant 5:
+$LK,"Reference Node20Item05",A="FI::/V2/Node20Item05.DD"$ and $FG,3$status 5$FG$ are separate inline controls.
+Generated markup family link_and_emphasis sample 5; directive validation is recorded separately.
+
+DolDoc markup example, family link_and_emphasis, variant 6:
+$LK,"Reference Node20Item06",A="FI::/V2/Node20Item06.DD"$ and $FG,4$status 6$FG$ are separate inline controls.
+Generated markup family link_and_emphasis sample 6; directive validation is recorded separately.
+
+DolDoc markup example, family link_and_emphasis, variant 7:
+$LK,"Reference Node20Item07",A="FI::/V2/Node20Item07.DD"$ and $FG,5$status 7$FG$ are separate inline controls.
+Generated markup family link_and_emphasis sample 7; directive validation is recorded separately.
+
+DolDoc markup example, family link_and_emphasis, variant 8:
+$LK,"Reference Node20Item08",A="FI::/V2/Node20Item08.DD"$ and $FG,6$status 8$FG$ are separate inline controls.
+Generated markup family link_and_emphasis sample 8; directive validation is recorded separately.
+
+DolDoc markup example, family link_and_emphasis, variant 9:
+$LK,"Reference Node20Item09",A="FI::/V2/Node20Item09.DD"$ and $FG,7$status 9$FG$ are separate inline controls.
+Generated markup family link_and_emphasis sample 9; directive validation is recorded separately.
+
+DolDoc markup example, family link_and_emphasis, variant 10:
+$LK,"Reference Node20Item10",A="FI::/V2/Node20Item10.DD"$ and $FG,1$status 10$FG$ are separate inline controls.
+Generated markup family link_and_emphasis sample 10; directive validation is recorded separately.
