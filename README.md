@@ -5,7 +5,7 @@
 </p>
 <p align="center"><em>In memory of Terry A. Davis (1969–2018). Thank you for the curiosity and imagination you shared with the world. May the spirit of building from first principles continue to inspire the work that follows.</em></p>
 
-TERI is an independently trained language-model research project for original TempleOS. Its target inference engine is TempleLM, implemented in HolyC. TERI is a focused, free and open project; it is not designed or intended to compete with or substitute for other AI models or services.
+TERI is an independently trained language-model research project for original TempleOS. Its target inference engine is TempleLM, implemented in HolyC. TERI is a focused, free and open project. **TERI will never compete with any other AI model.** It is not an alternative or substitute for general AI models or services.
 
 TERI is an open-source, open-weight research project. Its goal is to make source, model weights, training and fine-tuning tools, and reproducible research independently usable and modifiable. TERI will not require accounts, cloud services, hosted inference, activation servers, or remote kill switches. Release artifacts will retain their own provenance and license records; unresolved rights in historical artifacts do not determine the release status of a separately built clean-room model.
 

@@ -3,7 +3,7 @@
 - Canonical TERI workspace: `D:\TERI`.
 - Official Git remote: `https://github.com/LarityLabs/TERI.git`; keep this as the sole remote unless the user explicitly changes it.
 - TERI is an independent Larity Labs project. Do not use, modify, or place TERI work inside the LARI workspace.
-- TERI is a free, open research project focused on TempleOS, HolyC, and DolDoc; it is not designed or intended to compete with or substitute for other AI models or services. Preserve that stated project scope in documentation and training-lineage reviews.
+- TERI is a free, open-source/open-weight research project focused on TempleOS, HolyC, and DolDoc. TERI will never compete with any other AI model and is not an alternative or substitute for general AI models or services. Preserve this permanent scope in documentation and training-lineage reviews.
 - `D:\Lari-workspace\TERI` is a preserved migration source only. Do not run training, builds, tests, AIWG workers, QEMU, or agents there. Keep it intact until the user separately authorizes cleanup.
 - Run all future commands, agents, training, exports, and tests from `D:\TERI`.
 - Preserve the supplied TERRY v0.0.3 archive and extracted historical artifacts byte for byte.

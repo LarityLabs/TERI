@@ -9,7 +9,7 @@ TERI (TempleOS Engine for Reasoning and Inference) is an open-source and open-we
 - Training and inference should remain reproducible with documented local tools and formats. Release instructions must disclose optional service requirements, costs, and limits.
 - TERI is independent from LARI. Keep repositories, workspaces, datasets, model artifacts, and runtime processes separate.
 - Report positive and negative findings, failed experiments, numerical checks, compatibility boundaries, and known model limitations. Distinguish verified Aiwnios inference from verified original TempleOS execution and from planned work.
-- TERI is a focused TempleOS/HolyC/DolDoc research project. It is not designed, marketed, or intended to compete with or substitute for other AI models or services; preserve this purpose in the project's research and training scope.
+- TERI is a free, open-source/open-weight TempleOS/HolyC/DolDoc research project. TERI will never compete with any other AI model and is not an alternative or substitute for general AI models or services; preserve this permanent purpose in the project's research and training scope.
 
 ## Artifact licensing
 
