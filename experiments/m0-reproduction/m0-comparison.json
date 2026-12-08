@@ -107,28 +107,28 @@
   "failed_checks": [],
   "inputs": {
     "actual_log": {
-      "path": "D:\\TERI\\experiments\\m0-reproduction\\aiwnios-run.log",
+      "path": ".\\experiments\\m0-reproduction\\aiwnios-run.log",
       "sha256": "C87571B4DC97EBE77DDC4A2EEDEE631FE14D2322C1A013C3A77C54BD06829466",
       "size_bytes": 4107
     },
     "checkpoint": {
-      "path": "D:\\TERI\\baseline\\TERRY-v003\\checkpoint.pt",
+      "path": ".\\baseline\\TERRY-v003\\checkpoint.pt",
       "sha256": "CC6FEB44131FD265A7A0BC12217827A4876D2C5E3557160CF7CC7D9F8EFF4591",
       "size_bytes": 2091189
     },
     "expected_metadata": {
-      "path": "D:\\TERI\\evaluation\\m0_expected_metadata.json",
+      "path": ".\\evaluation\\m0_expected_metadata.json",
       "sha256": "5AFD908ADD188285C6D33677963F49E6932AABF5DDE64E077A7DA20E210D905D",
       "size_bytes": 1226
     },
     "process_exit_code": 0,
     "reference": {
-      "path": "D:\\TERI\\baseline\\TERRY-v003\\reference.json",
+      "path": ".\\baseline\\TERRY-v003\\reference.json",
       "sha256": "0A6D2F1F89DB2C933C30F2595FBB57EDC0B643A5738796F1CF77575F8C527B91",
       "size_bytes": 3791
     },
     "weights": {
-      "path": "D:\\TERI\\baseline\\TERRY-v003\\terry.bin",
+      "path": ".\\baseline\\TERRY-v003\\terry.bin",
       "sha256": "F36D3E4103188FF78F34B4605F23AC928E9353265315009EA7B637E0FA076F96",
       "size_bytes": 1380352
     }
@@ -153,7 +153,7 @@
     "bytes_per_parameter": 8,
     "encoding": "IEEE-754 binary64, little-endian",
     "expected_parameter_count": 172544,
-    "path": "D:\\TERI\\baseline\\TERRY-v003\\terry.bin",
+    "path": ".\\baseline\\TERRY-v003\\terry.bin",
     "runtime_content_digest_attested": false,
     "runtime_reported_loaded_bytes": [
       1380352
@@ -161,6 +161,6 @@
     "sha256": "F36D3E4103188FF78F34B4605F23AC928E9353265315009EA7B637E0FA076F96",
     "size_bytes": 1380352
   },
-  "historical_execution_workspace": "D:\\Lari-workspace\\TERI",
-  "current_artifact_workspace": "D:\\TERI"
+  "historical_execution_workspace": "<preserved-migration-source>",
+  "current_artifact_workspace": "."
 }

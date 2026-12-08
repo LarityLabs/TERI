@@ -1,5 +1,5 @@
 {
-  "source_path": "D:\\TERI\\experiments\\m1-format-smoke\\TERRY-v003-fp32.teri",
+  "source_path": ".\\experiments\\m1-format-smoke\\TERRY-v003-fp32.teri",
   "size_bytes": 690256,
   "sha256": "66380B5E8EBF28134A3D18D602EB029F5E9FFFBA47872C6E8F8EE6FE8AFF4CE6",
   "magic_hex": "544552490D0A1A0A",

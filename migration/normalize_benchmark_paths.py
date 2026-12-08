@@ -5,15 +5,17 @@ from __future__ import annotations
 
 import json
 from pathlib import Path
+import re
 
 
-OLD = "D:\\Lari-workspace\\TERI"
-NEW = "D:\\TERI"
+OLD = "historical workspace (path omitted)"
+NEW = "."
+ROOT_PATTERN = re.compile(r"(?i)[A-Z]:[\\/](?:[^\\/]+[\\/])*TERI(?=[\\/]|$)")
 REPORT = Path(__file__).resolve().parents[1] / "experiments" / "m0-reproduction" / "aiwnios-benchmark.json"
 
 
 def replace_root(value: str) -> str:
-    return value.replace(OLD, NEW).replace(OLD.replace("\\", "/"), NEW.replace("\\", "/"))
+    return ROOT_PATTERN.sub(NEW, value)
 
 
 def main() -> None:
@@ -36,7 +38,7 @@ def main() -> None:
             ]
     report["path_migration_note"] = (
         "The original command arrays record the actual historical execution path. "
-        "Current artifact pointers and canonical_rerun_command values use D:\\TERI."
+        "Current artifact pointers and canonical_rerun_command values use repository-relative paths."
     )
     REPORT.write_text(json.dumps(report, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 

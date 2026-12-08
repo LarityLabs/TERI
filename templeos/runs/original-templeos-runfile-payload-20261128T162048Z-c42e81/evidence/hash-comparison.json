@@ -1,6 +1,6 @@
 [
   {
-    "path": "D:\\TERI\\templeos\\iso\\TempleOS_v5-03.ISO",
+    "path": ".\\templeos\\iso\\TempleOS_v5-03.ISO",
     "size_before": 17346560,
     "size_after": 17346560,
     "sha256_before": "3C68CA395D0B64F779F1FFA330E2685798B17862E3C36AE4E349537FD676B40B",
@@ -8,7 +8,7 @@
     "unchanged": true
   },
   {
-    "path": "D:\\TERI\\templeos\\runs\\original-templeos-runfile-payload-20261128T162048Z-c42e81\\teri-imapi-joliet.iso",
+    "path": ".\\templeos\\runs\\original-templeos-runfile-payload-20261128T162048Z-c42e81\\teri-imapi-joliet.iso",
     "size_before": 53248,
     "size_after": 53248,
     "sha256_before": "5F14D4BA3358EE465949F5F900491F78AA28814B0344B12FFA24A57F40DE4675",
@@ -16,7 +16,7 @@
     "unchanged": true
   },
   {
-    "path": "D:\\TERI\\templeos\\runs\\original-templeos-blkread-joliet-probe-20261128T074146-e70db2\\helper-fat32.raw",
+    "path": ".\\templeos\\runs\\original-templeos-blkread-joliet-probe-20261128T074146-e70db2\\helper-fat32.raw",
     "size_before": 67108864,
     "size_after": 67108864,
     "sha256_before": "7D9407DB8FEDF1A4518568663DF2C9A49EC01F6133748543D9D1C78B12FA4695",
@@ -24,7 +24,7 @@
     "unchanged": true
   },
   {
-    "path": "D:\\TERI\\templeos\\runs\\original-templeos-runfile-payload-20261128T162048Z-c42e81\\ISOPROBE.HC",
+    "path": ".\\templeos\\runs\\original-templeos-runfile-payload-20261128T162048Z-c42e81\\ISOPROBE.HC",
     "size_before": 2008,
     "size_after": 2008,
     "sha256_before": "7C26DBB5EAE823A9E62701DC9BD275A045001B83C05EABC26B5ADD2AEF8EB70A",
@@ -32,7 +32,7 @@
     "unchanged": true
   },
   {
-    "path": "D:\\TERI\\templeos\\runs\\original-templeos-runfile-payload-20261128T162048Z-c42e81\\helper-fat32-overlay.qcow2",
+    "path": ".\\templeos\\runs\\original-templeos-runfile-payload-20261128T162048Z-c42e81\\helper-fat32-overlay.qcow2",
     "size_before": 524288,
     "size_after": 524288,
     "sha256_before": "B2D1D96A44F87947167B9062DCABA8D650706A8552D3997819FF06D15D753A64",

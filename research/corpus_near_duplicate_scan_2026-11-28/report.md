@@ -1,7 +1,7 @@
 # Historical corpus cross-split byte-similarity scan
 
 **Date:** 2026-11-28  
-**Workspace:** `D:\TERI` only  
+**Workspace:** repository root only  
 **Scope:** Exhaustive raw-byte similarity screening between the 508 manifest-listed training files and 50 manifest-listed held-out files reconstructed in memory from `baseline/Aiwnios-main.zip`. No archive member was extracted to disk, and no archive, manifest, source file, shared status document, or checkpoint was modified. No training was run.
 
 ## Result
@@ -26,7 +26,7 @@ The preserved archive is `baseline/Aiwnios-main.zip`, SHA-256 `cd7def3296819e49c
 
 ## Reproduction record
 
-From `D:\TERI`, run:
+From the repository root, run:
 
 ```powershell
 python research\corpus_near_duplicate_scan_2026-11-28\scan.py

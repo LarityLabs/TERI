@@ -1,0 +1,1264 @@
+{
+    "schema_version":  1,
+    "campaign_id":  "TERI-ARCHITECTURE-BUDGET-V1-20261203",
+    "completed_runs":  12,
+    "total_runs":  12,
+    "runs":  [
+                 {
+                     "id":  "size-175k-seed20261203",
+                     "config_sha256":  "B4A35D203AE49CDDD93F816533028038CEF34F52361A18924E489F6A5C0E399E",
+                     "status":  "completed",
+                     "exit_code":  0,
+                     "started_utc":  null,
+                     "ended_utc":  "2026-12-03T07:41:30.2600363Z",
+                     "wall_seconds":  null,
+                     "peak_working_set_bytes":  null,
+                     "checkpoint_path":  "experiments/architecture-budget-v1-2026-12-03/runs/size-175k-seed20261203/checkpoints/checkpoint-100.pt",
+                     "checkpoint_sha256":  "A42AAD9B390801FDD4B9D0895DD0DDE26BF4779B8A8299CEA9DBF8588F582FC1",
+                     "metrics_path":  "experiments/architecture-budget-v1-2026-12-03/runs/size-175k-seed20261203/metrics.jsonl",
+                     "metrics_sha256":  "770E15DD97985BABDE8EE4A07F1E0751F24EC1863B20F26F27C2B00886EA629F",
+                     "trainer_result":  {
+                                            "checkpoint":  ".\\experiments\\architecture-budget-v1-2026-12-03\\runs\\size-175k-seed20261203\\checkpoints\\checkpoint-100.pt",
+                                            "checkpoint_sha256":  "A42AAD9B390801FDD4B9D0895DD0DDE26BF4779B8A8299CEA9DBF8588F582FC1",
+                                            "elapsed_seconds":  9.807919100000618,
+                                            "last_train_loss":  2.8317513465881348,
+                                            "last_validation_loss":  2.906792938709259,
+                                            "metrics_log":  ".\\experiments\\architecture-budget-v1-2026-12-03\\runs\\size-175k-seed20261203\\metrics.jsonl",
+                                            "parameters":  172544,
+                                            "runtime":  {
+                                                            "cuda_available":  false,
+                                                            "dataset_files":  {
+                                                                                  "final_eval":  [
+
+                                                                                                 ],
+                                                                                  "train":  [
+                                                                                                {
+                                                                                                    "bytes":  32347,
+                                                                                                    "path":  "training_data/train_general_language.txt",
+                                                                                                    "sha256":  "1591baf5d0239f4b8017b1c5ae48efe6d6138a8bfdf73d1066b7dfb63cc584dc"
+                                                                                                },
+                                                                                                {
+                                                                                                    "bytes":  20351,
+                                                                                                    "path":  "training_data/train_mathematics.txt",
+                                                                                                    "sha256":  "1219cface7b114db72bba54e10b5a63c912083351a459f33d6df567b54716569"
+                                                                                                },
+                                                                                                {
+                                                                                                    "bytes":  39034,
+                                                                                                    "path":  "training_data/train_programming.txt",
+                                                                                                    "sha256":  "b0a384b3efd958718c6882368bf60ff69c88e2c61b3e694432855a15294fbce7"
+                                                                                                },
+                                                                                                {
+                                                                                                    "bytes":  40264,
+                                                                                                    "path":  "training_data/train_holyc.txt",
+                                                                                                    "sha256":  "3b07ced6794624eb90e36b82d93691af1a0911db9c74c6faaadd627498f81868"
+                                                                                                },
+                                                                                                {
+                                                                                                    "bytes":  28586,
+                                                                                                    "path":  "training_data/train_doldoc.txt",
+                                                                                                    "sha256":  "ea7443125941e996354bb5ca5d0633428fee28ded9b5b61c95dd3b41fb6fd08c"
+                                                                                                }
+                                                                                            ],
+                                                                                  "validation":  [
+                                                                                                     {
+                                                                                                         "bytes":  10155,
+                                                                                                         "path":  "training_data/validation_general_language.txt",
+                                                                                                         "sha256":  "a5333ae9b1e765017e00e7d76f51ebfb65b989a09fff73ba889ec2624c158af5"
+                                                                                                     },
+                                                                                                     {
+                                                                                                         "bytes":  7785,
+                                                                                                         "path":  "training_data/validation_mathematics.txt",
+                                                                                                         "sha256":  "e3b35b2dcf3fa4dce2a023056c4a510c9e06bd133478156199ba1ac89cff8b25"
+                                                                                                     },
+                                                                                                     {
+                                                                                                         "bytes":  16598,
+                                                                                                         "path":  "training_data/validation_programming.txt",
+                                                                                                         "sha256":  "9d6d01b6df96a1eb3bb315e9adf924b93a8175bc1c886109b03fb921695f824b"
+                                                                                                     },
+                                                                                                     {
+                                                                                                         "bytes":  12826,
+                                                                                                         "path":  "training_data/validation_holyc.txt",
+                                                                                                         "sha256":  "c3dc392ff3dacaec4a0e28622c3f01ee7151e9bce55029cd2e2939cbcb804896"
+                                                                                                     },
+                                                                                                     {
+                                                                                                         "bytes":  9611,
+                                                                                                         "path":  "training_data/validation_doldoc.txt",
+                                                                                                         "sha256":  "53c8300496eb4b131f780ce38e1a618884b4e23bfed68b8d830ae82c2a9f55b2"
+                                                                                                     }
+                                                                                                 ]
+                                                                              },
+                                                            "dataset_manifest":  ".\\research\\cleanroom-synthetic-slice-v2-2026-11-28\\training-development-manifest.json",
+                                                            "dataset_manifest_sha256":  "40BAE0A476E7C5624B55138A23F7AD6A71C0C0446D0EC6722FAD1FA0D081401E",
+                                                            "device":  "cpu",
+                                                            "rocm_version":  null,
+                                                            "starting_step":  0,
+                                                            "torch_version":  "2.7.1+cpu"
+                                                        },
+                                            "status":  "completed",
+                                            "step":  100,
+                                            "token_positions":  102400
+                                        },
+                     "parse_error":  null,
+                     "stdout_path":  "experiments/architecture-budget-v1-2026-12-03/runs/size-175k-seed20261203/stdout.json",
+                     "stderr_path":  "experiments/architecture-budget-v1-2026-12-03/runs/size-175k-seed20261203/stderr.txt",
+                     "measurement_note":  "Recovered completed trainer result after the original summary writer failed; process wall time and peak working set were not retained."
+                 },
+                 {
+                     "id":  "size-175k-seed20261204",
+                     "config_sha256":  "0F221A4D5775BC89F31A9023188AE9108EE93ACD84E93F73133E8EAE96D85A37",
+                     "status":  "completed",
+                     "exit_code":  null,
+                     "started_utc":  "2026-12-03T07:43:34.6035383+00:00",
+                     "ended_utc":  "2026-12-03T07:43:49.5328912+00:00",
+                     "wall_seconds":  14.929,
+                     "peak_working_set_bytes":  null,
+                     "checkpoint_path":  "experiments/architecture-budget-v1-2026-12-03/runs/size-175k-seed20261204/checkpoints/checkpoint-100.pt",
+                     "checkpoint_sha256":  "D4911E031F21A711AAE70D495B85224C2CB8F1ECCF0C7574249D7C7E128DF937",
+                     "metrics_path":  "experiments/architecture-budget-v1-2026-12-03/runs/size-175k-seed20261204/metrics.jsonl",
+                     "metrics_sha256":  "80B6448D6EE49B74E7176ABC84BC96FEAB40FDAC1679CE6355670C2B1EF6A7F3",
+                     "trainer_result":  {
+                                            "checkpoint":  ".\\experiments\\architecture-budget-v1-2026-12-03\\runs\\size-175k-seed20261204\\checkpoints\\checkpoint-100.pt",
+                                            "checkpoint_sha256":  "D4911E031F21A711AAE70D495B85224C2CB8F1ECCF0C7574249D7C7E128DF937",
+                                            "elapsed_seconds":  4.47838049999973,
+                                            "last_train_loss":  2.810983896255493,
+                                            "last_validation_loss":  2.8046108782291412,
+                                            "metrics_log":  ".\\experiments\\architecture-budget-v1-2026-12-03\\runs\\size-175k-seed20261204\\metrics.jsonl",
+                                            "parameters":  172544,
+                                            "runtime":  {
+                                                            "cuda_available":  false,
+                                                            "dataset_files":  {
+                                                                                  "final_eval":  [
+
+                                                                                                 ],
+                                                                                  "train":  [
+                                                                                                {
+                                                                                                    "bytes":  32347,
+                                                                                                    "path":  "training_data/train_general_language.txt",
+                                                                                                    "sha256":  "1591baf5d0239f4b8017b1c5ae48efe6d6138a8bfdf73d1066b7dfb63cc584dc"
+                                                                                                },
+                                                                                                {
+                                                                                                    "bytes":  20351,
+                                                                                                    "path":  "training_data/train_mathematics.txt",
+                                                                                                    "sha256":  "1219cface7b114db72bba54e10b5a63c912083351a459f33d6df567b54716569"
+                                                                                                },
+                                                                                                {
+                                                                                                    "bytes":  39034,
+                                                                                                    "path":  "training_data/train_programming.txt",
+                                                                                                    "sha256":  "b0a384b3efd958718c6882368bf60ff69c88e2c61b3e694432855a15294fbce7"
+                                                                                                },
+                                                                                                {
+                                                                                                    "bytes":  40264,
+                                                                                                    "path":  "training_data/train_holyc.txt",
+                                                                                                    "sha256":  "3b07ced6794624eb90e36b82d93691af1a0911db9c74c6faaadd627498f81868"
+                                                                                                },
+                                                                                                {
+                                                                                                    "bytes":  28586,
+                                                                                                    "path":  "training_data/train_doldoc.txt",
+                                                                                                    "sha256":  "ea7443125941e996354bb5ca5d0633428fee28ded9b5b61c95dd3b41fb6fd08c"
+                                                                                                }
+                                                                                            ],
+                                                                                  "validation":  [
+                                                                                                     {
+                                                                                                         "bytes":  10155,
+                                                                                                         "path":  "training_data/validation_general_language.txt",
+                                                                                                         "sha256":  "a5333ae9b1e765017e00e7d76f51ebfb65b989a09fff73ba889ec2624c158af5"
+                                                                                                     },
+                                                                                                     {
+                                                                                                         "bytes":  7785,
+                                                                                                         "path":  "training_data/validation_mathematics.txt",
+                                                                                                         "sha256":  "e3b35b2dcf3fa4dce2a023056c4a510c9e06bd133478156199ba1ac89cff8b25"
+                                                                                                     },
+                                                                                                     {
+                                                                                                         "bytes":  16598,
+                                                                                                         "path":  "training_data/validation_programming.txt",
+                                                                                                         "sha256":  "9d6d01b6df96a1eb3bb315e9adf924b93a8175bc1c886109b03fb921695f824b"
+                                                                                                     },
+                                                                                                     {
+                                                                                                         "bytes":  12826,
+                                                                                                         "path":  "training_data/validation_holyc.txt",
+                                                                                                         "sha256":  "c3dc392ff3dacaec4a0e28622c3f01ee7151e9bce55029cd2e2939cbcb804896"
+                                                                                                     },
+                                                                                                     {
+                                                                                                         "bytes":  9611,
+                                                                                                         "path":  "training_data/validation_doldoc.txt",
+                                                                                                         "sha256":  "53c8300496eb4b131f780ce38e1a618884b4e23bfed68b8d830ae82c2a9f55b2"
+                                                                                                     }
+                                                                                                 ]
+                                                                              },
+                                                            "dataset_manifest":  ".\\research\\cleanroom-synthetic-slice-v2-2026-11-28\\training-development-manifest.json",
+                                                            "dataset_manifest_sha256":  "40BAE0A476E7C5624B55138A23F7AD6A71C0C0446D0EC6722FAD1FA0D081401E",
+                                                            "device":  "cpu",
+                                                            "rocm_version":  null,
+                                                            "starting_step":  0,
+                                                            "torch_version":  "2.7.1+cpu"
+                                                        },
+                                            "status":  "completed",
+                                            "step":  100,
+                                            "token_positions":  102400
+                                        },
+                     "parse_error":  null,
+                     "stdout_path":  "experiments/architecture-budget-v1-2026-12-03/runs/size-175k-seed20261204/stdout.json",
+                     "stderr_path":  "experiments/architecture-budget-v1-2026-12-03/runs/size-175k-seed20261204/stderr.txt",
+                     "measurement_note":  "Recovered trainer-completed output and matching checkpoint after process telemetry was incomplete; see stdout.json."
+                 },
+                 {
+                     "id":  "size-175k-seed20261205",
+                     "config_sha256":  "5D14DF664AE92F05AF1099FD8282DB95F4CE9C016268DAF359C40EB80A1430FF",
+                     "status":  "completed",
+                     "exit_code":  null,
+                     "started_utc":  "2026-12-03T07:51:14.0576824+00:00",
+                     "ended_utc":  "2026-12-03T07:51:28.9910533+00:00",
+                     "wall_seconds":  14.933,
+                     "peak_working_set_bytes":  290332672,
+                     "checkpoint_path":  "experiments/architecture-budget-v1-2026-12-03/runs/size-175k-seed20261205/checkpoints/checkpoint-100.pt",
+                     "checkpoint_sha256":  "E7D1FA717291B0924B1C0F050E30E95CD94CFADBB7A120D101C41F48AD7B2C7F",
+                     "metrics_path":  "experiments/architecture-budget-v1-2026-12-03/runs/size-175k-seed20261205/metrics.jsonl",
+                     "metrics_sha256":  "2C014E2B65A27F6646539041A0419064769F1A6D8F25BB9D27B60CC035600D7E",
+                     "trainer_result":  {
+                                            "checkpoint":  ".\\experiments\\architecture-budget-v1-2026-12-03\\runs\\size-175k-seed20261205\\checkpoints\\checkpoint-100.pt",
+                                            "checkpoint_sha256":  "E7D1FA717291B0924B1C0F050E30E95CD94CFADBB7A120D101C41F48AD7B2C7F",
+                                            "elapsed_seconds":  4.458490199999687,
+                                            "last_train_loss":  2.749068260192871,
+                                            "last_validation_loss":  2.826158106327057,
+                                            "metrics_log":  ".\\experiments\\architecture-budget-v1-2026-12-03\\runs\\size-175k-seed20261205\\metrics.jsonl",
+                                            "parameters":  172544,
+                                            "runtime":  {
+                                                            "cuda_available":  false,
+                                                            "dataset_files":  {
+                                                                                  "final_eval":  [
+
+                                                                                                 ],
+                                                                                  "train":  [
+                                                                                                {
+                                                                                                    "bytes":  32347,
+                                                                                                    "path":  "training_data/train_general_language.txt",
+                                                                                                    "sha256":  "1591baf5d0239f4b8017b1c5ae48efe6d6138a8bfdf73d1066b7dfb63cc584dc"
+                                                                                                },
+                                                                                                {
+                                                                                                    "bytes":  20351,
+                                                                                                    "path":  "training_data/train_mathematics.txt",
+                                                                                                    "sha256":  "1219cface7b114db72bba54e10b5a63c912083351a459f33d6df567b54716569"
+                                                                                                },
+                                                                                                {
+                                                                                                    "bytes":  39034,
+                                                                                                    "path":  "training_data/train_programming.txt",
+                                                                                                    "sha256":  "b0a384b3efd958718c6882368bf60ff69c88e2c61b3e694432855a15294fbce7"
+                                                                                                },
+                                                                                                {
+                                                                                                    "bytes":  40264,
+                                                                                                    "path":  "training_data/train_holyc.txt",
+                                                                                                    "sha256":  "3b07ced6794624eb90e36b82d93691af1a0911db9c74c6faaadd627498f81868"
+                                                                                                },
+                                                                                                {
+                                                                                                    "bytes":  28586,
+                                                                                                    "path":  "training_data/train_doldoc.txt",
+                                                                                                    "sha256":  "ea7443125941e996354bb5ca5d0633428fee28ded9b5b61c95dd3b41fb6fd08c"
+                                                                                                }
+                                                                                            ],
+                                                                                  "validation":  [
+                                                                                                     {
+                                                                                                         "bytes":  10155,
+                                                                                                         "path":  "training_data/validation_general_language.txt",
+                                                                                                         "sha256":  "a5333ae9b1e765017e00e7d76f51ebfb65b989a09fff73ba889ec2624c158af5"
+                                                                                                     },
+                                                                                                     {
+                                                                                                         "bytes":  7785,
+                                                                                                         "path":  "training_data/validation_mathematics.txt",
+                                                                                                         "sha256":  "e3b35b2dcf3fa4dce2a023056c4a510c9e06bd133478156199ba1ac89cff8b25"
+                                                                                                     },
+                                                                                                     {
+                                                                                                         "bytes":  16598,
+                                                                                                         "path":  "training_data/validation_programming.txt",
+                                                                                                         "sha256":  "9d6d01b6df96a1eb3bb315e9adf924b93a8175bc1c886109b03fb921695f824b"
+                                                                                                     },
+                                                                                                     {
+                                                                                                         "bytes":  12826,
+                                                                                                         "path":  "training_data/validation_holyc.txt",
+                                                                                                         "sha256":  "c3dc392ff3dacaec4a0e28622c3f01ee7151e9bce55029cd2e2939cbcb804896"
+                                                                                                     },
+                                                                                                     {
+                                                                                                         "bytes":  9611,
+                                                                                                         "path":  "training_data/validation_doldoc.txt",
+                                                                                                         "sha256":  "53c8300496eb4b131f780ce38e1a618884b4e23bfed68b8d830ae82c2a9f55b2"
+                                                                                                     }
+                                                                                                 ]
+                                                                              },
+                                                            "dataset_manifest":  ".\\research\\cleanroom-synthetic-slice-v2-2026-11-28\\training-development-manifest.json",
+                                                            "dataset_manifest_sha256":  "40BAE0A476E7C5624B55138A23F7AD6A71C0C0446D0EC6722FAD1FA0D081401E",
+                                                            "device":  "cpu",
+                                                            "rocm_version":  null,
+                                                            "starting_step":  0,
+                                                            "torch_version":  "2.7.1+cpu"
+                                                        },
+                                            "status":  "completed",
+                                            "step":  100,
+                                            "token_positions":  102400
+                                        },
+                     "process_memory":  {
+                                            "error":  null,
+                                            "peak_working_set_bytes":  290332672,
+                                            "sample_count":  206,
+                                            "sampling_interval_ms":  50,
+                                            "source":  "Windows GetProcessMemoryInfo",
+                                            "working_set_bytes_at_end":  288227328
+                                        },
+                     "parse_error":  null,
+                     "stdout_path":  "experiments/architecture-budget-v1-2026-12-03/runs/size-175k-seed20261205/stdout.json",
+                     "stderr_path":  "experiments/architecture-budget-v1-2026-12-03/runs/size-175k-seed20261205/stderr.txt",
+                     "measurement_note":  "Trainer status and checkpoint SHA-256 verify completion; Windows Start-Process did not return an exit code."
+                 },
+                 {
+                     "id":  "size-500k-seed20261203",
+                     "config_sha256":  "4ACF285DC9206AFD860B4E2D529528046515AA29F5726336A1BD649222034573",
+                     "status":  "completed",
+                     "exit_code":  null,
+                     "started_utc":  "2026-12-03T07:51:39.6073921+00:00",
+                     "ended_utc":  "2026-12-03T07:52:01.1016718+00:00",
+                     "wall_seconds":  21.494,
+                     "peak_working_set_bytes":  306024448,
+                     "checkpoint_path":  "experiments/architecture-budget-v1-2026-12-03/runs/size-500k-seed20261203/checkpoints/checkpoint-100.pt",
+                     "checkpoint_sha256":  "22B8A043C240C6C92013A262D57A5187EB389607510EF905E5F70FC62D470548",
+                     "metrics_path":  "experiments/architecture-budget-v1-2026-12-03/runs/size-500k-seed20261203/metrics.jsonl",
+                     "metrics_sha256":  "93F8773C050CDD8B2027915B13EE2F5250603EB8CE1FCF96A0715F597EC8430F",
+                     "trainer_result":  {
+                                            "checkpoint":  ".\\experiments\\architecture-budget-v1-2026-12-03\\runs\\size-500k-seed20261203\\checkpoints\\checkpoint-100.pt",
+                                            "checkpoint_sha256":  "22B8A043C240C6C92013A262D57A5187EB389607510EF905E5F70FC62D470548",
+                                            "elapsed_seconds":  10.59290350000083,
+                                            "last_train_loss":  2.649014472961426,
+                                            "last_validation_loss":  2.735661953687668,
+                                            "metrics_log":  ".\\experiments\\architecture-budget-v1-2026-12-03\\runs\\size-500k-seed20261203\\metrics.jsonl",
+                                            "parameters":  473888,
+                                            "runtime":  {
+                                                            "cuda_available":  false,
+                                                            "dataset_files":  {
+                                                                                  "final_eval":  [
+
+                                                                                                 ],
+                                                                                  "train":  [
+                                                                                                {
+                                                                                                    "bytes":  32347,
+                                                                                                    "path":  "training_data/train_general_language.txt",
+                                                                                                    "sha256":  "1591baf5d0239f4b8017b1c5ae48efe6d6138a8bfdf73d1066b7dfb63cc584dc"
+                                                                                                },
+                                                                                                {
+                                                                                                    "bytes":  20351,
+                                                                                                    "path":  "training_data/train_mathematics.txt",
+                                                                                                    "sha256":  "1219cface7b114db72bba54e10b5a63c912083351a459f33d6df567b54716569"
+                                                                                                },
+                                                                                                {
+                                                                                                    "bytes":  39034,
+                                                                                                    "path":  "training_data/train_programming.txt",
+                                                                                                    "sha256":  "b0a384b3efd958718c6882368bf60ff69c88e2c61b3e694432855a15294fbce7"
+                                                                                                },
+                                                                                                {
+                                                                                                    "bytes":  40264,
+                                                                                                    "path":  "training_data/train_holyc.txt",
+                                                                                                    "sha256":  "3b07ced6794624eb90e36b82d93691af1a0911db9c74c6faaadd627498f81868"
+                                                                                                },
+                                                                                                {
+                                                                                                    "bytes":  28586,
+                                                                                                    "path":  "training_data/train_doldoc.txt",
+                                                                                                    "sha256":  "ea7443125941e996354bb5ca5d0633428fee28ded9b5b61c95dd3b41fb6fd08c"
+                                                                                                }
+                                                                                            ],
+                                                                                  "validation":  [
+                                                                                                     {
+                                                                                                         "bytes":  10155,
+                                                                                                         "path":  "training_data/validation_general_language.txt",
+                                                                                                         "sha256":  "a5333ae9b1e765017e00e7d76f51ebfb65b989a09fff73ba889ec2624c158af5"
+                                                                                                     },
+                                                                                                     {
+                                                                                                         "bytes":  7785,
+                                                                                                         "path":  "training_data/validation_mathematics.txt",
+                                                                                                         "sha256":  "e3b35b2dcf3fa4dce2a023056c4a510c9e06bd133478156199ba1ac89cff8b25"
+                                                                                                     },
+                                                                                                     {
+                                                                                                         "bytes":  16598,
+                                                                                                         "path":  "training_data/validation_programming.txt",
+                                                                                                         "sha256":  "9d6d01b6df96a1eb3bb315e9adf924b93a8175bc1c886109b03fb921695f824b"
+                                                                                                     },
+                                                                                                     {
+                                                                                                         "bytes":  12826,
+                                                                                                         "path":  "training_data/validation_holyc.txt",
+                                                                                                         "sha256":  "c3dc392ff3dacaec4a0e28622c3f01ee7151e9bce55029cd2e2939cbcb804896"
+                                                                                                     },
+                                                                                                     {
+                                                                                                         "bytes":  9611,
+                                                                                                         "path":  "training_data/validation_doldoc.txt",
+                                                                                                         "sha256":  "53c8300496eb4b131f780ce38e1a618884b4e23bfed68b8d830ae82c2a9f55b2"
+                                                                                                     }
+                                                                                                 ]
+                                                                              },
+                                                            "dataset_manifest":  ".\\research\\cleanroom-synthetic-slice-v2-2026-11-28\\training-development-manifest.json",
+                                                            "dataset_manifest_sha256":  "40BAE0A476E7C5624B55138A23F7AD6A71C0C0446D0EC6722FAD1FA0D081401E",
+                                                            "device":  "cpu",
+                                                            "rocm_version":  null,
+                                                            "starting_step":  0,
+                                                            "torch_version":  "2.7.1+cpu"
+                                                        },
+                                            "status":  "completed",
+                                            "step":  100,
+                                            "token_positions":  102400
+                                        },
+                     "process_memory":  {
+                                            "error":  null,
+                                            "peak_working_set_bytes":  306024448,
+                                            "sample_count":  306,
+                                            "sampling_interval_ms":  50,
+                                            "source":  "Windows GetProcessMemoryInfo",
+                                            "working_set_bytes_at_end":  300302336
+                                        },
+                     "parse_error":  null,
+                     "stdout_path":  "experiments/architecture-budget-v1-2026-12-03/runs/size-500k-seed20261203/stdout.json",
+                     "stderr_path":  "experiments/architecture-budget-v1-2026-12-03/runs/size-500k-seed20261203/stderr.txt",
+                     "measurement_note":  "Trainer status and checkpoint SHA-256 verify completion; Windows Start-Process did not return an exit code."
+                 },
+                 {
+                     "id":  "size-500k-seed20261204",
+                     "config_sha256":  "7931EDEE4A84DDFEBB74AC6C5C6FBFD90BB223B984A8968F856A309A7C6992A5",
+                     "status":  "completed",
+                     "exit_code":  null,
+                     "started_utc":  "2026-12-03T07:52:01.4070158+00:00",
+                     "ended_utc":  "2026-12-03T07:52:24.6092203+00:00",
+                     "wall_seconds":  23.202,
+                     "peak_working_set_bytes":  306376704,
+                     "checkpoint_path":  "experiments/architecture-budget-v1-2026-12-03/runs/size-500k-seed20261204/checkpoints/checkpoint-100.pt",
+                     "checkpoint_sha256":  "167BD11559479F46639885DF92DFC65EE5398B903C68EEA998C34E184DB48446",
+                     "metrics_path":  "experiments/architecture-budget-v1-2026-12-03/runs/size-500k-seed20261204/metrics.jsonl",
+                     "metrics_sha256":  "E303F8B33DE41AE1AA56A7AE5F53433ADA9FE35AFC55EE4CEC98A49D62CE0508",
+                     "trainer_result":  {
+                                            "checkpoint":  ".\\experiments\\architecture-budget-v1-2026-12-03\\runs\\size-500k-seed20261204\\checkpoints\\checkpoint-100.pt",
+                                            "checkpoint_sha256":  "167BD11559479F46639885DF92DFC65EE5398B903C68EEA998C34E184DB48446",
+                                            "elapsed_seconds":  10.82621190000009,
+                                            "last_train_loss":  2.641848087310791,
+                                            "last_validation_loss":  2.652426540851593,
+                                            "metrics_log":  ".\\experiments\\architecture-budget-v1-2026-12-03\\runs\\size-500k-seed20261204\\metrics.jsonl",
+                                            "parameters":  473888,
+                                            "runtime":  {
+                                                            "cuda_available":  false,
+                                                            "dataset_files":  {
+                                                                                  "final_eval":  [
+
+                                                                                                 ],
+                                                                                  "train":  [
+                                                                                                {
+                                                                                                    "bytes":  32347,
+                                                                                                    "path":  "training_data/train_general_language.txt",
+                                                                                                    "sha256":  "1591baf5d0239f4b8017b1c5ae48efe6d6138a8bfdf73d1066b7dfb63cc584dc"
+                                                                                                },
+                                                                                                {
+                                                                                                    "bytes":  20351,
+                                                                                                    "path":  "training_data/train_mathematics.txt",
+                                                                                                    "sha256":  "1219cface7b114db72bba54e10b5a63c912083351a459f33d6df567b54716569"
+                                                                                                },
+                                                                                                {
+                                                                                                    "bytes":  39034,
+                                                                                                    "path":  "training_data/train_programming.txt",
+                                                                                                    "sha256":  "b0a384b3efd958718c6882368bf60ff69c88e2c61b3e694432855a15294fbce7"
+                                                                                                },
+                                                                                                {
+                                                                                                    "bytes":  40264,
+                                                                                                    "path":  "training_data/train_holyc.txt",
+                                                                                                    "sha256":  "3b07ced6794624eb90e36b82d93691af1a0911db9c74c6faaadd627498f81868"
+                                                                                                },
+                                                                                                {
+                                                                                                    "bytes":  28586,
+                                                                                                    "path":  "training_data/train_doldoc.txt",
+                                                                                                    "sha256":  "ea7443125941e996354bb5ca5d0633428fee28ded9b5b61c95dd3b41fb6fd08c"
+                                                                                                }
+                                                                                            ],
+                                                                                  "validation":  [
+                                                                                                     {
+                                                                                                         "bytes":  10155,
+                                                                                                         "path":  "training_data/validation_general_language.txt",
+                                                                                                         "sha256":  "a5333ae9b1e765017e00e7d76f51ebfb65b989a09fff73ba889ec2624c158af5"
+                                                                                                     },
+                                                                                                     {
+                                                                                                         "bytes":  7785,
+                                                                                                         "path":  "training_data/validation_mathematics.txt",
+                                                                                                         "sha256":  "e3b35b2dcf3fa4dce2a023056c4a510c9e06bd133478156199ba1ac89cff8b25"
+                                                                                                     },
+                                                                                                     {
+                                                                                                         "bytes":  16598,
+                                                                                                         "path":  "training_data/validation_programming.txt",
+                                                                                                         "sha256":  "9d6d01b6df96a1eb3bb315e9adf924b93a8175bc1c886109b03fb921695f824b"
+                                                                                                     },
+                                                                                                     {
+                                                                                                         "bytes":  12826,
+                                                                                                         "path":  "training_data/validation_holyc.txt",
+                                                                                                         "sha256":  "c3dc392ff3dacaec4a0e28622c3f01ee7151e9bce55029cd2e2939cbcb804896"
+                                                                                                     },
+                                                                                                     {
+                                                                                                         "bytes":  9611,
+                                                                                                         "path":  "training_data/validation_doldoc.txt",
+                                                                                                         "sha256":  "53c8300496eb4b131f780ce38e1a618884b4e23bfed68b8d830ae82c2a9f55b2"
+                                                                                                     }
+                                                                                                 ]
+                                                                              },
+                                                            "dataset_manifest":  ".\\research\\cleanroom-synthetic-slice-v2-2026-11-28\\training-development-manifest.json",
+                                                            "dataset_manifest_sha256":  "40BAE0A476E7C5624B55138A23F7AD6A71C0C0446D0EC6722FAD1FA0D081401E",
+                                                            "device":  "cpu",
+                                                            "rocm_version":  null,
+                                                            "starting_step":  0,
+                                                            "torch_version":  "2.7.1+cpu"
+                                                        },
+                                            "status":  "completed",
+                                            "step":  100,
+                                            "token_positions":  102400
+                                        },
+                     "process_memory":  {
+                                            "error":  null,
+                                            "peak_working_set_bytes":  306376704,
+                                            "sample_count":  334,
+                                            "sampling_interval_ms":  50,
+                                            "source":  "Windows GetProcessMemoryInfo",
+                                            "working_set_bytes_at_end":  300658688
+                                        },
+                     "parse_error":  null,
+                     "stdout_path":  "experiments/architecture-budget-v1-2026-12-03/runs/size-500k-seed20261204/stdout.json",
+                     "stderr_path":  "experiments/architecture-budget-v1-2026-12-03/runs/size-500k-seed20261204/stderr.txt",
+                     "measurement_note":  "Trainer status and checkpoint SHA-256 verify completion; Windows Start-Process did not return an exit code."
+                 },
+                 {
+                     "id":  "size-500k-seed20261205",
+                     "config_sha256":  "959D93B2CEF014A75471F35D35E1D65282FD42D2F9C09B949D8DF9513887C218",
+                     "status":  "completed",
+                     "exit_code":  null,
+                     "started_utc":  "2026-12-03T07:52:24.7249785+00:00",
+                     "ended_utc":  "2026-12-03T07:52:46.5554569+00:00",
+                     "wall_seconds":  21.83,
+                     "peak_working_set_bytes":  305467392,
+                     "checkpoint_path":  "experiments/architecture-budget-v1-2026-12-03/runs/size-500k-seed20261205/checkpoints/checkpoint-100.pt",
+                     "checkpoint_sha256":  "67BDE8D6480BD9BA71E06D87A1FAC1CF721F4486A8C11A770EC19DCEC79CC931",
+                     "metrics_path":  "experiments/architecture-budget-v1-2026-12-03/runs/size-500k-seed20261205/metrics.jsonl",
+                     "metrics_sha256":  "9223F1C5B19790D71BA3432A73947EC96259A650F07E2052AE5C41D52F450C4F",
+                     "trainer_result":  {
+                                            "checkpoint":  ".\\experiments\\architecture-budget-v1-2026-12-03\\runs\\size-500k-seed20261205\\checkpoints\\checkpoint-100.pt",
+                                            "checkpoint_sha256":  "67BDE8D6480BD9BA71E06D87A1FAC1CF721F4486A8C11A770EC19DCEC79CC931",
+                                            "elapsed_seconds":  10.08060790000036,
+                                            "last_train_loss":  2.510321855545044,
+                                            "last_validation_loss":  2.648433595895767,
+                                            "metrics_log":  ".\\experiments\\architecture-budget-v1-2026-12-03\\runs\\size-500k-seed20261205\\metrics.jsonl",
+                                            "parameters":  473888,
+                                            "runtime":  {
+                                                            "cuda_available":  false,
+                                                            "dataset_files":  {
+                                                                                  "final_eval":  [
+
+                                                                                                 ],
+                                                                                  "train":  [
+                                                                                                {
+                                                                                                    "bytes":  32347,
+                                                                                                    "path":  "training_data/train_general_language.txt",
+                                                                                                    "sha256":  "1591baf5d0239f4b8017b1c5ae48efe6d6138a8bfdf73d1066b7dfb63cc584dc"
+                                                                                                },
+                                                                                                {
+                                                                                                    "bytes":  20351,
+                                                                                                    "path":  "training_data/train_mathematics.txt",
+                                                                                                    "sha256":  "1219cface7b114db72bba54e10b5a63c912083351a459f33d6df567b54716569"
+                                                                                                },
+                                                                                                {
+                                                                                                    "bytes":  39034,
+                                                                                                    "path":  "training_data/train_programming.txt",
+                                                                                                    "sha256":  "b0a384b3efd958718c6882368bf60ff69c88e2c61b3e694432855a15294fbce7"
+                                                                                                },
+                                                                                                {
+                                                                                                    "bytes":  40264,
+                                                                                                    "path":  "training_data/train_holyc.txt",
+                                                                                                    "sha256":  "3b07ced6794624eb90e36b82d93691af1a0911db9c74c6faaadd627498f81868"
+                                                                                                },
+                                                                                                {
+                                                                                                    "bytes":  28586,
+                                                                                                    "path":  "training_data/train_doldoc.txt",
+                                                                                                    "sha256":  "ea7443125941e996354bb5ca5d0633428fee28ded9b5b61c95dd3b41fb6fd08c"
+                                                                                                }
+                                                                                            ],
+                                                                                  "validation":  [
+                                                                                                     {
+                                                                                                         "bytes":  10155,
+                                                                                                         "path":  "training_data/validation_general_language.txt",
+                                                                                                         "sha256":  "a5333ae9b1e765017e00e7d76f51ebfb65b989a09fff73ba889ec2624c158af5"
+                                                                                                     },
+                                                                                                     {
+                                                                                                         "bytes":  7785,
+                                                                                                         "path":  "training_data/validation_mathematics.txt",
+                                                                                                         "sha256":  "e3b35b2dcf3fa4dce2a023056c4a510c9e06bd133478156199ba1ac89cff8b25"
+                                                                                                     },
+                                                                                                     {
+                                                                                                         "bytes":  16598,
+                                                                                                         "path":  "training_data/validation_programming.txt",
+                                                                                                         "sha256":  "9d6d01b6df96a1eb3bb315e9adf924b93a8175bc1c886109b03fb921695f824b"
+                                                                                                     },
+                                                                                                     {
+                                                                                                         "bytes":  12826,
+                                                                                                         "path":  "training_data/validation_holyc.txt",
+                                                                                                         "sha256":  "c3dc392ff3dacaec4a0e28622c3f01ee7151e9bce55029cd2e2939cbcb804896"
+                                                                                                     },
+                                                                                                     {
+                                                                                                         "bytes":  9611,
+                                                                                                         "path":  "training_data/validation_doldoc.txt",
+                                                                                                         "sha256":  "53c8300496eb4b131f780ce38e1a618884b4e23bfed68b8d830ae82c2a9f55b2"
+                                                                                                     }
+                                                                                                 ]
+                                                                              },
+                                                            "dataset_manifest":  ".\\research\\cleanroom-synthetic-slice-v2-2026-11-28\\training-development-manifest.json",
+                                                            "dataset_manifest_sha256":  "40BAE0A476E7C5624B55138A23F7AD6A71C0C0446D0EC6722FAD1FA0D081401E",
+                                                            "device":  "cpu",
+                                                            "rocm_version":  null,
+                                                            "starting_step":  0,
+                                                            "torch_version":  "2.7.1+cpu"
+                                                        },
+                                            "status":  "completed",
+                                            "step":  100,
+                                            "token_positions":  102400
+                                        },
+                     "process_memory":  {
+                                            "error":  null,
+                                            "peak_working_set_bytes":  305467392,
+                                            "sample_count":  315,
+                                            "sampling_interval_ms":  50,
+                                            "source":  "Windows GetProcessMemoryInfo",
+                                            "working_set_bytes_at_end":  299749376
+                                        },
+                     "parse_error":  null,
+                     "stdout_path":  "experiments/architecture-budget-v1-2026-12-03/runs/size-500k-seed20261205/stdout.json",
+                     "stderr_path":  "experiments/architecture-budget-v1-2026-12-03/runs/size-500k-seed20261205/stderr.txt",
+                     "measurement_note":  "Trainer status and checkpoint SHA-256 verify completion; Windows Start-Process did not return an exit code."
+                 },
+                 {
+                     "id":  "size-1500k-seed20261203",
+                     "config_sha256":  "9B9708E4F7F0D6C81B1C1BF51B052252B3500FABC94CFE5685B250CBCA57BD11",
+                     "status":  "completed",
+                     "exit_code":  null,
+                     "started_utc":  "2026-12-03T07:52:46.6635339+00:00",
+                     "ended_utc":  "2026-12-03T07:53:26.9553698+00:00",
+                     "wall_seconds":  40.292,
+                     "peak_working_set_bytes":  343719936,
+                     "checkpoint_path":  "experiments/architecture-budget-v1-2026-12-03/runs/size-1500k-seed20261203/checkpoints/checkpoint-100.pt",
+                     "checkpoint_sha256":  "3CE18ECF8A447CEDA253AA14D428CEF78DDC69718A62A49482E10233221EE5A0",
+                     "metrics_path":  "experiments/architecture-budget-v1-2026-12-03/runs/size-1500k-seed20261203/metrics.jsonl",
+                     "metrics_sha256":  "39989F30140BED7BFC42C265BE19820CABCA0069FD93930857D0E08775A12E40",
+                     "trainer_result":  {
+                                            "checkpoint":  ".\\experiments\\architecture-budget-v1-2026-12-03\\runs\\size-1500k-seed20261203\\checkpoints\\checkpoint-100.pt",
+                                            "checkpoint_sha256":  "3CE18ECF8A447CEDA253AA14D428CEF78DDC69718A62A49482E10233221EE5A0",
+                                            "elapsed_seconds":  29.962651200000437,
+                                            "last_train_loss":  2.48319411277771,
+                                            "last_validation_loss":  2.600720465183258,
+                                            "metrics_log":  ".\\experiments\\architecture-budget-v1-2026-12-03\\runs\\size-1500k-seed20261203\\metrics.jsonl",
+                                            "parameters":  1518944,
+                                            "runtime":  {
+                                                            "cuda_available":  false,
+                                                            "dataset_files":  {
+                                                                                  "final_eval":  [
+
+                                                                                                 ],
+                                                                                  "train":  [
+                                                                                                {
+                                                                                                    "bytes":  32347,
+                                                                                                    "path":  "training_data/train_general_language.txt",
+                                                                                                    "sha256":  "1591baf5d0239f4b8017b1c5ae48efe6d6138a8bfdf73d1066b7dfb63cc584dc"
+                                                                                                },
+                                                                                                {
+                                                                                                    "bytes":  20351,
+                                                                                                    "path":  "training_data/train_mathematics.txt",
+                                                                                                    "sha256":  "1219cface7b114db72bba54e10b5a63c912083351a459f33d6df567b54716569"
+                                                                                                },
+                                                                                                {
+                                                                                                    "bytes":  39034,
+                                                                                                    "path":  "training_data/train_programming.txt",
+                                                                                                    "sha256":  "b0a384b3efd958718c6882368bf60ff69c88e2c61b3e694432855a15294fbce7"
+                                                                                                },
+                                                                                                {
+                                                                                                    "bytes":  40264,
+                                                                                                    "path":  "training_data/train_holyc.txt",
+                                                                                                    "sha256":  "3b07ced6794624eb90e36b82d93691af1a0911db9c74c6faaadd627498f81868"
+                                                                                                },
+                                                                                                {
+                                                                                                    "bytes":  28586,
+                                                                                                    "path":  "training_data/train_doldoc.txt",
+                                                                                                    "sha256":  "ea7443125941e996354bb5ca5d0633428fee28ded9b5b61c95dd3b41fb6fd08c"
+                                                                                                }
+                                                                                            ],
+                                                                                  "validation":  [
+                                                                                                     {
+                                                                                                         "bytes":  10155,
+                                                                                                         "path":  "training_data/validation_general_language.txt",
+                                                                                                         "sha256":  "a5333ae9b1e765017e00e7d76f51ebfb65b989a09fff73ba889ec2624c158af5"
+                                                                                                     },
+                                                                                                     {
+                                                                                                         "bytes":  7785,
+                                                                                                         "path":  "training_data/validation_mathematics.txt",
+                                                                                                         "sha256":  "e3b35b2dcf3fa4dce2a023056c4a510c9e06bd133478156199ba1ac89cff8b25"
+                                                                                                     },
+                                                                                                     {
+                                                                                                         "bytes":  16598,
+                                                                                                         "path":  "training_data/validation_programming.txt",
+                                                                                                         "sha256":  "9d6d01b6df96a1eb3bb315e9adf924b93a8175bc1c886109b03fb921695f824b"
+                                                                                                     },
+                                                                                                     {
+                                                                                                         "bytes":  12826,
+                                                                                                         "path":  "training_data/validation_holyc.txt",
+                                                                                                         "sha256":  "c3dc392ff3dacaec4a0e28622c3f01ee7151e9bce55029cd2e2939cbcb804896"
+                                                                                                     },
+                                                                                                     {
+                                                                                                         "bytes":  9611,
+                                                                                                         "path":  "training_data/validation_doldoc.txt",
+                                                                                                         "sha256":  "53c8300496eb4b131f780ce38e1a618884b4e23bfed68b8d830ae82c2a9f55b2"
+                                                                                                     }
+                                                                                                 ]
+                                                                              },
+                                                            "dataset_manifest":  ".\\research\\cleanroom-synthetic-slice-v2-2026-11-28\\training-development-manifest.json",
+                                                            "dataset_manifest_sha256":  "40BAE0A476E7C5624B55138A23F7AD6A71C0C0446D0EC6722FAD1FA0D081401E",
+                                                            "device":  "cpu",
+                                                            "rocm_version":  null,
+                                                            "starting_step":  0,
+                                                            "torch_version":  "2.7.1+cpu"
+                                                        },
+                                            "status":  "completed",
+                                            "step":  100,
+                                            "token_positions":  102400
+                                        },
+                     "process_memory":  {
+                                            "error":  null,
+                                            "peak_working_set_bytes":  343719936,
+                                            "sample_count":  613,
+                                            "sampling_interval_ms":  50,
+                                            "source":  "Windows GetProcessMemoryInfo",
+                                            "working_set_bytes_at_end":  325464064
+                                        },
+                     "parse_error":  null,
+                     "stdout_path":  "experiments/architecture-budget-v1-2026-12-03/runs/size-1500k-seed20261203/stdout.json",
+                     "stderr_path":  "experiments/architecture-budget-v1-2026-12-03/runs/size-1500k-seed20261203/stderr.txt",
+                     "measurement_note":  "Trainer status and checkpoint SHA-256 verify completion; Windows Start-Process did not return an exit code."
+                 },
+                 {
+                     "id":  "size-1500k-seed20261204",
+                     "config_sha256":  "AA14987FE6C3ABFBE785B00BAEF21EE1535C344E978616D0727ECA885F87AD80",
+                     "status":  "completed",
+                     "exit_code":  null,
+                     "started_utc":  "2026-12-03T07:53:27.1230162+00:00",
+                     "ended_utc":  "2026-12-03T07:54:07.3874651+00:00",
+                     "wall_seconds":  40.264,
+                     "peak_working_set_bytes":  343228416,
+                     "checkpoint_path":  "experiments/architecture-budget-v1-2026-12-03/runs/size-1500k-seed20261204/checkpoints/checkpoint-100.pt",
+                     "checkpoint_sha256":  "7B1C372207628F2D37CD745747D960F156407BEC65080B405FF06B033343CEC1",
+                     "metrics_path":  "experiments/architecture-budget-v1-2026-12-03/runs/size-1500k-seed20261204/metrics.jsonl",
+                     "metrics_sha256":  "8C9E7453B887330DE67ED0D9DE9D04768B1F5184C51D988A107C48CC329953C4",
+                     "trainer_result":  {
+                                            "checkpoint":  ".\\experiments\\architecture-budget-v1-2026-12-03\\runs\\size-1500k-seed20261204\\checkpoints\\checkpoint-100.pt",
+                                            "checkpoint_sha256":  "7B1C372207628F2D37CD745747D960F156407BEC65080B405FF06B033343CEC1",
+                                            "elapsed_seconds":  29.045041100000162,
+                                            "last_train_loss":  2.4592783451080322,
+                                            "last_validation_loss":  2.532184422016144,
+                                            "metrics_log":  ".\\experiments\\architecture-budget-v1-2026-12-03\\runs\\size-1500k-seed20261204\\metrics.jsonl",
+                                            "parameters":  1518944,
+                                            "runtime":  {
+                                                            "cuda_available":  false,
+                                                            "dataset_files":  {
+                                                                                  "final_eval":  [
+
+                                                                                                 ],
+                                                                                  "train":  [
+                                                                                                {
+                                                                                                    "bytes":  32347,
+                                                                                                    "path":  "training_data/train_general_language.txt",
+                                                                                                    "sha256":  "1591baf5d0239f4b8017b1c5ae48efe6d6138a8bfdf73d1066b7dfb63cc584dc"
+                                                                                                },
+                                                                                                {
+                                                                                                    "bytes":  20351,
+                                                                                                    "path":  "training_data/train_mathematics.txt",
+                                                                                                    "sha256":  "1219cface7b114db72bba54e10b5a63c912083351a459f33d6df567b54716569"
+                                                                                                },
+                                                                                                {
+                                                                                                    "bytes":  39034,
+                                                                                                    "path":  "training_data/train_programming.txt",
+                                                                                                    "sha256":  "b0a384b3efd958718c6882368bf60ff69c88e2c61b3e694432855a15294fbce7"
+                                                                                                },
+                                                                                                {
+                                                                                                    "bytes":  40264,
+                                                                                                    "path":  "training_data/train_holyc.txt",
+                                                                                                    "sha256":  "3b07ced6794624eb90e36b82d93691af1a0911db9c74c6faaadd627498f81868"
+                                                                                                },
+                                                                                                {
+                                                                                                    "bytes":  28586,
+                                                                                                    "path":  "training_data/train_doldoc.txt",
+                                                                                                    "sha256":  "ea7443125941e996354bb5ca5d0633428fee28ded9b5b61c95dd3b41fb6fd08c"
+                                                                                                }
+                                                                                            ],
+                                                                                  "validation":  [
+                                                                                                     {
+                                                                                                         "bytes":  10155,
+                                                                                                         "path":  "training_data/validation_general_language.txt",
+                                                                                                         "sha256":  "a5333ae9b1e765017e00e7d76f51ebfb65b989a09fff73ba889ec2624c158af5"
+                                                                                                     },
+                                                                                                     {
+                                                                                                         "bytes":  7785,
+                                                                                                         "path":  "training_data/validation_mathematics.txt",
+                                                                                                         "sha256":  "e3b35b2dcf3fa4dce2a023056c4a510c9e06bd133478156199ba1ac89cff8b25"
+                                                                                                     },
+                                                                                                     {
+                                                                                                         "bytes":  16598,
+                                                                                                         "path":  "training_data/validation_programming.txt",
+                                                                                                         "sha256":  "9d6d01b6df96a1eb3bb315e9adf924b93a8175bc1c886109b03fb921695f824b"
+                                                                                                     },
+                                                                                                     {
+                                                                                                         "bytes":  12826,
+                                                                                                         "path":  "training_data/validation_holyc.txt",
+                                                                                                         "sha256":  "c3dc392ff3dacaec4a0e28622c3f01ee7151e9bce55029cd2e2939cbcb804896"
+                                                                                                     },
+                                                                                                     {
+                                                                                                         "bytes":  9611,
+                                                                                                         "path":  "training_data/validation_doldoc.txt",
+                                                                                                         "sha256":  "53c8300496eb4b131f780ce38e1a618884b4e23bfed68b8d830ae82c2a9f55b2"
+                                                                                                     }
+                                                                                                 ]
+                                                                              },
+                                                            "dataset_manifest":  ".\\research\\cleanroom-synthetic-slice-v2-2026-11-28\\training-development-manifest.json",
+                                                            "dataset_manifest_sha256":  "40BAE0A476E7C5624B55138A23F7AD6A71C0C0446D0EC6722FAD1FA0D081401E",
+                                                            "device":  "cpu",
+                                                            "rocm_version":  null,
+                                                            "starting_step":  0,
+                                                            "torch_version":  "2.7.1+cpu"
+                                                        },
+                                            "status":  "completed",
+                                            "step":  100,
+                                            "token_positions":  102400
+                                        },
+                     "process_memory":  {
+                                            "error":  null,
+                                            "peak_working_set_bytes":  343228416,
+                                            "sample_count":  596,
+                                            "sampling_interval_ms":  50,
+                                            "source":  "Windows GetProcessMemoryInfo",
+                                            "working_set_bytes_at_end":  324972544
+                                        },
+                     "parse_error":  null,
+                     "stdout_path":  "experiments/architecture-budget-v1-2026-12-03/runs/size-1500k-seed20261204/stdout.json",
+                     "stderr_path":  "experiments/architecture-budget-v1-2026-12-03/runs/size-1500k-seed20261204/stderr.txt",
+                     "measurement_note":  "Trainer status and checkpoint SHA-256 verify completion; Windows Start-Process did not return an exit code."
+                 },
+                 {
+                     "id":  "size-1500k-seed20261205",
+                     "config_sha256":  "ACDE26B012DA72C1873CC889358EA0FFE8065A6E9D9EF105C1DA0AF70F46C0A6",
+                     "status":  "completed",
+                     "exit_code":  null,
+                     "started_utc":  "2026-12-03T07:54:07.6762199+00:00",
+                     "ended_utc":  "2026-12-03T07:55:09.1265859+00:00",
+                     "wall_seconds":  61.45,
+                     "peak_working_set_bytes":  342732800,
+                     "checkpoint_path":  "experiments/architecture-budget-v1-2026-12-03/runs/size-1500k-seed20261205/checkpoints/checkpoint-100.pt",
+                     "checkpoint_sha256":  "56EA6C0AA75EDD19DDC0659330432D336916DFE437A158BF30637CE2B3709B16",
+                     "metrics_path":  "experiments/architecture-budget-v1-2026-12-03/runs/size-1500k-seed20261205/metrics.jsonl",
+                     "metrics_sha256":  "C1CCB086CCFF15504A6DDCD7F1C9DDDF668CCD3662F939C60D9C7463FB8EC20F",
+                     "trainer_result":  {
+                                            "checkpoint":  ".\\experiments\\architecture-budget-v1-2026-12-03\\runs\\size-1500k-seed20261205\\checkpoints\\checkpoint-100.pt",
+                                            "checkpoint_sha256":  "56EA6C0AA75EDD19DDC0659330432D336916DFE437A158BF30637CE2B3709B16",
+                                            "elapsed_seconds":  31.308684900000117,
+                                            "last_train_loss":  2.337059259414673,
+                                            "last_validation_loss":  2.5234738290309906,
+                                            "metrics_log":  ".\\experiments\\architecture-budget-v1-2026-12-03\\runs\\size-1500k-seed20261205\\metrics.jsonl",
+                                            "parameters":  1518944,
+                                            "runtime":  {
+                                                            "cuda_available":  false,
+                                                            "dataset_files":  {
+                                                                                  "final_eval":  [
+
+                                                                                                 ],
+                                                                                  "train":  [
+                                                                                                {
+                                                                                                    "bytes":  32347,
+                                                                                                    "path":  "training_data/train_general_language.txt",
+                                                                                                    "sha256":  "1591baf5d0239f4b8017b1c5ae48efe6d6138a8bfdf73d1066b7dfb63cc584dc"
+                                                                                                },
+                                                                                                {
+                                                                                                    "bytes":  20351,
+                                                                                                    "path":  "training_data/train_mathematics.txt",
+                                                                                                    "sha256":  "1219cface7b114db72bba54e10b5a63c912083351a459f33d6df567b54716569"
+                                                                                                },
+                                                                                                {
+                                                                                                    "bytes":  39034,
+                                                                                                    "path":  "training_data/train_programming.txt",
+                                                                                                    "sha256":  "b0a384b3efd958718c6882368bf60ff69c88e2c61b3e694432855a15294fbce7"
+                                                                                                },
+                                                                                                {
+                                                                                                    "bytes":  40264,
+                                                                                                    "path":  "training_data/train_holyc.txt",
+                                                                                                    "sha256":  "3b07ced6794624eb90e36b82d93691af1a0911db9c74c6faaadd627498f81868"
+                                                                                                },
+                                                                                                {
+                                                                                                    "bytes":  28586,
+                                                                                                    "path":  "training_data/train_doldoc.txt",
+                                                                                                    "sha256":  "ea7443125941e996354bb5ca5d0633428fee28ded9b5b61c95dd3b41fb6fd08c"
+                                                                                                }
+                                                                                            ],
+                                                                                  "validation":  [
+                                                                                                     {
+                                                                                                         "bytes":  10155,
+                                                                                                         "path":  "training_data/validation_general_language.txt",
+                                                                                                         "sha256":  "a5333ae9b1e765017e00e7d76f51ebfb65b989a09fff73ba889ec2624c158af5"
+                                                                                                     },
+                                                                                                     {
+                                                                                                         "bytes":  7785,
+                                                                                                         "path":  "training_data/validation_mathematics.txt",
+                                                                                                         "sha256":  "e3b35b2dcf3fa4dce2a023056c4a510c9e06bd133478156199ba1ac89cff8b25"
+                                                                                                     },
+                                                                                                     {
+                                                                                                         "bytes":  16598,
+                                                                                                         "path":  "training_data/validation_programming.txt",
+                                                                                                         "sha256":  "9d6d01b6df96a1eb3bb315e9adf924b93a8175bc1c886109b03fb921695f824b"
+                                                                                                     },
+                                                                                                     {
+                                                                                                         "bytes":  12826,
+                                                                                                         "path":  "training_data/validation_holyc.txt",
+                                                                                                         "sha256":  "c3dc392ff3dacaec4a0e28622c3f01ee7151e9bce55029cd2e2939cbcb804896"
+                                                                                                     },
+                                                                                                     {
+                                                                                                         "bytes":  9611,
+                                                                                                         "path":  "training_data/validation_doldoc.txt",
+                                                                                                         "sha256":  "53c8300496eb4b131f780ce38e1a618884b4e23bfed68b8d830ae82c2a9f55b2"
+                                                                                                     }
+                                                                                                 ]
+                                                                              },
+                                                            "dataset_manifest":  ".\\research\\cleanroom-synthetic-slice-v2-2026-11-28\\training-development-manifest.json",
+                                                            "dataset_manifest_sha256":  "40BAE0A476E7C5624B55138A23F7AD6A71C0C0446D0EC6722FAD1FA0D081401E",
+                                                            "device":  "cpu",
+                                                            "rocm_version":  null,
+                                                            "starting_step":  0,
+                                                            "torch_version":  "2.7.1+cpu"
+                                                        },
+                                            "status":  "completed",
+                                            "step":  100,
+                                            "token_positions":  102400
+                                        },
+                     "process_memory":  {
+                                            "error":  null,
+                                            "peak_working_set_bytes":  342732800,
+                                            "sample_count":  889,
+                                            "sampling_interval_ms":  50,
+                                            "source":  "Windows GetProcessMemoryInfo",
+                                            "working_set_bytes_at_end":  324476928
+                                        },
+                     "parse_error":  null,
+                     "stdout_path":  "experiments/architecture-budget-v1-2026-12-03/runs/size-1500k-seed20261205/stdout.json",
+                     "stderr_path":  "experiments/architecture-budget-v1-2026-12-03/runs/size-1500k-seed20261205/stderr.txt",
+                     "measurement_note":  "Trainer status and checkpoint SHA-256 verify completion; Windows Start-Process did not return an exit code."
+                 },
+                 {
+                     "id":  "size-current-cap-seed20261203",
+                     "config_sha256":  "65B7ECE4DAD16173F3EB84F59F0A49EECE0BF6502DBABC2B08DC92C7B53EF85C",
+                     "status":  "completed",
+                     "exit_code":  null,
+                     "started_utc":  "2026-12-03T07:55:09.3351107+00:00",
+                     "ended_utc":  "2026-12-03T07:56:25.4430653+00:00",
+                     "wall_seconds":  76.108,
+                     "peak_working_set_bytes":  395718656,
+                     "checkpoint_path":  "experiments/architecture-budget-v1-2026-12-03/runs/size-current-cap-seed20261203/checkpoints/checkpoint-100.pt",
+                     "checkpoint_sha256":  "669E6983E34EEC7EA32C8C71A0387A053707860817566A401480D6CD66A3765E",
+                     "metrics_path":  "experiments/architecture-budget-v1-2026-12-03/runs/size-current-cap-seed20261203/metrics.jsonl",
+                     "metrics_sha256":  "A171ABCC3F077ACF913DF92103BC37CEE5DB93169603AB99EDC230CFC12178BE",
+                     "trainer_result":  {
+                                            "checkpoint":  ".\\experiments\\architecture-budget-v1-2026-12-03\\runs\\size-current-cap-seed20261203\\checkpoints\\checkpoint-100.pt",
+                                            "checkpoint_sha256":  "669E6983E34EEC7EA32C8C71A0387A053707860817566A401480D6CD66A3765E",
+                                            "elapsed_seconds":  65.33705670000018,
+                                            "last_train_loss":  2.4072952270507812,
+                                            "last_validation_loss":  2.5403189063072205,
+                                            "metrics_log":  ".\\experiments\\architecture-budget-v1-2026-12-03\\runs\\size-current-cap-seed20261203\\metrics.jsonl",
+                                            "parameters":  3312256,
+                                            "runtime":  {
+                                                            "cuda_available":  false,
+                                                            "dataset_files":  {
+                                                                                  "final_eval":  [
+
+                                                                                                 ],
+                                                                                  "train":  [
+                                                                                                {
+                                                                                                    "bytes":  32347,
+                                                                                                    "path":  "training_data/train_general_language.txt",
+                                                                                                    "sha256":  "1591baf5d0239f4b8017b1c5ae48efe6d6138a8bfdf73d1066b7dfb63cc584dc"
+                                                                                                },
+                                                                                                {
+                                                                                                    "bytes":  20351,
+                                                                                                    "path":  "training_data/train_mathematics.txt",
+                                                                                                    "sha256":  "1219cface7b114db72bba54e10b5a63c912083351a459f33d6df567b54716569"
+                                                                                                },
+                                                                                                {
+                                                                                                    "bytes":  39034,
+                                                                                                    "path":  "training_data/train_programming.txt",
+                                                                                                    "sha256":  "b0a384b3efd958718c6882368bf60ff69c88e2c61b3e694432855a15294fbce7"
+                                                                                                },
+                                                                                                {
+                                                                                                    "bytes":  40264,
+                                                                                                    "path":  "training_data/train_holyc.txt",
+                                                                                                    "sha256":  "3b07ced6794624eb90e36b82d93691af1a0911db9c74c6faaadd627498f81868"
+                                                                                                },
+                                                                                                {
+                                                                                                    "bytes":  28586,
+                                                                                                    "path":  "training_data/train_doldoc.txt",
+                                                                                                    "sha256":  "ea7443125941e996354bb5ca5d0633428fee28ded9b5b61c95dd3b41fb6fd08c"
+                                                                                                }
+                                                                                            ],
+                                                                                  "validation":  [
+                                                                                                     {
+                                                                                                         "bytes":  10155,
+                                                                                                         "path":  "training_data/validation_general_language.txt",
+                                                                                                         "sha256":  "a5333ae9b1e765017e00e7d76f51ebfb65b989a09fff73ba889ec2624c158af5"
+                                                                                                     },
+                                                                                                     {
+                                                                                                         "bytes":  7785,
+                                                                                                         "path":  "training_data/validation_mathematics.txt",
+                                                                                                         "sha256":  "e3b35b2dcf3fa4dce2a023056c4a510c9e06bd133478156199ba1ac89cff8b25"
+                                                                                                     },
+                                                                                                     {
+                                                                                                         "bytes":  16598,
+                                                                                                         "path":  "training_data/validation_programming.txt",
+                                                                                                         "sha256":  "9d6d01b6df96a1eb3bb315e9adf924b93a8175bc1c886109b03fb921695f824b"
+                                                                                                     },
+                                                                                                     {
+                                                                                                         "bytes":  12826,
+                                                                                                         "path":  "training_data/validation_holyc.txt",
+                                                                                                         "sha256":  "c3dc392ff3dacaec4a0e28622c3f01ee7151e9bce55029cd2e2939cbcb804896"
+                                                                                                     },
+                                                                                                     {
+                                                                                                         "bytes":  9611,
+                                                                                                         "path":  "training_data/validation_doldoc.txt",
+                                                                                                         "sha256":  "53c8300496eb4b131f780ce38e1a618884b4e23bfed68b8d830ae82c2a9f55b2"
+                                                                                                     }
+                                                                                                 ]
+                                                                              },
+                                                            "dataset_manifest":  ".\\research\\cleanroom-synthetic-slice-v2-2026-11-28\\training-development-manifest.json",
+                                                            "dataset_manifest_sha256":  "40BAE0A476E7C5624B55138A23F7AD6A71C0C0446D0EC6722FAD1FA0D081401E",
+                                                            "device":  "cpu",
+                                                            "rocm_version":  null,
+                                                            "starting_step":  0,
+                                                            "torch_version":  "2.7.1+cpu"
+                                                        },
+                                            "status":  "completed",
+                                            "step":  100,
+                                            "token_positions":  102400
+                                        },
+                     "process_memory":  {
+                                            "error":  null,
+                                            "peak_working_set_bytes":  395718656,
+                                            "sample_count":  1177,
+                                            "sampling_interval_ms":  50,
+                                            "source":  "Windows GetProcessMemoryInfo",
+                                            "working_set_bytes_at_end":  331419648
+                                        },
+                     "parse_error":  null,
+                     "stdout_path":  "experiments/architecture-budget-v1-2026-12-03/runs/size-current-cap-seed20261203/stdout.json",
+                     "stderr_path":  "experiments/architecture-budget-v1-2026-12-03/runs/size-current-cap-seed20261203/stderr.txt",
+                     "measurement_note":  "Trainer status and checkpoint SHA-256 verify completion; Windows Start-Process did not return an exit code."
+                 },
+                 {
+                     "id":  "size-current-cap-seed20261204",
+                     "config_sha256":  "783BF80CD8B38BC4E8C7D803B46BE98313FC316F8119452147ACD1487A698CF0",
+                     "status":  "completed",
+                     "exit_code":  null,
+                     "started_utc":  "2026-12-03T07:56:25.6825320+00:00",
+                     "ended_utc":  "2026-12-03T07:57:42.5825818+00:00",
+                     "wall_seconds":  76.9,
+                     "peak_working_set_bytes":  395866112,
+                     "checkpoint_path":  "experiments/architecture-budget-v1-2026-12-03/runs/size-current-cap-seed20261204/checkpoints/checkpoint-100.pt",
+                     "checkpoint_sha256":  "C65E860E8AD60C11912D1EC2F1198E3778ED670911CEDBB32F96B8E0793FDC09",
+                     "metrics_path":  "experiments/architecture-budget-v1-2026-12-03/runs/size-current-cap-seed20261204/metrics.jsonl",
+                     "metrics_sha256":  "FE6BEC8401C4DC1707FF61378180BBF0B76483B9FE5BE33AC046601858C84091",
+                     "trainer_result":  {
+                                            "checkpoint":  ".\\experiments\\architecture-budget-v1-2026-12-03\\runs\\size-current-cap-seed20261204\\checkpoints\\checkpoint-100.pt",
+                                            "checkpoint_sha256":  "C65E860E8AD60C11912D1EC2F1198E3778ED670911CEDBB32F96B8E0793FDC09",
+                                            "elapsed_seconds":  66.14046800000051,
+                                            "last_train_loss":  2.3550496101379395,
+                                            "last_validation_loss":  2.4807006418704987,
+                                            "metrics_log":  ".\\experiments\\architecture-budget-v1-2026-12-03\\runs\\size-current-cap-seed20261204\\metrics.jsonl",
+                                            "parameters":  3312256,
+                                            "runtime":  {
+                                                            "cuda_available":  false,
+                                                            "dataset_files":  {
+                                                                                  "final_eval":  [
+
+                                                                                                 ],
+                                                                                  "train":  [
+                                                                                                {
+                                                                                                    "bytes":  32347,
+                                                                                                    "path":  "training_data/train_general_language.txt",
+                                                                                                    "sha256":  "1591baf5d0239f4b8017b1c5ae48efe6d6138a8bfdf73d1066b7dfb63cc584dc"
+                                                                                                },
+                                                                                                {
+                                                                                                    "bytes":  20351,
+                                                                                                    "path":  "training_data/train_mathematics.txt",
+                                                                                                    "sha256":  "1219cface7b114db72bba54e10b5a63c912083351a459f33d6df567b54716569"
+                                                                                                },
+                                                                                                {
+                                                                                                    "bytes":  39034,
+                                                                                                    "path":  "training_data/train_programming.txt",
+                                                                                                    "sha256":  "b0a384b3efd958718c6882368bf60ff69c88e2c61b3e694432855a15294fbce7"
+                                                                                                },
+                                                                                                {
+                                                                                                    "bytes":  40264,
+                                                                                                    "path":  "training_data/train_holyc.txt",
+                                                                                                    "sha256":  "3b07ced6794624eb90e36b82d93691af1a0911db9c74c6faaadd627498f81868"
+                                                                                                },
+                                                                                                {
+                                                                                                    "bytes":  28586,
+                                                                                                    "path":  "training_data/train_doldoc.txt",
+                                                                                                    "sha256":  "ea7443125941e996354bb5ca5d0633428fee28ded9b5b61c95dd3b41fb6fd08c"
+                                                                                                }
+                                                                                            ],
+                                                                                  "validation":  [
+                                                                                                     {
+                                                                                                         "bytes":  10155,
+                                                                                                         "path":  "training_data/validation_general_language.txt",
+                                                                                                         "sha256":  "a5333ae9b1e765017e00e7d76f51ebfb65b989a09fff73ba889ec2624c158af5"
+                                                                                                     },
+                                                                                                     {
+                                                                                                         "bytes":  7785,
+                                                                                                         "path":  "training_data/validation_mathematics.txt",
+                                                                                                         "sha256":  "e3b35b2dcf3fa4dce2a023056c4a510c9e06bd133478156199ba1ac89cff8b25"
+                                                                                                     },
+                                                                                                     {
+                                                                                                         "bytes":  16598,
+                                                                                                         "path":  "training_data/validation_programming.txt",
+                                                                                                         "sha256":  "9d6d01b6df96a1eb3bb315e9adf924b93a8175bc1c886109b03fb921695f824b"
+                                                                                                     },
+                                                                                                     {
+                                                                                                         "bytes":  12826,
+                                                                                                         "path":  "training_data/validation_holyc.txt",
+                                                                                                         "sha256":  "c3dc392ff3dacaec4a0e28622c3f01ee7151e9bce55029cd2e2939cbcb804896"
+                                                                                                     },
+                                                                                                     {
+                                                                                                         "bytes":  9611,
+                                                                                                         "path":  "training_data/validation_doldoc.txt",
+                                                                                                         "sha256":  "53c8300496eb4b131f780ce38e1a618884b4e23bfed68b8d830ae82c2a9f55b2"
+                                                                                                     }
+                                                                                                 ]
+                                                                              },
+                                                            "dataset_manifest":  ".\\research\\cleanroom-synthetic-slice-v2-2026-11-28\\training-development-manifest.json",
+                                                            "dataset_manifest_sha256":  "40BAE0A476E7C5624B55138A23F7AD6A71C0C0446D0EC6722FAD1FA0D081401E",
+                                                            "device":  "cpu",
+                                                            "rocm_version":  null,
+                                                            "starting_step":  0,
+                                                            "torch_version":  "2.7.1+cpu"
+                                                        },
+                                            "status":  "completed",
+                                            "step":  100,
+                                            "token_positions":  102400
+                                        },
+                     "process_memory":  {
+                                            "error":  null,
+                                            "peak_working_set_bytes":  395866112,
+                                            "sample_count":  1195,
+                                            "sampling_interval_ms":  50,
+                                            "source":  "Windows GetProcessMemoryInfo",
+                                            "working_set_bytes_at_end":  331874304
+                                        },
+                     "parse_error":  null,
+                     "stdout_path":  "experiments/architecture-budget-v1-2026-12-03/runs/size-current-cap-seed20261204/stdout.json",
+                     "stderr_path":  "experiments/architecture-budget-v1-2026-12-03/runs/size-current-cap-seed20261204/stderr.txt",
+                     "measurement_note":  "Trainer status and checkpoint SHA-256 verify completion; Windows Start-Process did not return an exit code."
+                 },
+                 {
+                     "id":  "size-current-cap-seed20261205",
+                     "config_sha256":  "2422735AF3A7C871618DEF33DDE37E4A8CD8EA1CCF22E0E7F316244709BC6630",
+                     "status":  "completed",
+                     "exit_code":  null,
+                     "started_utc":  "2026-12-03T07:57:42.8439127+00:00",
+                     "ended_utc":  "2026-12-03T07:58:56.0469171+00:00",
+                     "wall_seconds":  73.203,
+                     "peak_working_set_bytes":  396898304,
+                     "checkpoint_path":  "experiments/architecture-budget-v1-2026-12-03/runs/size-current-cap-seed20261205/checkpoints/checkpoint-100.pt",
+                     "checkpoint_sha256":  "FD509F76BA3ABC0FE0006E19B5E40BFE5DB09311790482CC1FCB9D0CEABF8DF6",
+                     "metrics_path":  "experiments/architecture-budget-v1-2026-12-03/runs/size-current-cap-seed20261205/metrics.jsonl",
+                     "metrics_sha256":  "32DD3A28F394C80B9F72242F2EF59B8085DF3D59156C2E5BF1E0AEFC6202546D",
+                     "trainer_result":  {
+                                            "checkpoint":  ".\\experiments\\architecture-budget-v1-2026-12-03\\runs\\size-current-cap-seed20261205\\checkpoints\\checkpoint-100.pt",
+                                            "checkpoint_sha256":  "FD509F76BA3ABC0FE0006E19B5E40BFE5DB09311790482CC1FCB9D0CEABF8DF6",
+                                            "elapsed_seconds":  62.58975420000024,
+                                            "last_train_loss":  2.2416810989379883,
+                                            "last_validation_loss":  2.459252953529358,
+                                            "metrics_log":  ".\\experiments\\architecture-budget-v1-2026-12-03\\runs\\size-current-cap-seed20261205\\metrics.jsonl",
+                                            "parameters":  3312256,
+                                            "runtime":  {
+                                                            "cuda_available":  false,
+                                                            "dataset_files":  {
+                                                                                  "final_eval":  [
+
+                                                                                                 ],
+                                                                                  "train":  [
+                                                                                                {
+                                                                                                    "bytes":  32347,
+                                                                                                    "path":  "training_data/train_general_language.txt",
+                                                                                                    "sha256":  "1591baf5d0239f4b8017b1c5ae48efe6d6138a8bfdf73d1066b7dfb63cc584dc"
+                                                                                                },
+                                                                                                {
+                                                                                                    "bytes":  20351,
+                                                                                                    "path":  "training_data/train_mathematics.txt",
+                                                                                                    "sha256":  "1219cface7b114db72bba54e10b5a63c912083351a459f33d6df567b54716569"
+                                                                                                },
+                                                                                                {
+                                                                                                    "bytes":  39034,
+                                                                                                    "path":  "training_data/train_programming.txt",
+                                                                                                    "sha256":  "b0a384b3efd958718c6882368bf60ff69c88e2c61b3e694432855a15294fbce7"
+                                                                                                },
+                                                                                                {
+                                                                                                    "bytes":  40264,
+                                                                                                    "path":  "training_data/train_holyc.txt",
+                                                                                                    "sha256":  "3b07ced6794624eb90e36b82d93691af1a0911db9c74c6faaadd627498f81868"
+                                                                                                },
+                                                                                                {
+                                                                                                    "bytes":  28586,
+                                                                                                    "path":  "training_data/train_doldoc.txt",
+                                                                                                    "sha256":  "ea7443125941e996354bb5ca5d0633428fee28ded9b5b61c95dd3b41fb6fd08c"
+                                                                                                }
+                                                                                            ],
+                                                                                  "validation":  [
+                                                                                                     {
+                                                                                                         "bytes":  10155,
+                                                                                                         "path":  "training_data/validation_general_language.txt",
+                                                                                                         "sha256":  "a5333ae9b1e765017e00e7d76f51ebfb65b989a09fff73ba889ec2624c158af5"
+                                                                                                     },
+                                                                                                     {
+                                                                                                         "bytes":  7785,
+                                                                                                         "path":  "training_data/validation_mathematics.txt",
+                                                                                                         "sha256":  "e3b35b2dcf3fa4dce2a023056c4a510c9e06bd133478156199ba1ac89cff8b25"
+                                                                                                     },
+                                                                                                     {
+                                                                                                         "bytes":  16598,
+                                                                                                         "path":  "training_data/validation_programming.txt",
+                                                                                                         "sha256":  "9d6d01b6df96a1eb3bb315e9adf924b93a8175bc1c886109b03fb921695f824b"
+                                                                                                     },
+                                                                                                     {
+                                                                                                         "bytes":  12826,
+                                                                                                         "path":  "training_data/validation_holyc.txt",
+                                                                                                         "sha256":  "c3dc392ff3dacaec4a0e28622c3f01ee7151e9bce55029cd2e2939cbcb804896"
+                                                                                                     },
+                                                                                                     {
+                                                                                                         "bytes":  9611,
+                                                                                                         "path":  "training_data/validation_doldoc.txt",
+                                                                                                         "sha256":  "53c8300496eb4b131f780ce38e1a618884b4e23bfed68b8d830ae82c2a9f55b2"
+                                                                                                     }
+                                                                                                 ]
+                                                                              },
+                                                            "dataset_manifest":  ".\\research\\cleanroom-synthetic-slice-v2-2026-11-28\\training-development-manifest.json",
+                                                            "dataset_manifest_sha256":  "40BAE0A476E7C5624B55138A23F7AD6A71C0C0446D0EC6722FAD1FA0D081401E",
+                                                            "device":  "cpu",
+                                                            "rocm_version":  null,
+                                                            "starting_step":  0,
+                                                            "torch_version":  "2.7.1+cpu"
+                                                        },
+                                            "status":  "completed",
+                                            "step":  100,
+                                            "token_positions":  102400
+                                        },
+                     "process_memory":  {
+                                            "error":  null,
+                                            "peak_working_set_bytes":  396898304,
+                                            "sample_count":  1131,
+                                            "sampling_interval_ms":  50,
+                                            "source":  "Windows GetProcessMemoryInfo",
+                                            "working_set_bytes_at_end":  332599296
+                                        },
+                     "parse_error":  null,
+                     "stdout_path":  "experiments/architecture-budget-v1-2026-12-03/runs/size-current-cap-seed20261205/stdout.json",
+                     "stderr_path":  "experiments/architecture-budget-v1-2026-12-03/runs/size-current-cap-seed20261205/stderr.txt",
+                     "measurement_note":  "Trainer status and checkpoint SHA-256 verify completion; Windows Start-Process did not return an exit code."
+                 }
+             ]
+}

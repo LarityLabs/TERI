@@ -6,7 +6,7 @@
                 "children": [
                 ],
                 "virtual-size": 197120,
-                "filename": "D:\\TERI\\templeos\\runs\\original-templeos-runfile-20261128T132618Z-5c29a2\\helper-fat32-overlay.qcow2",
+                "filename": ".\\templeos\\runs\\original-templeos-runfile-20261128T132618Z-5c29a2\\helper-fat32-overlay.qcow2",
                 "format": "file",
                 "actual-size": 197120
             }
@@ -14,7 +14,7 @@
     ],
     "backing-filename-format": "raw",
     "virtual-size": 67108864,
-    "filename": "D:\\TERI\\templeos\\runs\\original-templeos-runfile-20261128T132618Z-5c29a2\\helper-fat32-overlay.qcow2",
+    "filename": ".\\templeos\\runs\\original-templeos-runfile-20261128T132618Z-5c29a2\\helper-fat32-overlay.qcow2",
     "cluster-size": 65536,
     "format": "qcow2",
     "actual-size": 197120,
@@ -29,7 +29,7 @@
             "extended-l2": false
         }
     },
-    "full-backing-filename": "D:\\TERI\\templeos\\runs\\original-templeos-blkread-joliet-probe-20261128T074146-e70db2\\helper-fat32.raw",
-    "backing-filename": "D:\\TERI\\templeos\\runs\\original-templeos-blkread-joliet-probe-20261128T074146-e70db2\\helper-fat32.raw",
+    "full-backing-filename": ".\\templeos\\runs\\original-templeos-blkread-joliet-probe-20261128T074146-e70db2\\helper-fat32.raw",
+    "backing-filename": ".\\templeos\\runs\\original-templeos-blkread-joliet-probe-20261128T074146-e70db2\\helper-fat32.raw",
     "dirty-flag": false
 }

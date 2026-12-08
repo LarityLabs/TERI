@@ -1,8 +1,8 @@
 # FileRead preflight parser audit
 
 **Scope:** source-only audit; no QEMU or guest commands.  
-**Pinned source:** TempleOS V5.03 commit `c26482bb6ad3f80106d28504ec5db3c6a360732c`, clone at `D:\TERI\templeos\research\interactive-compiler-include-audit-20261128T081617-1572df\source` (verified `git rev-parse HEAD`).  
-**Observed artifact:** `D:\TERI\templeos\runs\original-templeos-rootinit-probe-20261128T140146Z-f91aba\evidence\filecheck-command.txt`; captured failure is `evidence\filecheck-result.png` / `filecheck-result-zoom.png` in that run.
+**Pinned source:** TempleOS V5.03 commit `c26482bb6ad3f80106d28504ec5db3c6a360732c`, clone at `.\templeos\research\interactive-compiler-include-audit-20261128T081617-1572df\source` (verified `git rev-parse HEAD`).  
+**Observed artifact:** `.\templeos\runs\original-templeos-rootinit-probe-20261128T140146Z-f91aba\evidence\filecheck-command.txt`; captured failure is `evidence\filecheck-result.png` / `filecheck-result-zoom.png` in that run.
 
 ## Finding
 

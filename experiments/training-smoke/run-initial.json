@@ -1,10 +1,10 @@
 {
-  "checkpoint": "D:\\TERI\\experiments\\training-smoke\\checkpoint-8.pt",
+  "checkpoint": ".\\experiments\\training-smoke\\checkpoint-8.pt",
   "checkpoint_sha256": "5593D90D8F18B6198E10A2813277F012AE28DD0D9827F5F640BBAE08F851D32A",
   "elapsed_seconds": 0.07221230000141077,
   "last_train_loss": 4.772104263305664,
   "last_validation_loss": 4.775940656661987,
-  "metrics_log": "D:\\TERI\\experiments\\training-smoke\\metrics-initial.jsonl",
+  "metrics_log": ".\\experiments\\training-smoke\\metrics-initial.jsonl",
   "parameters": 2772,
   "runtime": {
     "cuda_available": false,

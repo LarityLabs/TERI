@@ -1,7 +1,7 @@
 Final bounded run result: INCONCLUSIVE NEGATIVE. The semicolon-terminated include line was entered exactly and returned to `T:/Home>` without a visible include/compiler error. The single `IsoProbe;` invocation returned a TempleOS compiler error, `ERROR: Undefined identifier` (displayed at the `;` after the attempted `IsoProbe` identifier) and an exception stack. No `BlkRead` call or guest file payload readback occurred. No retry was made.
 
 Run and preservation
-- Fresh run: `D:\TERI\templeos\runs\original-templeos-blkread-joliet-final-20261128T080420-cfb29d`.
+- Fresh run: `.\templeos\runs\original-templeos-blkread-joliet-final-20261128T080420-cfb29d`.
 - Both previous raw-block runs were left unchanged.
 - Reused the previously validated FAT32 raw backing image unchanged behind a newly created QCOW2 overlay. The helper source and Joliet ISO were copied into this run folder.
 

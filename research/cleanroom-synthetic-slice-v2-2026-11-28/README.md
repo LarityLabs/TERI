@@ -1,5 +1,7 @@
 # TERI clean-room synthetic corpus v2
 
+> **Current distribution status:** `CURRENT_USE_HOLD.json` quarantines this corpus from new training and corpus redistribution until the exact manifest hashes are cleared by a dated rights review. The corpus payload and generation materials are not included in the public source repository; the preserved manifests and research records describe the hold and its provenance.
+
 This dataset contains 1,000 original, AI-assisted synthetic examples across general language, mathematics, Python programming, HolyC, and DolDoc. The checked-in generator uses its own literals and deterministic rules; it does not read external corpora, TempleOS/Aiwnios source, or historical TERRY artifacts. Its exact inputs, generated record hashes, output hashes, and validation evidence are recorded in `corpus_manifest.json`.
 
 ## Splits and preparation

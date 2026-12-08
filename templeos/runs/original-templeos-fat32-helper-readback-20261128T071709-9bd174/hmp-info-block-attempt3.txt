@@ -1,15 +1,15 @@
 i[K[Din[K[D[Dinf[K[D[D[Dinfo[K[D[D[D[Dinfo [K[D[D[D[D[Dinfo b[K[D[D[D[D[D[Dinfo bl[K[D[D[D[D[D[D[Dinfo blo[K[D[D[D[D[D[D[D[Dinfo bloc[K[D[D[D[D[D[D[D[D[Dinfo block[K
-ide0-hd0 (#block139): D:\TERI\templeos\runs\original-templeos-fat32-helper-readback-20261128T071709-9bd174\helper-fat32-overlay-attempt3.qcow2 (qcow2)
+ide0-hd0 (#block139): .\templeos\runs\original-templeos-fat32-helper-readback-20261128T071709-9bd174\helper-fat32-overlay-attempt3.qcow2 (qcow2)
     Attached to:      /machine/unattached/device[4]
     Cache mode:       writeback
-    Backing file:     D:\TERI\templeos\runs\original-templeos-fat32-helper-readback-20261128T071709-9bd174\helper-fat32.raw (chain depth: 1)
+    Backing file:     .\templeos\runs\original-templeos-fat32-helper-readback-20261128T071709-9bd174\helper-fat32.raw (chain depth: 1)
 
-ide1-cd0 (#block582): D:\TERI\templeos\iso\TempleOS_v5-03.ISO (raw, read-only)
+ide1-cd0 (#block582): .\templeos\iso\TempleOS_v5-03.ISO (raw, read-only)
     Attached to:      /machine/unattached/device[5]
     Removable device: not locked, tray closed
     Cache mode:       writeback
 
-ide1-cd1 (#block741): D:\TERI\templeos\runs\original-templeos-fat32-helper-readback-20261128T071709-9bd174\teri-imapi-joliet.iso (raw, read-only)
+ide1-cd1 (#block741): .\templeos\runs\original-templeos-fat32-helper-readback-20261128T071709-9bd174\teri-imapi-joliet.iso (raw, read-only)
     Attached to:      /machine/unattached/device[6]
     Removable device: not locked, tray closed
     Cache mode:       writeback

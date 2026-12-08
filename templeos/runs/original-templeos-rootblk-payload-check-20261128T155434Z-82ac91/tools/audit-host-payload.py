@@ -2,7 +2,7 @@ import hashlib,json
 from pathlib import Path
 run=Path(__file__).resolve().parent.parent
 iso=run/'teri-imapi-joliet.iso'
-source=Path(r'D:\TERI\templeos\runs\original-templeos-blkread-joliet-probe-20261128T074146-e70db2\HELLO.HC')
+source=Path(r'.\templeos\runs\original-templeos-blkread-joliet-probe-20261128T074146-e70db2\HELLO.HC')
 image=iso.read_bytes()
 payload=image[25*2048:25*2048+25]
 expected=source.read_bytes()

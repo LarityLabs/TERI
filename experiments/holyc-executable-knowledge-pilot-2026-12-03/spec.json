@@ -1,0 +1,31 @@
+{
+  "experiment_id": "TERI-HOLYC-EXECUTABLE-KNOWLEDGE-PILOT-20261203",
+  "source": "TERI-authored synthetic integer input/output examples; no corpus used",
+  "grammar": {
+    "operations": {
+      "1": "ADD integer constant",
+      "2": "MULTIPLY by integer constant"
+    },
+    "constant_range": [-3, 3],
+    "maximum_operations": 2,
+    "canonicalization": [
+      "omit identity ADD 0 and MULTIPLY 1 operations",
+      "omit adjacent repeated operation kinds because two integer ADDs or MULTIPLY operations collapse to one"
+    ]
+  },
+  "records": [
+    {
+      "key": 101,
+      "role": "first learned procedure",
+      "training_examples": [[-2, -1], [0, 3], [1, 5], [4, 11]],
+      "heldout_examples": [[-5, -7], [2, 7], [7, 17]]
+    },
+    {
+      "key": 202,
+      "role": "incrementally added procedure",
+      "training_examples": [[0, -1], [2, 1], [5, 4]],
+      "heldout_examples": [[6, 5], [-4, -5], [0, -1]]
+    }
+  ],
+  "interpretation": "The HolyC enumerator induces short integer procedures in a bounded grammar from TERI-authored examples. This is not a neural model learning result or autonomous capability acquisition."
+}

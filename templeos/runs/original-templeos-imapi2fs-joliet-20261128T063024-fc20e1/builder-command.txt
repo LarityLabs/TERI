@@ -1,1 +1,1 @@
-powershell -NoProfile -ExecutionPolicy Bypass -File "D:\TERI\templeos\runs\original-templeos-imapi2fs-joliet-20261128T063024-fc20e1\build_and_validate_imapi2fs_joliet.ps1"
+powershell -NoProfile -ExecutionPolicy Bypass -File ".\templeos\runs\original-templeos-imapi2fs-joliet-20261128T063024-fc20e1\build_and_validate_imapi2fs_joliet.ps1"

@@ -97,6 +97,47 @@
       "starting_checkpoint": "experiments/cleanroom-v2-2026-11-28/checkpoint-1000.pt",
       "status": "local_resume_validation_only",
       "quality_qualification": false
+    },
+    {
+      "id": "TERI-cleanroom-cpython-v1-step-1000-20261129",
+      "path": "experiments/cleanroom-cpython-v1-2026-11-29/checkpoint-1000.pt",
+      "sha256": "3EE329680820B81389A0963DED4B4F32C5693E33724F9FD471D5E85098175B94",
+      "size_bytes": 2148517,
+      "step": 1000,
+      "parameters": 172544,
+      "architecture": "TERIModel architecture 1",
+      "tokenizer_code": 1,
+      "dataset_manifest": "datasets/cleanroom-teri-cpython-v1/training_manifest.json",
+      "dataset_manifest_sha256": "FE5D6B9DBDDCAD8E88B3B207E68300C165F0B8CFD063CDB91AFCBE02D6912993",
+      "seed": 20261129,
+      "hardware": "Windows x64, CPU-only PyTorch 2.7.1+cpu",
+      "fresh_random_initialization": true,
+      "historical_checkpoint_used_for_training": false,
+      "cleanroom_v2_checkpoint_used_for_training": false,
+      "exported_model": "experiments/cleanroom-cpython-v1-2026-11-29/exports/TERI-cpython-v1.teri",
+      "exported_model_sha256": "225ED18AD835CCBE908BBF2CE31EE0C5FD44E4B4A44024921D7E8D426BF483E0",
+      "artifact_license": "pending artifact-level rights review; do not redistribute until reviewed",
+      "status": "local_cleanroom_experiment_model_rights_pending",
+      "quality_qualification": false
+    },
+    {
+      "id": "TERI-cleanroom-v2-continuation-candidate-step-1100-20261129",
+      "path": "experiments/cleanroom-v2-continued-2026-11-29/checkpoint-1100.pt",
+      "sha256": "A96F831BE6BEAF79E2CF31DAB9188582D002D27CF69F2D1F859698B1A630FBD3",
+      "size_bytes": 2153893,
+      "step": 1100,
+      "parameters": 172544,
+      "architecture": "TERIModel architecture 1",
+      "tokenizer_code": 1,
+      "dataset_manifest": "research/cleanroom-synthetic-slice-v2-2026-11-28/training_manifest.json",
+      "dataset_manifest_sha256": "B8773F476B8FD2796A8A78B23192E4EFC010684A487CE8E05E7A4DE4B81F642B",
+      "seed": 20261128,
+      "hardware": "Windows x64, CPU-only PyTorch 2.7.1+cpu",
+      "fresh_random_initialization": false,
+      "historical_checkpoint_used_for_training": false,
+      "starting_checkpoint": "experiments/cleanroom-v2-2026-11-28/checkpoint-1000.pt",
+      "status": "local_candidate_fresh_probe_regression_not_promoted",
+      "quality_qualification": false
     }
   ]
 }

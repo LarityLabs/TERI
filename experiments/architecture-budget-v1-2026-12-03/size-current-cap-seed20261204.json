@@ -1,0 +1,29 @@
+{
+  "model": {
+    "vocab_size": 128,
+    "embed_dim": 512,
+    "context_len": 64,
+    "ff_dim": 2048,
+    "tokenizer_code": 1
+  },
+  "dataset_manifest": "../../research/cleanroom-synthetic-slice-v2-2026-11-28/training-development-manifest.json",
+  "output_checkpoint": "runs/size-current-cap-seed20261204/checkpoints/checkpoint-100.pt",
+  "metrics_log": "runs/size-current-cap-seed20261204/metrics.jsonl",
+  "training": {
+    "steps": 100,
+    "batch_size": 16,
+    "learning_rate": 0.0015,
+    "minimum_learning_rate": 0.0002,
+    "weight_decay": 0.01,
+    "gradient_clip": 1.0,
+    "seed": 20261204,
+    "device": "cpu",
+    "threads": 1,
+    "schedule": "cosine",
+    "schedule_total_steps": 100,
+    "warmup_steps": 4,
+    "checkpoint_interval": 100,
+    "evaluation_interval": 25,
+    "evaluation_batches": 8
+  }
+}

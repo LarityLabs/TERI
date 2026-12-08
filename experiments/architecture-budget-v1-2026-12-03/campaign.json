@@ -1,0 +1,247 @@
+{
+  "schema_version": 1,
+  "campaign_id": "TERI-ARCHITECTURE-BUDGET-V1-20261203",
+  "status": "prepared",
+  "created_utc": "2026-12-03",
+  "source_training_manifest": "research/cleanroom-synthetic-slice-v2-2026-11-28/training_manifest.json",
+  "source_training_manifest_sha256": "B8773F476B8FD2796A8A78B23192E4EFC010684A487CE8E05E7A4DE4B81F642B",
+  "development_manifest": "research/cleanroom-synthetic-slice-v2-2026-11-28/training-development-manifest.json",
+  "development_manifest_sha256": "40BAE0A476E7C5624B55138A23F7AD6A71C0C0446D0EC6722FAD1FA0D081401E",
+  "split_counts": {
+    "train_files": 5,
+    "validation_files": 5,
+    "final_eval_files_in_dev_manifest": 0
+  },
+  "train_validation_payload_sha256": {
+    "training_data/train_general_language.txt": "1591BAF5D0239F4B8017B1C5AE48EFE6D6138A8BFDF73D1066B7DFB63CC584DC",
+    "training_data/train_mathematics.txt": "1219CFACE7B114DB72BBA54E10B5A63C912083351A459F33D6DF567B54716569",
+    "training_data/train_programming.txt": "B0A384B3EFD958718C6882368BF60FF69C88E2C61B3E694432855A15294FBCE7",
+    "training_data/train_holyc.txt": "3B07CED6794624EB90E36B82D93691AF1A0911DB9C74C6FAAADD627498F81868",
+    "training_data/train_doldoc.txt": "EA7443125941E996354BB5CA5D0633428FEE28DED9B5B61C95DD3B41FB6FD08C",
+    "training_data/validation_general_language.txt": "A5333AE9B1E765017E00E7D76F51EBFB65B989A09FFF73BA889EC2624C158AF5",
+    "training_data/validation_mathematics.txt": "E3B35B2DCF3FA4DCE2A023056C4A510C9E06BD133478156199BA1AC89CFF8B25",
+    "training_data/validation_programming.txt": "9D6D01B6DF96A1EB3BB315E9ADF924B93A8175BC1C886109B03FB921695F824B",
+    "training_data/validation_holyc.txt": "C3DC392FF3DACAEC4A0E28622C3F01EE7151E9BCE55029CD2E2939CBCB804896",
+    "training_data/validation_doldoc.txt": "53C8300496EB4B131F780CE38E1A618884B4E23BFED68B8D830AE82C2A9F55B2"
+  },
+  "model_code_hashes": {
+    "trainer_sha256": "BEAAE9615F56D8B5FA225508112F361E76A83A1EA26BD89C10CD40C73B60A337",
+    "model_format_sha256": "50AD62FCC857B4F65F95FF33A70F56F2E967BDC371F27255EAB3A04C3212008A",
+    "holyc_v1_sha256": "68CC2BC3433ECDFD897B0A05755262581F56F849F4765BA2B7D4FE12F980D0ED"
+  },
+  "screen": "architecture 1 parameter-size/resource screen; fresh initialization; no resume; CPU-only",
+  "run_count": 12,
+  "seeds": [
+    20261203,
+    20261204,
+    20261205
+  ],
+  "sizes": [
+    {
+      "label": "size-175k",
+      "embed_dim": 128,
+      "ff_dim": 256,
+      "context_len": 64,
+      "vocab_size": 128,
+      "parameter_count": 172544
+    },
+    {
+      "label": "size-500k",
+      "embed_dim": 224,
+      "ff_dim": 448,
+      "context_len": 64,
+      "vocab_size": 128,
+      "parameter_count": 473888
+    },
+    {
+      "label": "size-1500k",
+      "embed_dim": 416,
+      "ff_dim": 832,
+      "context_len": 64,
+      "vocab_size": 128,
+      "parameter_count": 1518944
+    },
+    {
+      "label": "size-current-cap",
+      "embed_dim": 512,
+      "ff_dim": 2048,
+      "context_len": 64,
+      "vocab_size": 128,
+      "parameter_count": 3312256
+    }
+  ],
+  "training_budget": {
+    "updates_per_run": 100,
+    "batch_size": 16,
+    "context_len": 64,
+    "positions_per_run": 102400,
+    "total_positions": 1228800,
+    "device": "cpu",
+    "threads": 1,
+    "evaluation": "validation only, 8 batches every 25 updates; final evaluation not invoked"
+  },
+  "runs": [
+    {
+      "id": "size-175k-seed20261203",
+      "size_label": "size-175k",
+      "seed": 20261203,
+      "embed_dim": 128,
+      "ff_dim": 256,
+      "context_len": 64,
+      "vocab_size": 128,
+      "parameter_count": 172544,
+      "input_token_positions": 102400,
+      "config_path": "experiments/architecture-budget-v1-2026-12-03/size-175k-seed20261203.json",
+      "config_sha256": "B4A35D203AE49CDDD93F816533028038CEF34F52361A18924E489F6A5C0E399E"
+    },
+    {
+      "id": "size-175k-seed20261204",
+      "size_label": "size-175k",
+      "seed": 20261204,
+      "embed_dim": 128,
+      "ff_dim": 256,
+      "context_len": 64,
+      "vocab_size": 128,
+      "parameter_count": 172544,
+      "input_token_positions": 102400,
+      "config_path": "experiments/architecture-budget-v1-2026-12-03/size-175k-seed20261204.json",
+      "config_sha256": "0F221A4D5775BC89F31A9023188AE9108EE93ACD84E93F73133E8EAE96D85A37"
+    },
+    {
+      "id": "size-175k-seed20261205",
+      "size_label": "size-175k",
+      "seed": 20261205,
+      "embed_dim": 128,
+      "ff_dim": 256,
+      "context_len": 64,
+      "vocab_size": 128,
+      "parameter_count": 172544,
+      "input_token_positions": 102400,
+      "config_path": "experiments/architecture-budget-v1-2026-12-03/size-175k-seed20261205.json",
+      "config_sha256": "5D14DF664AE92F05AF1099FD8282DB95F4CE9C016268DAF359C40EB80A1430FF"
+    },
+    {
+      "id": "size-500k-seed20261203",
+      "size_label": "size-500k",
+      "seed": 20261203,
+      "embed_dim": 224,
+      "ff_dim": 448,
+      "context_len": 64,
+      "vocab_size": 128,
+      "parameter_count": 473888,
+      "input_token_positions": 102400,
+      "config_path": "experiments/architecture-budget-v1-2026-12-03/size-500k-seed20261203.json",
+      "config_sha256": "4ACF285DC9206AFD860B4E2D529528046515AA29F5726336A1BD649222034573"
+    },
+    {
+      "id": "size-500k-seed20261204",
+      "size_label": "size-500k",
+      "seed": 20261204,
+      "embed_dim": 224,
+      "ff_dim": 448,
+      "context_len": 64,
+      "vocab_size": 128,
+      "parameter_count": 473888,
+      "input_token_positions": 102400,
+      "config_path": "experiments/architecture-budget-v1-2026-12-03/size-500k-seed20261204.json",
+      "config_sha256": "7931EDEE4A84DDFEBB74AC6C5C6FBFD90BB223B984A8968F856A309A7C6992A5"
+    },
+    {
+      "id": "size-500k-seed20261205",
+      "size_label": "size-500k",
+      "seed": 20261205,
+      "embed_dim": 224,
+      "ff_dim": 448,
+      "context_len": 64,
+      "vocab_size": 128,
+      "parameter_count": 473888,
+      "input_token_positions": 102400,
+      "config_path": "experiments/architecture-budget-v1-2026-12-03/size-500k-seed20261205.json",
+      "config_sha256": "959D93B2CEF014A75471F35D35E1D65282FD42D2F9C09B949D8DF9513887C218"
+    },
+    {
+      "id": "size-1500k-seed20261203",
+      "size_label": "size-1500k",
+      "seed": 20261203,
+      "embed_dim": 416,
+      "ff_dim": 832,
+      "context_len": 64,
+      "vocab_size": 128,
+      "parameter_count": 1518944,
+      "input_token_positions": 102400,
+      "config_path": "experiments/architecture-budget-v1-2026-12-03/size-1500k-seed20261203.json",
+      "config_sha256": "9B9708E4F7F0D6C81B1C1BF51B052252B3500FABC94CFE5685B250CBCA57BD11"
+    },
+    {
+      "id": "size-1500k-seed20261204",
+      "size_label": "size-1500k",
+      "seed": 20261204,
+      "embed_dim": 416,
+      "ff_dim": 832,
+      "context_len": 64,
+      "vocab_size": 128,
+      "parameter_count": 1518944,
+      "input_token_positions": 102400,
+      "config_path": "experiments/architecture-budget-v1-2026-12-03/size-1500k-seed20261204.json",
+      "config_sha256": "AA14987FE6C3ABFBE785B00BAEF21EE1535C344E978616D0727ECA885F87AD80"
+    },
+    {
+      "id": "size-1500k-seed20261205",
+      "size_label": "size-1500k",
+      "seed": 20261205,
+      "embed_dim": 416,
+      "ff_dim": 832,
+      "context_len": 64,
+      "vocab_size": 128,
+      "parameter_count": 1518944,
+      "input_token_positions": 102400,
+      "config_path": "experiments/architecture-budget-v1-2026-12-03/size-1500k-seed20261205.json",
+      "config_sha256": "ACDE26B012DA72C1873CC889358EA0FFE8065A6E9D9EF105C1DA0AF70F46C0A6"
+    },
+    {
+      "id": "size-current-cap-seed20261203",
+      "size_label": "size-current-cap",
+      "seed": 20261203,
+      "embed_dim": 512,
+      "ff_dim": 2048,
+      "context_len": 64,
+      "vocab_size": 128,
+      "parameter_count": 3312256,
+      "input_token_positions": 102400,
+      "config_path": "experiments/architecture-budget-v1-2026-12-03/size-current-cap-seed20261203.json",
+      "config_sha256": "65B7ECE4DAD16173F3EB84F59F0A49EECE0BF6502DBABC2B08DC92C7B53EF85C"
+    },
+    {
+      "id": "size-current-cap-seed20261204",
+      "size_label": "size-current-cap",
+      "seed": 20261204,
+      "embed_dim": 512,
+      "ff_dim": 2048,
+      "context_len": 64,
+      "vocab_size": 128,
+      "parameter_count": 3312256,
+      "input_token_positions": 102400,
+      "config_path": "experiments/architecture-budget-v1-2026-12-03/size-current-cap-seed20261204.json",
+      "config_sha256": "783BF80CD8B38BC4E8C7D803B46BE98313FC316F8119452147ACD1487A698CF0"
+    },
+    {
+      "id": "size-current-cap-seed20261205",
+      "size_label": "size-current-cap",
+      "seed": 20261205,
+      "embed_dim": 512,
+      "ff_dim": 2048,
+      "context_len": 64,
+      "vocab_size": 128,
+      "parameter_count": 3312256,
+      "input_token_positions": 102400,
+      "config_path": "experiments/architecture-budget-v1-2026-12-03/size-current-cap-seed20261205.json",
+      "config_sha256": "2422735AF3A7C871618DEF33DDE37E4A8CD8EA1CCF22E0E7F316244709BC6630"
+    }
+  ],
+  "limitations": [
+    "The existing trainer supports only architecture 1; this matrix is a size/resource screen, not architecture-family discovery.",
+    "The current dimension caps prevent 5M and 15M candidates; this screen tops out at 3.31M parameters.",
+    "No final-evaluation records or payloads are in the development manifest.",
+    "No generation, final evaluation, original TempleOS run, export, or model promotion is part of this screen."
+  ]
+}

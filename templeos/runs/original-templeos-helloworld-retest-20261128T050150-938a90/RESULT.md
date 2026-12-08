@@ -2,7 +2,7 @@
 
 - Date: 2026-11-28 (America/New_York)
 - Runtime: original TempleOS 5.03 under QEMU 11.1.3, TCG, `-snapshot`, `-net none`; this is not Aiwnios.
-- ISO: `D:/TERI/templeos/iso/TempleOS_v5-03.ISO`, SHA-256 `3C68CA395D0B64F779F1FFA330E2685798B17862E3C36AE4E349537FD676B40B` (read-only CD-ROM input; not modified).
+- ISO: `./templeos/iso/TempleOS_v5-03.ISO`, SHA-256 `3C68CA395D0B64F779F1FFA330E2685798B17862E3C36AE4E349537FD676B40B` (read-only CD-ROM input; not modified).
 - Successful launch command: `command.txt`. An initial `-monitor stdio` launch exposed neither an operable monitor nor a visible guest window; details are in `attempt-1-control-failure.txt`. The controlled launch used HMP on loopback `127.0.0.1:4447`.
 - Boot reached the live CD setup prompts. I answered `n` to install-to-hard-drive and `n` to the first-run tour. See `boot.png`.
 - The corrected key mapping was confirmed: QEMU HMP `shift-apostrophe` sent the double quote. Exact HMP key commands are in `keystrokes.txt`.

@@ -1,18 +1,18 @@
 {
   "executable": {
-    "path": "D:\\TERI\\aiwnios\\historical-build-20261128\\aiwnios.exe",
+    "path": ".\\aiwnios\\historical-build-20261128\\aiwnios.exe",
     "sha256": "A7FA3FB36C7E535313C966C6F8E39872376051F23167DA324188DAEFDD4ADF25",
-    "historical_path": "D:\\Lari-workspace\\TERI\\aiwnios\\worktree\\Aiwnios-main\\aiwnios.exe",
-    "canonical_rebuild_path": "D:\\TERI\\aiwnios\\worktree\\Aiwnios-main\\aiwnios.exe",
+    "historical_path": "<preserved-migration-source>\\aiwnios\\worktree\\Aiwnios-main\\aiwnios.exe",
+    "canonical_rebuild_path": ".\\aiwnios\\worktree\\Aiwnios-main\\aiwnios.exe",
     "canonical_rebuild_sha256": "118A9855EE685DB040F19F388EEE99822038206C82B2A69929B963CD14CC0DC2"
   },
   "experiment_id": "TERI-M0-AIWNIIOS-INFERENCE-20261128",
   "failed_repetitions": [],
   "host": {
     "platform": "win32",
-    "python_executable": "C:\\Users\\goryg\\miniconda3\\python.exe"
+    "python_executable": "%USERPROFILE%\\miniconda3\\python.exe"
   },
-  "last_log": "D:\\TERI\\experiments\\m0-reproduction\\aiwnios-run.log",
+  "last_log": ".\\experiments\\m0-reproduction\\aiwnios-run.log",
   "limitations": [
     "Timing includes process startup, Aiwnios boot, and script setup.",
     "This is a local Aiwnios Windows result, not original TempleOS performance.",
@@ -21,9 +21,9 @@
   "repetitions": [
     {
       "command": [
-        "D:\\TERI\\aiwnios\\worktree\\Aiwnios-main\\aiwnios.exe",
+        ".\\aiwnios\\worktree\\Aiwnios-main\\aiwnios.exe",
         "-t",
-        "D:/TERI/experiments/m0-reproduction/aiwnios-run",
+        "./experiments/m0-reproduction/aiwnios-run",
         "-c",
         "Terry.HC"
       ],
@@ -35,25 +35,25 @@
         1380352
       ],
       "canonical_rerun_command": [
-        "D:\\TERI\\aiwnios\\worktree\\Aiwnios-main\\aiwnios.exe",
+        ".\\aiwnios\\worktree\\Aiwnios-main\\aiwnios.exe",
         "-t",
-        "D:/TERI/experiments/m0-reproduction/aiwnios-run",
+        "./experiments/m0-reproduction/aiwnios-run",
         "-c",
         "Terry.HC"
       ],
       "historical_command": [
-        "D:\\Lari-workspace\\TERI\\aiwnios\\worktree\\Aiwnios-main\\aiwnios.exe",
+        "<preserved-migration-source>\\aiwnios\\worktree\\Aiwnios-main\\aiwnios.exe",
         "-t",
-        "D:/Lari-workspace/TERI/experiments/m0-reproduction/aiwnios-run",
+        "<preserved-migration-source>/experiments/m0-reproduction/aiwnios-run",
         "-c",
         "Terry.HC"
       ]
     },
     {
       "command": [
-        "D:\\TERI\\aiwnios\\worktree\\Aiwnios-main\\aiwnios.exe",
+        ".\\aiwnios\\worktree\\Aiwnios-main\\aiwnios.exe",
         "-t",
-        "D:/TERI/experiments/m0-reproduction/aiwnios-run",
+        "./experiments/m0-reproduction/aiwnios-run",
         "-c",
         "Terry.HC"
       ],
@@ -65,25 +65,25 @@
         1380352
       ],
       "canonical_rerun_command": [
-        "D:\\TERI\\aiwnios\\worktree\\Aiwnios-main\\aiwnios.exe",
+        ".\\aiwnios\\worktree\\Aiwnios-main\\aiwnios.exe",
         "-t",
-        "D:/TERI/experiments/m0-reproduction/aiwnios-run",
+        "./experiments/m0-reproduction/aiwnios-run",
         "-c",
         "Terry.HC"
       ],
       "historical_command": [
-        "D:\\Lari-workspace\\TERI\\aiwnios\\worktree\\Aiwnios-main\\aiwnios.exe",
+        "<preserved-migration-source>\\aiwnios\\worktree\\Aiwnios-main\\aiwnios.exe",
         "-t",
-        "D:/Lari-workspace/TERI/experiments/m0-reproduction/aiwnios-run",
+        "<preserved-migration-source>/experiments/m0-reproduction/aiwnios-run",
         "-c",
         "Terry.HC"
       ]
     },
     {
       "command": [
-        "D:\\TERI\\aiwnios\\worktree\\Aiwnios-main\\aiwnios.exe",
+        ".\\aiwnios\\worktree\\Aiwnios-main\\aiwnios.exe",
         "-t",
-        "D:/TERI/experiments/m0-reproduction/aiwnios-run",
+        "./experiments/m0-reproduction/aiwnios-run",
         "-c",
         "Terry.HC"
       ],
@@ -94,16 +94,16 @@
         1380352
       ],
       "canonical_rerun_command": [
-        "D:\\TERI\\aiwnios\\worktree\\Aiwnios-main\\aiwnios.exe",
+        ".\\aiwnios\\worktree\\Aiwnios-main\\aiwnios.exe",
         "-t",
-        "D:/TERI/experiments/m0-reproduction/aiwnios-run",
+        "./experiments/m0-reproduction/aiwnios-run",
         "-c",
         "Terry.HC"
       ],
       "historical_command": [
-        "D:\\Lari-workspace\\TERI\\aiwnios\\worktree\\Aiwnios-main\\aiwnios.exe",
+        "<preserved-migration-source>\\aiwnios\\worktree\\Aiwnios-main\\aiwnios.exe",
         "-t",
-        "D:/Lari-workspace/TERI/experiments/m0-reproduction/aiwnios-run",
+        "<preserved-migration-source>/experiments/m0-reproduction/aiwnios-run",
         "-c",
         "Terry.HC"
       ]
@@ -122,16 +122,16 @@
   "timing_scope": "process startup plus boot plus 64 greedy tokens; wall clock",
   "weights": {
     "copied_weight_hash_matches_frozen_metadata": true,
-    "path": "D:\\TERI\\experiments\\m0-reproduction\\aiwnios-run\\terry.bin",
+    "path": ".\\experiments\\m0-reproduction\\aiwnios-run\\terry.bin",
     "sha256": "F36D3E4103188FF78F34B4605F23AC928E9353265315009EA7B637E0FA076F96",
     "size_bytes": 1380352,
-    "historical_path": "D:\\Lari-workspace\\TERI\\experiments\\m0-reproduction\\aiwnios-run\\terry.bin"
+    "historical_path": "<preserved-migration-source>\\experiments\\m0-reproduction\\aiwnios-run\\terry.bin"
   },
-  "historical_execution_workspace": "D:\\Lari-workspace\\TERI",
-  "current_artifact_workspace": "D:\\TERI",
-  "historical_last_log": "D:\\Lari-workspace\\TERI\\experiments\\m0-reproduction\\aiwnios-run.log",
-  "path_migration_note": "The original command arrays record the actual historical execution path. Current artifact pointers and canonical_rerun_command values use D:\\TERI.",
-  "canonical_rebuild_hcrt2_path": "D:\\TERI\\aiwnios\\worktree\\Aiwnios-main\\HCRT2.BIN",
+  "historical_execution_workspace": "<preserved-migration-source>",
+  "current_artifact_workspace": ".",
+  "historical_last_log": "<preserved-migration-source>\\experiments\\m0-reproduction\\aiwnios-run.log",
+  "path_migration_note": "The original command arrays record the actual historical execution path. Current artifact pointers and canonical_rerun_command values use ..",
+  "canonical_rebuild_hcrt2_path": ".\\aiwnios\\worktree\\Aiwnios-main\\HCRT2.BIN",
   "canonical_rebuild_hcrt2_sha256": "E57BDF03DB67E84943B9E014FC45571DD10CFFA15BDCC07823CEF47038851DEB",
-  "historical_hcrt2_path": "D:\\TERI\\aiwnios\\historical-build-20261128\\HCRT2.BIN"
+  "historical_hcrt2_path": ".\\aiwnios\\historical-build-20261128\\HCRT2.BIN"
 }

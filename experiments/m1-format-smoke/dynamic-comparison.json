@@ -24,15 +24,15 @@
     "relative_tolerance": 1e-06
   },
   "inputs": {
-    "log": "D:\\TERI\\experiments\\m1-format-smoke\\aiwnios-dynamic-final.log",
+    "log": ".\\experiments\\m1-format-smoke\\aiwnios-dynamic-final.log",
     "log_sha256": "532921772DE686C2B3770F3524270D9FF7B8B80C45D65B6A8375A1DD4DB91619",
-    "model": "D:\\TERI\\experiments\\m1-format-smoke\\dynamic-fixture\\model.teri",
-    "reference": "D:\\TERI\\experiments\\m1-format-smoke\\dynamic-fixture\\reference.json",
+    "model": ".\\experiments\\m1-format-smoke\\dynamic-fixture\\model.teri",
+    "reference": ".\\experiments\\m1-format-smoke\\dynamic-fixture\\reference.json",
     "reference_sha256": "D716BC7898CFF7C64607C5F3AC08A7EF8C2495C759CFFAEF14CEF1F641C7CF5F",
     "runtime_exit_code": 0
   },
   "schema_version": 1,
   "status": "pass",
-  "historical_execution_workspace": "D:\\Lari-workspace\\TERI",
-  "current_artifact_workspace": "D:\\TERI"
+  "historical_execution_workspace": "<preserved-migration-source>",
+  "current_artifact_workspace": "."
 }

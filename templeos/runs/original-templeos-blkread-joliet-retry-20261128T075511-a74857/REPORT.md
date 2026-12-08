@@ -1,14 +1,14 @@
 Fresh-run result: INCONCLUSIVE NEGATIVE. Correct include command returned without a visible error, but the one `IsoProbe;` call produced `ERROR: Undefined identifier at "IsoProbe"`. No `BlkRead` call or guest payload readback occurred. No retry was made.
 
 Run location and prior run
-- Fresh folder: `D:\TERI\templeos\runs\original-templeos-blkread-joliet-retry-20261128T075511-a74857`.
-- The prior failed run was preserved unchanged at `D:\TERI\templeos\runs\original-templeos-blkread-joliet-probe-20261128T074146-e70db2`.
+- Fresh folder: `.\templeos\runs\original-templeos-blkread-joliet-retry-20261128T075511-a74857`.
+- The prior failed run was preserved unchanged at `.\templeos\runs\original-templeos-blkread-joliet-probe-20261128T074146-e70db2`.
 - The new run used the same validated helper FAT32 raw backing image from that prior run, unchanged, behind a newly created QCOW2 overlay. It reused the same Joliet ISO content in a fresh copy.
 
 Inputs and host-confirmed expected result
-- Original TempleOS 5.03 ISO: `D:\TERI\templeos\iso\TempleOS_v5-03.ISO`, 17,346,560 bytes, SHA-256 `3C68CA395D0B64F779F1FFA330E2685798B17862E3C36AE4E349537FD676B40B`.
+- Original TempleOS 5.03 ISO: `.\templeos\iso\TempleOS_v5-03.ISO`, 17,346,560 bytes, SHA-256 `3C68CA395D0B64F779F1FFA330E2685798B17862E3C36AE4E349537FD676B40B`.
 - Joliet ISO: `teri-imapi-joliet.iso`, 53,248 bytes, SHA-256 `5F14D4BA3358EE465949F5F900491F78AA28814B0344B12FFA24A57F40DE4675`.
-- Shared raw helper backing: `D:\TERI\templeos\runs\original-templeos-blkread-joliet-probe-20261128T074146-e70db2\helper-fat32.raw`, 67,108,864 bytes, SHA-256 `7D9407DB8FEDF1A4518568663DF2C9A49EC01F6133748543D9D1C78B12FA4695`.
+- Shared raw helper backing: `.\templeos\runs\original-templeos-blkread-joliet-probe-20261128T074146-e70db2\helper-fat32.raw`, 67,108,864 bytes, SHA-256 `7D9407DB8FEDF1A4518568663DF2C9A49EC01F6133748543D9D1C78B12FA4695`.
 - Helper source copy `ISOPROBE.HC`, 1,524 bytes, SHA-256 `17AD6F40ADA591E84D76CEB71B00549521A8B94FA9BBBDFB4694C1D9080BE7A2`.
 - Host parse evidence is copied to `evidence/host-joliet-parse.json` and `.txt`: Joliet SVD sector 17, root extent 24 (2048-byte blocks), root size 122; root entry at offset 68 encodes `HELLO.HC;1` in Joliet UCS-2BE, extent 25, size 25. Payload exactly `Print("Hello, World!");\r\n`, SHA-256 `19DE815AD440C4521E7016127415BA6E248EA0726B9C4352D0A9895603163796`, host FNV-1a64 `30222AA5770EABEE`.
 

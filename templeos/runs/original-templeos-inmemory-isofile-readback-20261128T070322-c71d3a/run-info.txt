@@ -1,3 +1,3 @@
-RunDir=D:\TERI\templeos\runs\original-templeos-inmemory-isofile-readback-20261128T070322-c71d3a
+RunDir=.\templeos\runs\original-templeos-inmemory-isofile-readback-20261128T070322-c71d3a
 StartedUTC=2026-11-28T12:03:22.9463048Z
 PriorReadbackRetry=original-templeos-iso1file-readback-retry-20261128T065050-b62c91

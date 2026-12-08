@@ -9,7 +9,8 @@ TERI (TempleOS Engine for Reasoning and Inference) is an open-source and open-we
 - Training and inference should remain reproducible with documented local tools and formats. Release instructions must disclose optional service requirements, costs, and limits.
 - TERI is independent from LARI. Keep repositories, workspaces, datasets, model artifacts, and runtime processes separate.
 - Report positive and negative findings, failed experiments, numerical checks, compatibility boundaries, and known model limitations. Distinguish verified Aiwnios inference from verified original TempleOS execution and from planned work.
-- TERI is a free, open-source/open-weight TempleOS/HolyC/DolDoc research project. TERI will never compete with any other AI model and is not an alternative or substitute for general AI models or services; preserve this permanent purpose in the project's research and training scope.
+- TERI is an independent, free and open-source/open-weight project dedicated to Terry A. Davis. It researches capable, resource-efficient intelligence native to TempleOS, HolyC, and DolDoc, and is not intended to substitute for OpenAI models or services. Technical benchmarking and outperforming TempleOS-specific implementations are in scope; keep comparisons research-focused and not personal.
+- If the intended use changes, reassess any training-data terms or service-policy basis that depended on the prior scope before generating, selecting, training on, or distributing model material. A CC0 dedication or ownership of output does not override applicable service terms.
 
 ## Artifact licensing
 
@@ -23,6 +24,10 @@ TERI (TempleOS Engine for Reasoning and Inference) is an open-source and open-we
 | Tribute artwork | Separate asset-specific dedication | See `ARTWORK_PROVENANCE.md`; its terms do not determine software, corpus, or model rights. |
 
 The intent to publish open weights is permanent. Unresolved provenance for a historical checkpoint or source is tracked as a bounded issue for that artifact. It does not make all model weights private and must not block an independently built clean-room lineage. If redistribution rights are unclear for a source, exclude it from the clean training lineage and provide a reproducible acquisition or preparation path where allowed.
+
+## Current-use corpus holds
+
+Honor a dataset directory's `CURRENT_USE_HOLD.json` before training or redistributing its corpus payloads. The trainer rejects held manifests before opening train or validation payload files. Preserve the original manifest hashes and completed run records. A hold may be lifted only by a dated review that identifies the governing terms and provenance, lists the exact cleared manifest hashes, and links to an existing project-relative review record. Rights to existing or derived model artifacts remain subject to separate review; a corpus hold does not by itself label all weights private.
 
 ## Corpus and model lineage requirements
 

@@ -7,7 +7,7 @@
 
 ## Inputs and hashes
 
-- Original TempleOS ISO: `D:\TERI\templeos\iso\TempleOS_v5-03.ISO`, 17,346,560 bytes, SHA-256 `3C68CA395D0B64F779F1FFA330E2685798B17862E3C36AE4E349537FD676B40B` before and after the run.
+- Original TempleOS ISO: `.\templeos\iso\TempleOS_v5-03.ISO`, 17,346,560 bytes, SHA-256 `3C68CA395D0B64F779F1FFA330E2685798B17862E3C36AE4E349537FD676B40B` before and after the run.
 - Read-only secondary image copied from the prior validated IMAPI2FS run: `teri-imapi-joliet.iso`, 53,248 bytes, SHA-256 `5F14D4BA3358EE465949F5F900491F78AA28814B0344B12FFA24A57F40DE4675` before and after.
 - Harmless source copy: `HELLO.HC`, 25 bytes, SHA-256 `19DE815AD440C4521E7016127415BA6E248EA0726B9C4352D0A9895603163796`; contents are `Print("Hello, World!");` plus CRLF. Expected host-side FNV-1a 64-bit checksum: `30222AA5770EABEE` (`expected-readback.txt`). This checksum was not calculated by the guest because the readback call was never reached.
 - Pinned source route supplied for this experiment: `Kernel/BlkDev/FileSysISO.HC` at commit `c26482bb6ad3f80106d28504ec5db3c6a360732c`, specifically `ISO1FileRead(CDrv *dv,U8 *cur_dir,U8 *filename,I64 *_size,I64 *_attr)` and Joliet filename decoding. The intended guest call was `ISO1FileRead(Let2Drv('U'),"/","HELLO.HC",&size,&attr)` with size/text/checksum validation. Source reference: https://raw.githubusercontent.com/cia-foundation/TempleOS/c26482bb6ad3f80106d28504ec5db3c6a360732c/Kernel/BlkDev/FileSysISO.HC

@@ -1,0 +1,24 @@
+{
+  "command": "python research\\cleanroom-synthetic-holyc-dolldoc-2026-11-29\\verify_tranche.py",
+  "generator_sha256": "1baa147f8cc62dc5951d4f9b154cbb5645bf5abc955aee065db234aebd867288",
+  "not_run": [
+    "Aiwnios compiler/runtime",
+    "original TempleOS / QEMU",
+    "DolDoc rendering and visual layout"
+  ],
+  "parser": "tools/doldoc.py",
+  "parser_sha256": "6e9345b9511d83d41d067d5aca6856078f071931cbbdef62719a402c3823f02f",
+  "records_jsonl_sha256": "63eec6e28efd31175f0ee66202eb100d9b7ebbdb705aef8720523160559c350a",
+  "result": "PASS",
+  "validator": "verify_tranche.py",
+  "validator_sha256": "b22c29671c524b665efe7df6427910a981a30b5b03664db47a451049dc6d8e1a",
+  "verified": [
+    "120 records; exact text uniqueness",
+    "80 train / 20 validation / 20 final_eval",
+    "family-disjoint split assignments",
+    "source-level provenance and rights labels",
+    "per-record hashes, manifest record hashes, and whole-file hashes",
+    "HolyC generated signature, delimiters, and arithmetic checks",
+    "DolDoc parse and exact source roundtrip with TERI host parser"
+  ]
+}

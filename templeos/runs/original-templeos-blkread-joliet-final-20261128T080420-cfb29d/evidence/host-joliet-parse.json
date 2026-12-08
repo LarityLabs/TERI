@@ -1,5 +1,5 @@
 {
-  "iso": "D:\\TERI\\templeos\\runs\\original-templeos-blkread-joliet-probe-20261128T074146-e70db2\\teri-imapi-joliet.iso",
+  "iso": ".\\templeos\\runs\\original-templeos-blkread-joliet-probe-20261128T074146-e70db2\\teri-imapi-joliet.iso",
   "iso_size": 53248,
   "iso_sha256": "5F14D4BA3358EE465949F5F900491F78AA28814B0344B12FFA24A57F40DE4675",
   "descriptors": [

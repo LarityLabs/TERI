@@ -1,7 +1,7 @@
 # TERI corpus and source rights/provenance audit
 
 **Date:** 2026-11-28  
-**Workspace:** `D:\TERI` only  
+**Workspace:** repository root only  
 **Scope:** Read-only inspection of `DATASET.md`, `DATASET_MANIFEST.json`, `RESEARCH_LOG.md`, source-intake/extraction records, preserved archives and manifest-listed files; bounded review of cited public source and rights statements. No training, corpus download, redistribution, or edits to shared status/manifests/source files were performed.
 
 ## Findings at a glance
@@ -74,7 +74,7 @@ The extraction record and manifest say the five payloads were read from the loca
 
 ## Method record
 
-- Workspace: `D:\TERI`; PowerShell `7.6.9`, Python `3.13.5`.
+- Workspace: repository root; PowerShell `7.6.9`, Python `3.13.5`.
 - Read-only file/record review included `DATASET.md`, `DATASET_MANIFEST.json`, `RESEARCH_LOG.md`, `research/templeos_source_intake_2026-11-28.md`, `research/templeos_iso_pilot_extraction_2026-11-28.md`, `baseline/TERRY-v003/manifest.json`, `baseline/TERRY-v003/train.py`, `baseline/TERRY-v003/README.md`, `templeos/iso/TempleOS_v5-03.ISO.provenance.json`, and listed archives/payloads.
 - Archive comparison was performed in memory with Python `zipfile` and `hashlib.sha256`; no source archive member was written or modified. Candidate hashes were recomputed directly from the five local files. No model or corpus transforms were run.
 - Web review used project/source pages, not secondary legal analysis. URLs above are direct source links. Retrieval date: 2026-11-28.

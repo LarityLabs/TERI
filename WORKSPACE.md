@@ -55,13 +55,13 @@ When a directive and an AIWG rule conflict, follow the rule and say plainly that
 
 ### TERI workspace boundary
 
-TERI is a Larity Labs project independent from LARI. The sole canonical TERI workspace is `D:\TERI`, and the sole configured Git remote is `https://github.com/LarityLabs/TERI.git`. Run all TERI training, tests, builds, exports, agents, and AIWG project operations from `D:\TERI` only. Never place TERI work inside or modify unrelated LARI artifacts.
+TERI is a Larity Labs project independent from LARI. The root of this checked-out repository is the canonical TERI workspace, and the sole configured Git remote is `https://github.com/LarityLabs/TERI.git`. Run all TERI training, tests, builds, exports, agents, and AIWG project operations from this repository root only. Never place TERI work inside or modify unrelated LARI artifacts.
 
-`D:\Lari-workspace\TERI` is the preserved, verified migration source. Do not use it as a working directory or start processes there. Keep it intact until the user explicitly authorizes cleanup.
+The preserved, verified migration source is archival only. Do not use it as a working directory or start processes there. Keep it intact until the user explicitly authorizes cleanup.
 
 ### Open-project scope
 
-TERI is free and open source/open weight, focused on TempleOS, HolyC, and DolDoc research. TERI will never compete with any other AI model and is not an alternative or substitute for general AI models or services. Users must be able to inspect, modify, train, fine-tune, and run TERI locally without mandatory accounts, cloud services, hosted inference, activation, or remote control. Preserve artifact-specific provenance and third-party licensing; keep historical TERRY as separate research evidence and use independent clean-room training for downloadable weights.
+TERI is an independent, free and open-source/open-weight research project dedicated to Terry A. Davis. Its technical objective is capable, resource-efficient intelligence native to TempleOS, HolyC, and DolDoc. It is not intended to substitute for OpenAI models or services; comparative benchmarking and outperforming TempleOS-specific implementations are in scope. Keep comparisons technical and research-focused, not personal. Users must be able to inspect, modify, train, fine-tune, and run TERI locally without mandatory accounts, cloud services, hosted inference, activation, or remote control. Preserve artifact-specific provenance and third-party licensing; keep historical TERRY as separate research evidence and use independent clean-room training for downloadable weights. Reassess training-data terms whenever the project's intended use changes.
 
 Add project conventions, local hook/context pointers, and links to deeper project documents here.
 

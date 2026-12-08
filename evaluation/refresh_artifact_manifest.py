@@ -19,6 +19,9 @@ ADDITIONAL = {
     "ROADMAP.md": "project_roadmap",
     "STATUS.md": "current_evidence_bounded_project_status",
     "TRAINING.md": "CPU_first_training_workflow_and_synthetic_smoke_record",
+    "LICENSES.md": "third_party_source_and_dependency_license_provenance",
+    "RESEARCH_LOG.md": "dated_research_and_verification_history",
+    "requirements-cpu.txt": "pinned_local_CPU_training_test_and_export_dependencies",
     "CHECKPOINT_REGISTRY.json": "checkpoint_provenance_registry",
     "EXPERIMENT_REGISTRY.json": "experiment_evidence_registry",
     ".aiwg/aiwg.config": "TERI_project_specific_AIWG_configuration",
@@ -26,6 +29,33 @@ ADDITIONAL = {
     "tests/test_teri_training.py": "training_resume_provenance_and_export_tests",
     "evaluation/create_training_smoke_fixture.py": "deterministic_synthetic_training_fixture_generator",
     "evaluation/refresh_artifact_manifest.py": "artifact_manifest_refresh_utility",
+    "templeos/DOLDOC_PARSER.md": "deterministic_non_executing_DolDoc_subset_scope",
+    "tools/doldoc.py": "TERI_authored_DolDoc_subset_parser_and_serializer",
+    "tests/test_doldoc.py": "synthetic_DolDoc_parser_regression_tests",
+    "tests/fixtures/doldoc/minimal.dd": "synthetic_DolDoc_roundtrip_fixture",
+    "experiments/doldoc-native-2026-11-29/REPORT.md": "SP_sprite_reference_parser_slice_and_source_audit",
+    "experiments/native-templeos-dev/source-audit-20261129/REPORT.md": "pinned_TempleOS_user_space_startup_hook_source_audit",
+    "research/original-templeos-invalid-opcode-audit-2026-11-29/REPORT.md": "pinned_TempleOS_RunFile_LastFun_invalid_opcode_source_audit",
+    "experiments/cleanroom-v2-continued-2026-11-29/RESULTS.md": "step_1100_continuation_negative_probe_result",
+    "experiments/cleanroom-v2-continued-2026-11-29/INDEPENDENT_REVIEW.md": "independent_Luna_lineage_and_score_reproduction_review",
+    "experiments/cleanroom-v2-continued-2026-11-29/config.json": "100_step_CPU_resume_configuration",
+    "experiments/cleanroom-v2-continued-2026-11-29/prepare_candidate.py": "fresh_probe_and_resume_candidate_preparation",
+    "experiments/cleanroom-v2-continued-2026-11-29/evaluate_fresh.py": "heldout_probe_byte_NLL_evaluator",
+    "experiments/cleanroom-v2-continued-2026-11-29/eval_language.txt": "self_authored_fresh_general_language_probe",
+    "experiments/cleanroom-v2-continued-2026-11-29/eval_mathematics.txt": "self_authored_fresh_mathematics_probe",
+    "experiments/cleanroom-v2-continued-2026-11-29/eval_python.txt": "self_authored_fresh_Python_probe",
+    "experiments/cleanroom-v2-continued-2026-11-29/eval_holyc.txt": "self_authored_fresh_HolyC_probe",
+    "experiments/cleanroom-v2-continued-2026-11-29/eval_doldoc.txt": "self_authored_fresh_DolDoc_probe",
+    "experiments/cleanroom-v2-continued-2026-11-29/evaluation-before.json": "step_1000_baseline_fresh_probe_scores",
+    "experiments/cleanroom-v2-continued-2026-11-29/evaluation-after.json": "step_1100_candidate_fresh_probe_scores",
+    "experiments/cleanroom-v2-continued-2026-11-29/metrics.jsonl": "100_update_resume_metrics",
+    "experiments/cleanroom-v2-continued-2026-11-29/run-result.json": "resume_training_checkpoint_and_environment_record",
+    "experiments/cleanroom-v2-continued-2026-11-29/checkpoint-1100.pt": "local_unqualified_step_1100_candidate_checkpoint",
+    "experiments/cleanroom-generation-probe-20261129/REPORT.md": "Aiwnios_cleanroom_v2_generation_quality_probe_report",
+    "experiments/cleanroom-generation-probe-20261129/report.json": "exact_generation_outputs_and_prompt_property_checks",
+    "experiments/cleanroom-generation-probe-20261129/prompts.json": "self_authored_fixed_seed_generation_prompts",
+    "experiments/cleanroom-generation-probe-20261129/run_probe.py": "reproducible_Aiwnios_generation_probe_runner",
+    "experiments/cleanroom-generation-probe-20261129/aiwnios-run.log": "full_Aiwnios_generation_probe_output",
     "aiwnios/worktree/Aiwnios-main/cmake/DetectArch.cmake": "local_Aiwnios_architecture_probe_fallback_for_CMake_regeneration",
     "aiwnios/historical-build-20261128/aiwnios.exe": "preserved_pre_migration_Aiwnios_executable",
     "aiwnios/historical-build-20261128/HCRT2.BIN": "preserved_pre_migration_Aiwnios_HolyC_runtime_image",
@@ -272,7 +302,7 @@ def main() -> int:
         raise SystemExit("missing manifest artifacts: " + ", ".join(missing))
     document["artifacts"] = artifacts
     document["verification"] = (
-        "SHA-256 values are recomputed from local files under the canonical D:\\TERI workspace. "
+        "SHA-256 values are recomputed from local files under the canonical . workspace. "
         "The full pre-copy source inventory is in migration/source-inventory.jsonl; large local toolchain "
         "and training artifacts remain excluded from Git according to .gitignore."
     )

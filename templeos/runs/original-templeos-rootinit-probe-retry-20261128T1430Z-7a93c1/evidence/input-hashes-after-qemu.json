@@ -1,34 +1,34 @@
 [
   {
-    "path": "D:\\TERI\\templeos\\iso\\TempleOS_v5-03.ISO",
+    "path": ".\\templeos\\iso\\TempleOS_v5-03.ISO",
     "size": 17346560,
     "sha256": "3C68CA395D0B64F779F1FFA330E2685798B17862E3C36AE4E349537FD676B40B",
     "before_sha256": "3C68CA395D0B64F779F1FFA330E2685798B17862E3C36AE4E349537FD676B40B",
     "unchanged": true
   },
   {
-    "path": "D:\\TERI\\templeos\\runs\\original-templeos-rootinit-probe-retry-20261128T1430Z-7a93c1\\teri-imapi-joliet.iso",
+    "path": ".\\templeos\\runs\\original-templeos-rootinit-probe-retry-20261128T1430Z-7a93c1\\teri-imapi-joliet.iso",
     "size": 53248,
     "sha256": "5F14D4BA3358EE465949F5F900491F78AA28814B0344B12FFA24A57F40DE4675",
     "before_sha256": "5F14D4BA3358EE465949F5F900491F78AA28814B0344B12FFA24A57F40DE4675",
     "unchanged": true
   },
   {
-    "path": "D:\\TERI\\templeos\\runs\\original-templeos-blkread-joliet-probe-20261128T074146-e70db2\\helper-fat32.raw",
+    "path": ".\\templeos\\runs\\original-templeos-blkread-joliet-probe-20261128T074146-e70db2\\helper-fat32.raw",
     "size": 67108864,
     "sha256": "7D9407DB8FEDF1A4518568663DF2C9A49EC01F6133748543D9D1C78B12FA4695",
     "before_sha256": "7D9407DB8FEDF1A4518568663DF2C9A49EC01F6133748543D9D1C78B12FA4695",
     "unchanged": true
   },
   {
-    "path": "D:\\TERI\\templeos\\runs\\original-templeos-rootinit-probe-retry-20261128T1430Z-7a93c1\\ISOPROBE.HC",
+    "path": ".\\templeos\\runs\\original-templeos-rootinit-probe-retry-20261128T1430Z-7a93c1\\ISOPROBE.HC",
     "size": 1273,
     "sha256": "7D7211B675F0431CA5C55C6C582CC091B44C781B742BBDF2586452A952651197",
     "before_sha256": "7D7211B675F0431CA5C55C6C582CC091B44C781B742BBDF2586452A952651197",
     "unchanged": true
   },
   {
-    "path": "D:\\TERI\\templeos\\runs\\original-templeos-rootinit-probe-retry-20261128T1430Z-7a93c1\\helper-fat32-overlay.qcow2",
+    "path": ".\\templeos\\runs\\original-templeos-rootinit-probe-retry-20261128T1430Z-7a93c1\\helper-fat32-overlay.qcow2",
     "size": 393216,
     "sha256": "E53E49FE8DE69CAF29B1FD02292C71EA224C876A83F565116069E5327E91CB2A",
     "before_sha256": "E53E49FE8DE69CAF29B1FD02292C71EA224C876A83F565116069E5327E91CB2A",

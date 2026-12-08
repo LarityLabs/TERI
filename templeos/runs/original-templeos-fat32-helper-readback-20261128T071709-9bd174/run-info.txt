@@ -1,1 +1,1 @@
-RunDir=D:\TERI\templeos\runs\original-templeos-fat32-helper-readback-20261128T071709-9bd174 StartedUTC=2026-11-28T12:17:09.9576976Z OriginalTempleOS=true ReadOnlyQemuPlan=true HelperFat32Path=helper-fat32.raw
+RunDir=.\templeos\runs\original-templeos-fat32-helper-readback-20261128T071709-9bd174 StartedUTC=2026-11-28T12:17:09.9576976Z OriginalTempleOS=true ReadOnlyQemuPlan=true HelperFat32Path=helper-fat32.raw

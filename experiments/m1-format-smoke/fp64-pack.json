@@ -7,7 +7,7 @@
       "vocab_size": 128
     },
     "parameter_count": 172544,
-    "path": "D:\\TERI\\baseline\\TERRY-v003\\checkpoint.pt",
+    "path": ".\\baseline\\TERRY-v003\\checkpoint.pt",
     "step": 1000
   },
   "checks": {
@@ -40,6 +40,6 @@
   },
   "operation": "pack",
   "status": "verified",
-  "historical_execution_workspace": "D:\\Lari-workspace\\TERI",
-  "current_artifact_workspace": "D:\\TERI"
+  "historical_execution_workspace": "<preserved-migration-source>",
+  "current_artifact_workspace": "."
 }

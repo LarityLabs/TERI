@@ -1,0 +1,1 @@
+Print("MINIMAL_FILE_EXEC_OK");

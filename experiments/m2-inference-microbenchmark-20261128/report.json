@@ -1,19 +1,19 @@
 {
   "artifacts": {
-    "D:\\TERI\\aiwnios\\worktree\\Aiwnios-main\\aiwnios.exe": "118A9855EE685DB040F19F388EEE99822038206C82B2A69929B963CD14CC0DC2",
-    "D:\\TERI\\experiments\\m2-inference-microbenchmark-20261128\\run\\HCRT2.BIN": "1E9A65399519C6FE1F0A82ED1F174DCE056E1867F8962F1D3D8E62D0D33DCEDD",
-    "D:\\TERI\\experiments\\m2-inference-microbenchmark-20261128\\run\\InferenceMicrobenchmark.HC": "2E8874217E72ADC7FBC569A66BDCA1A73EFFB20A67300B29A7037596C666D5E3",
-    "D:\\TERI\\experiments\\m2-inference-microbenchmark-20261128\\run\\Registry.HC.Z": "A38C4006E95F01D261C2DD8413958B53BC8AB0DDAA8D9CE0AB5B8920314D7431",
-    "D:\\TERI\\experiments\\m2-inference-microbenchmark-20261128\\run\\model.teri": "66380B5E8EBF28134A3D18D602EB029F5E9FFFBA47872C6E8F8EE6FE8AFF4CE6",
-    "D:\\TERI\\experiments\\m2-inference-microbenchmark-20261128\\run\\src\\TLMGeneration.HC": "98131803586CED4E6D01C1E1A36E7E426FC7C03802B0D9199E8A8B5B30CEC274",
-    "D:\\TERI\\experiments\\m2-inference-microbenchmark-20261128\\run\\src\\TLMModelV1.HC": "68CC2BC3433ECDFD897B0A05755262581F56F849F4765BA2B7D4FE12F980D0ED",
-    "D:\\TERI\\experiments\\m2-inference-microbenchmark-20261128\\run\\src\\TLMSha256.HC": "DD37073FBC2BEBEA2EE2D152405966DCB1AA6FED3D8769567C47439F536D0813",
-    "D:\\TERI\\experiments\\m2-inference-microbenchmark-20261128\\run_microbenchmark.py": "C18BC392240168BA9F2C2CA88DFF128DDBF824062F17FB54510CBDB4DDBC603E"
+    ".\\aiwnios\\worktree\\Aiwnios-main\\aiwnios.exe": "118A9855EE685DB040F19F388EEE99822038206C82B2A69929B963CD14CC0DC2",
+    ".\\experiments\\m2-inference-microbenchmark-20261128\\run\\HCRT2.BIN": "1E9A65399519C6FE1F0A82ED1F174DCE056E1867F8962F1D3D8E62D0D33DCEDD",
+    ".\\experiments\\m2-inference-microbenchmark-20261128\\run\\InferenceMicrobenchmark.HC": "2E8874217E72ADC7FBC569A66BDCA1A73EFFB20A67300B29A7037596C666D5E3",
+    ".\\experiments\\m2-inference-microbenchmark-20261128\\run\\Registry.HC.Z": "A38C4006E95F01D261C2DD8413958B53BC8AB0DDAA8D9CE0AB5B8920314D7431",
+    ".\\experiments\\m2-inference-microbenchmark-20261128\\run\\model.teri": "66380B5E8EBF28134A3D18D602EB029F5E9FFFBA47872C6E8F8EE6FE8AFF4CE6",
+    ".\\experiments\\m2-inference-microbenchmark-20261128\\run\\src\\TLMGeneration.HC": "98131803586CED4E6D01C1E1A36E7E426FC7C03802B0D9199E8A8B5B30CEC274",
+    ".\\experiments\\m2-inference-microbenchmark-20261128\\run\\src\\TLMModelV1.HC": "68CC2BC3433ECDFD897B0A05755262581F56F849F4765BA2B7D4FE12F980D0ED",
+    ".\\experiments\\m2-inference-microbenchmark-20261128\\run\\src\\TLMSha256.HC": "DD37073FBC2BEBEA2EE2D152405966DCB1AA6FED3D8769567C47439F536D0813",
+    ".\\experiments\\m2-inference-microbenchmark-20261128\\run_microbenchmark.py": "C18BC392240168BA9F2C2CA88DFF128DDBF824062F17FB54510CBDB4DDBC603E"
   },
   "command": [
-    "D:\\TERI\\aiwnios\\worktree\\Aiwnios-main\\aiwnios.exe",
+    ".\\aiwnios\\worktree\\Aiwnios-main\\aiwnios.exe",
     "-t",
-    "D:/TERI/experiments/m2-inference-microbenchmark-20261128/run",
+    "./experiments/m2-inference-microbenchmark-20261128/run",
     "-c",
     "InferenceMicrobenchmark.HC"
   ],
@@ -69,7 +69,7 @@
         ],
         "total_us": 398657
       },
-      "log": "D:\\TERI\\experiments\\m2-inference-microbenchmark-20261128\\run-1.log",
+      "log": ".\\experiments\\m2-inference-microbenchmark-20261128\\run-1.log",
       "log_sha256": "15934E50543FF7EB9901E7765DAF79228B522D22D119742B08E33C89E0E1ACF0",
       "passed": true,
       "sampling": {
@@ -129,7 +129,7 @@
         ],
         "total_us": 385127
       },
-      "log": "D:\\TERI\\experiments\\m2-inference-microbenchmark-20261128\\run-2.log",
+      "log": ".\\experiments\\m2-inference-microbenchmark-20261128\\run-2.log",
       "log_sha256": "35A6B4BB6A896EE007C2CBC71ECA6EC83814D82FF754696C384BEB758C3CBBCE",
       "passed": true,
       "sampling": {
@@ -189,7 +189,7 @@
         ],
         "total_us": 404041
       },
-      "log": "D:\\TERI\\experiments\\m2-inference-microbenchmark-20261128\\run-3.log",
+      "log": ".\\experiments\\m2-inference-microbenchmark-20261128\\run-3.log",
       "log_sha256": "823553C3482E5387F43E9C374399040EDA9B67778F7386B4382FA125EA8E611C",
       "passed": true,
       "sampling": {
@@ -213,5 +213,5 @@
   ],
   "runtime": "Aiwnios on Windows; not original TempleOS",
   "timer": "Aiwnios __GetTicksHP, Windows QueryPerformanceCounter converted to integer microseconds",
-  "working_directory": "D:\\TERI\\experiments\\m2-inference-microbenchmark-20261128\\run"
+  "working_directory": ".\\experiments\\m2-inference-microbenchmark-20261128\\run"
 }

@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "dataset_id": "cleanroom-teri-synthetic-v2",
+  "effective_date": "2026-12-03",
+  "status": "quarantined_pending_generation_terms_and_provenance_review",
+  "training_permitted": false,
+  "reason": "Generation-specific governing agreement and source/provenance eligibility have not been established. The clarified specialized, non-substitutive project intent does not by itself clear the individual Terms of Use competition clause or any other applicable agreement.",
+  "held_manifest_sha256": {
+    "corpus_manifest.json": "0DA228C512AB63AC798ABC8721998EE16D844E9E74959D9175DDE13FAA91C5F6",
+    "training_manifest.json": "B8773F476B8FD2796A8A78B23192E4EFC010684A487CE8E05E7A4DE4B81F642B",
+    "training-development-manifest.json": "40BAE0A476E7C5624B55138A23F7AD6A71C0C0446D0EC6722FAD1FA0D081401E"
+  },
+  "preservation": "All manifests, generated records, checkpoints, and completed experiment results remain unchanged as historical evidence. This hold does not classify all AI-assisted material or any model weights as inherently private and does not alter an existing remote release.",
+  "release_condition": "A dated rights review must identify the agreement governing the generation, resolve applicable terms for the declared TERI scope, and verify source/generation provenance. To lift the training hold, update status to cleared_for_training, list the exact cleared manifest SHA-256 values in cleared_manifest_sha256, and set review_record to an existing project-relative evidence file. The trainer fails closed otherwise.",
+  "current_review": "research/cleanroom-source-rights-current-2026-11-28/SCOPE_REASSESSMENT_2026-12-03.md",
+  "corpus_redistribution_permitted": false,
+  "downstream_model_artifact_disposition": "Separate artifact-specific rights review; not classified as inherently private based on artifact type."
+}

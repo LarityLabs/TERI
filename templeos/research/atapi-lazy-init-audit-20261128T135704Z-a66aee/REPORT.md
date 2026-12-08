@@ -1,6 +1,6 @@
 # ATAPI/Joliet probe initialization audit
 
-**Scope:** read-only source/evidence diagnosis of run `D:\TERI\templeos\runs\original-templeos-runfile-20261128T132618Z-5c29a2`. No guest was launched and no existing run evidence or hash files were changed.
+**Scope:** read-only source/evidence diagnosis of run `.\templeos\runs\original-templeos-runfile-20261128T132618Z-5c29a2`. No guest was launched and no existing run evidence or hash files were changed.
 
 ## Finding
 
@@ -18,7 +18,7 @@ The host parser for the unchanged Joliet image found the SVD at sector 17 and ro
 
 ## Pinned-source path
 
-All references below point to TempleOS commit `c26482bb6ad3f80106d28504ec5db3c6a360732c`; the local checkout at `D:\TERI\templeos\research\interactive-compiler-include-audit-20261128T081617-1572df\source` is detached at that commit and clean.
+All references below point to TempleOS commit `c26482bb6ad3f80106d28504ec5db3c6a360732c`; the local checkout at `.\templeos\research\interactive-compiler-include-audit-20261128T081617-1572df\source` is detached at that commit and clean.
 
 - [`DrvMakeFreeSlot` zeroes the CDrv slot](https://github.com/cia-foundation/TempleOS/blob/c26482bb6ad3f80106d28504ec5db3c6a360732c/Kernel/BlkDev/DskDrv.HC#L38-L48); [`CDrv` places `root_clus` and `spc` in that structure](https://github.com/cia-foundation/TempleOS/blob/c26482bb6ad3f80106d28504ec5db3c6a360732c/Kernel/KernelA.HH#L2688-L2703).
 - [`Mount` selects T–Z for ATAPI and executes `BlkDevAdd`](https://github.com/cia-foundation/TempleOS/blob/c26482bb6ad3f80106d28504ec5db3c6a360732c/Adam/ABlkDev/Mount.HC#L16-L24), [without a follow-up init in the non-whole-drive path](https://github.com/cia-foundation/TempleOS/blob/c26482bb6ad3f80106d28504ec5db3c6a360732c/Adam/ABlkDev/Mount.HC#L116-L127). The [ATAPI branch only marks the drive ISO9660 and size zero](https://github.com/cia-foundation/TempleOS/blob/c26482bb6ad3f80106d28504ec5db3c6a360732c/Kernel/BlkDev/DskAddDev.HC#L155-L167); `BlkDevLockFwdingSet` only selects a shared controller lock ([DskAddDev.HC L1-L25](https://github.com/cia-foundation/TempleOS/blob/c26482bb6ad3f80106d28504ec5db3c6a360732c/Kernel/BlkDev/DskAddDev.HC#L1-L25)).
@@ -41,7 +41,7 @@ Require `root_clus=24` and `spc=4` before computing `blk=96` and making one `Blk
 
 ## Preserved run evidence and hashes
 
-The prior run remains unchanged. Inspect [`REPORT.md`](D:\TERI\templeos\runs\original-templeos-runfile-20261128T132618Z-5c29a2\REPORT.md), [`ISOPROBE.HC`](D:\TERI\templeos\runs\original-templeos-runfile-20261128T132618Z-5c29a2\ISOPROBE.HC), [`joliet-device-entered.png`](D:\TERI\templeos\runs\original-templeos-runfile-20261128T132618Z-5c29a2\evidence\joliet-device-entered.png), [`mount-returned.png`](D:\TERI\templeos\runs\original-templeos-runfile-20261128T132618Z-5c29a2\evidence\mount-returned.png), [`runfile-result-zoom.png`](D:\TERI\templeos\runs\original-templeos-runfile-20261128T132618Z-5c29a2\evidence\runfile-result-zoom.png), host parse files, and before/after hash manifests.
+The prior run remains unchanged. Inspect [`REPORT.md`](.\templeos\runs\original-templeos-runfile-20261128T132618Z-5c29a2\REPORT.md), [`ISOPROBE.HC`](.\templeos\runs\original-templeos-runfile-20261128T132618Z-5c29a2\ISOPROBE.HC), [`joliet-device-entered.png`](.\templeos\runs\original-templeos-runfile-20261128T132618Z-5c29a2\evidence\joliet-device-entered.png), [`mount-returned.png`](.\templeos\runs\original-templeos-runfile-20261128T132618Z-5c29a2\evidence\mount-returned.png), [`runfile-result-zoom.png`](.\templeos\runs\original-templeos-runfile-20261128T132618Z-5c29a2\evidence\runfile-result-zoom.png), host parse files, and before/after hash manifests.
 
 Post-run hashes (matching the recorded pre-run values):
 

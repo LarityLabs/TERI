@@ -1,0 +1,119 @@
+{
+  "checks": {
+    "ablate_101": true,
+    "ablate_202": true,
+    "all_training_examples_match_independent_integer_oracle": true,
+    "cold_reload_heldout_outputs_match": true,
+    "cold_reload_process_exit_zero": true,
+    "each_record_has_unique_fit_in_bounded_grammar": true,
+    "generated_record_compiled_in_distinct_process": true,
+    "heldout_101": true,
+    "heldout_202": true,
+    "learner_process_exit_zero": true,
+    "reject_unknown_key": true,
+    "retain_101_after_ablation": true,
+    "retain_202_after_ablation": true,
+    "two_keyed_records_induced": true
+  },
+  "cold_reload_checks": {
+    "ablate_101": true,
+    "ablate_202": true,
+    "heldout_101": true,
+    "heldout_202": true,
+    "reject_unknown_key": true,
+    "retain_101_after_ablation": true,
+    "retain_202_after_ablation": true
+  },
+  "cold_reload_observed_outputs": {
+    "101": [
+      -7,
+      7,
+      17
+    ],
+    "202": [
+      5,
+      -5,
+      -1
+    ]
+  },
+  "execution": {
+    "aiwnios_executable_sha256": "118A9855EE685DB040F19F388EEE99822038206C82B2A69929B963CD14CC0DC2",
+    "aiwnios_source_revision": "b19b4ee786cd05efebaffb6d774c3c8e52bf920c",
+    "cold_reload_process_id": 28464,
+    "command_template": [
+      ".\\aiwnios\\worktree\\Aiwnios-main\\aiwnios.exe",
+      "-t",
+      ".\\experiments\\holyc-executable-knowledge-pilot-2026-12-03",
+      "-c",
+      "<HolyC source filename>"
+    ],
+    "first_process_id": 26324,
+    "python": "3.13.2 (tags/v3.13.2:4f8bb39, Feb  4 2025, 15:23:48) [MSC v.1942 64 bit (AMD64)]",
+    "python_executable": "C:\\Python313\\python.exe",
+    "runtime": "Aiwnios on Windows; not original TempleOS",
+    "working_directory": ".\\experiments\\holyc-executable-knowledge-pilot-2026-12-03"
+  },
+  "experiment_id": "TERI-HOLYC-EXECUTABLE-KNOWLEDGE-PILOT-20261203",
+  "hashes": {
+    "aiwnios/worktree/Aiwnios-main/aiwnios.exe": "118A9855EE685DB040F19F388EEE99822038206C82B2A69929B963CD14CC0DC2",
+    "experiments/holyc-executable-knowledge-pilot-2026-12-03/ColdReload.HC": "D2F4772180384AF4F59CA01D7599E81F67362C678693B8B6574CEF1EA24E8851",
+    "experiments/holyc-executable-knowledge-pilot-2026-12-03/HCRT2.BIN": "1E9A65399519C6FE1F0A82ED1F174DCE056E1867F8962F1D3D8E62D0D33DCEDD",
+    "experiments/holyc-executable-knowledge-pilot-2026-12-03/Learn.HC": "573FFA27060BAAD2F44F8DD96ACDA923BA9CD5123960ABEE09810BD648446C85",
+    "experiments/holyc-executable-knowledge-pilot-2026-12-03/Registry.HC.Z": "A38C4006E95F01D261C2DD8413958B53BC8AB0DDAA8D9CE0AB5B8920314D7431",
+    "experiments/holyc-executable-knowledge-pilot-2026-12-03/cold-reload-run.log": "23C300137A7C57782B16B4CA976B05FF7B44B2A53F607D2A44039A668303C54E",
+    "experiments/holyc-executable-knowledge-pilot-2026-12-03/learn-run.log": "88EA6900434059BF17A6C8D653E66E36C05B2EE2EEE35478F53E5681C7F73FA4",
+    "experiments/holyc-executable-knowledge-pilot-2026-12-03/run_pilot.py": "AFD4B18F5EB6417669A6EEF4608767B9F14384FD28BF15F3069B3AA06FCCBCB0",
+    "experiments/holyc-executable-knowledge-pilot-2026-12-03/spec.json": "5612B280A67C5219BE517E668AAEB6A27E804087209649A81EB1736B745C06AE"
+  },
+  "heldout_expected_outputs": {
+    "101": [
+      -7,
+      7,
+      17
+    ],
+    "202": [
+      5,
+      -5,
+      -1
+    ]
+  },
+  "limitations": [
+    "This is bounded integer program synthesis, not a neural-model learning result or autonomous TERI capability acquisition.",
+    "Task examples, finite grammar, key identifiers, and held-out cases were authored by Larity Labs for this experiment.",
+    "Only ADD-constant and MULTIPLY-constant programs of length at most two are searched; no natural-language reasoning is evaluated.",
+    "Cold reload compiles a generated HolyC record source in a fresh Aiwnios process. Native HolyC file writing, original TempleOS execution, and crash-safe persistent memory are unverified.",
+    "Ablation verifies key-level route removal in a one-record shadow store, not a general memory database implementation.",
+    "No LARI code/runtime, external corpus, historical checkpoint, final-evaluation data, or paid compute was used."
+  ],
+  "persistence": {
+    "ablation": "each exact key excluded from a one-record shadow store while the other key is checked for retention",
+    "native_holyc_file_write_verified": false,
+    "record_key": "integer task key",
+    "representation": "learned procedures emitted as generated HolyC source and compiled after starting a separate Aiwnios process",
+    "serializer": "Python experiment harness rendered the native learner's emitted opcode/constant records"
+  },
+  "record_origin": "induced_by_TERI-authored_HolyC_enumerator_from_TERI-authored_synthetic_examples",
+  "records": [
+    {
+      "arg0": 2,
+      "arg1": 3,
+      "key": 101,
+      "matching_programs": 1,
+      "op0": 2,
+      "op1": 1,
+      "op_count": 2
+    },
+    {
+      "arg0": -1,
+      "arg1": 0,
+      "key": 202,
+      "matching_programs": 1,
+      "op0": 1,
+      "op1": 0,
+      "op_count": 1
+    }
+  ],
+  "second_record_added_incrementally": true,
+  "source_examples": "spec.json; no third-party corpus",
+  "status": "pass"
+}

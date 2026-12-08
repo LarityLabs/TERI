@@ -3,7 +3,7 @@
 - Date: 2026-11-28 (America/New_York)
 - Guest: original TempleOS 5.03 booted from the supplied ISO; this is not Aiwnios.
 - QEMU: 11.1.3; TCG, 768 MiB RAM, one virtual CPU, `-snapshot`, `-net none`.
-- ISO: `D:\TERI\templeos\iso\TempleOS_v5-03.ISO`, SHA-256 `3C68CA395D0B64F779F1FFA330E2685798B17862E3C36AE4E349537FD676B40B`.
+- ISO: `.\templeos\iso\TempleOS_v5-03.ISO`, SHA-256 `3C68CA395D0B64F779F1FFA330E2685798B17862E3C36AE4E349537FD676B40B`.
 - Disposable disk: `disposable-128MiB.raw`, 134,217,728 bytes. Pre-run SHA-256 `254BCC3FC4F27172636DF4BF32DE9F107F620D559B20D760197E452B97453917`; post-run hash is identical. It was created as a zero-filled raw image in this run directory.
 
 ## Documentation and source basis
@@ -22,7 +22,7 @@ The TempleOS installation guide says `Mount()` is used for a partitioned drive a
 The complete QEMU launch line is in `command.txt`. In brief, it ran:
 
 ```powershell
-"D:\TERI\toolchain\msys64\ucrt64\bin\qemu-system-x86_64.exe" -machine pc -m 768M -smp 1 -accel tcg -cpu qemu64 -boot order=d -cdrom "D:\TERI\templeos\iso\TempleOS_v5-03.ISO" -drive file="D:\TERI\templeos\runs\original-templeos-writable-disk-20261128T052216-f6c2a1\disposable-128MiB.raw",format=raw,if=ide,index=0 -snapshot -net none -display sdl -monitor tcp:127.0.0.1:4448,server,nowait -L "D:\TERI\toolchain\msys64\ucrt64\share\qemu" -d guest_errors -D "D:\TERI\templeos\runs\original-templeos-writable-disk-20261128T052216-f6c2a1\qemu-guest.log"
+".\toolchain\msys64\ucrt64\bin\qemu-system-x86_64.exe" -machine pc -m 768M -smp 1 -accel tcg -cpu qemu64 -boot order=d -cdrom ".\templeos\iso\TempleOS_v5-03.ISO" -drive file=".\templeos\runs\original-templeos-writable-disk-20261128T052216-f6c2a1\disposable-128MiB.raw",format=raw,if=ide,index=0 -snapshot -net none -display sdl -monitor tcp:127.0.0.1:4448,server,nowait -L ".\toolchain\msys64\ucrt64\share\qemu" -d guest_errors -D ".\templeos\runs\original-templeos-writable-disk-20261128T052216-f6c2a1\qemu-guest.log"
 ```
 
 QEMU HMP actions: `sendkey n`, `sendkey ret` (decline install); `sendkey n`, `sendkey ret` (decline tour); type `DskPrt;` and press Return; accept its documented warning with `sendkey y`, `sendkey ret`; at the `Mount Drives` letter prompt send `sendkey c`, `sendkey ret`. The final visible guest state is captured in `end-state.png`. The guest returned to the shell and did not display a discernible ATA port/device selection or partition-size prompt. `info block` identified the single writable guest disk as `ide0-hd0` backed by this run's disk image and the ISO as read-only `ide1-cd0`; output is preserved in `hmp-device.txt`.

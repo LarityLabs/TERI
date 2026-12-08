@@ -1,1 +1,1 @@
-D:\TERI\templeos\runs\original-templeos-inmemory-isofile-readback-20261128T070322-c71d3a
+.\templeos\runs\original-templeos-inmemory-isofile-readback-20261128T070322-c71d3a

@@ -24,13 +24,13 @@
     "relative_tolerance": 1e-06
   },
   "inputs": {
-    "log": "D:\\TERI\\experiments\\m1-format-smoke\\aiwnios-fp32-parity-final.log",
-    "model": "D:\\TERI\\experiments\\m1-format-smoke\\TERRY-v003-fp32.teri",
-    "reference": "D:\\TERI\\baseline\\TERRY-v003\\reference.json",
+    "log": ".\\experiments\\m1-format-smoke\\aiwnios-fp32-parity-final.log",
+    "model": ".\\experiments\\m1-format-smoke\\TERRY-v003-fp32.teri",
+    "reference": ".\\baseline\\TERRY-v003\\reference.json",
     "runtime_exit_code": 0
   },
   "schema_version": 1,
   "status": "pass",
-  "historical_execution_workspace": "D:\\Lari-workspace\\TERI",
-  "current_artifact_workspace": "D:\\TERI"
+  "historical_execution_workspace": "<preserved-migration-source>",
+  "current_artifact_workspace": "."
 }

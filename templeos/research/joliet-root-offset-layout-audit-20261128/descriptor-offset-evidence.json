@@ -1,6 +1,6 @@
 {
   "source_commit": "c26482bb6ad3f80106d28504ec5db3c6a360732c",
-  "iso_path": "D:\\TERI\\templeos\\runs\\original-templeos-rootinit-probe-retry-20261128T1430Z-7a93c1\\teri-imapi-joliet.iso",
+  "iso_path": ".\\templeos\\runs\\original-templeos-rootinit-probe-retry-20261128T1430Z-7a93c1\\teri-imapi-joliet.iso",
   "iso_sha256": "5F14D4BA3358EE465949F5F900491F78AA28814B0344B12FFA24A57F40DE4675",
   "sector_size": 2048,
   "svd_sector": 17,

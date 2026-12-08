@@ -1,6 +1,6 @@
 import socket,time
 from pathlib import Path
-base=Path(r"D:\TERI\templeos\runs\original-templeos-fat32-helper-readback-20261128T071709-9bd174")
+base=Path(r".\templeos\runs\original-templeos-fat32-helper-readback-20261128T071709-9bd174")
 code=(base/"guest-include-command.txt").read_text(encoding="ascii")
 symbols={" ":"spc","\"":"shift-apostrophe",":":"shift-semicolon","/":"slash",".":"dot","#":"shift-3"}
 def key(c):

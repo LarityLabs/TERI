@@ -2,7 +2,7 @@ Run: original TempleOS V5.03 Joliet raw-block probe
 Result: INCONCLUSIVE NEGATIVE at helper include; `IsoProbe` was undefined. No `BlkRead` call ran and no guest content readback was obtained.
 
 Scope and boundaries
-- Canonical workspace: D:\TERI. All new files are in this run folder only.
+- Canonical workspace: .. All new files are in this run folder only.
 - Guest: original TempleOS V5.03 boot ISO (not Aiwnios), booted under QEMU TCG. Network disabled (`-net none`). No guest partition/format command and no intentional guest writes.
 - Original TempleOS ISO and Joliet test ISO were attached with `readonly=on`. Helper FAT32 backing image was protected by a QCOW2 overlay; no global `-snapshot` was used because QEMU rejects read-only raw hard-drive nodes in this environment. The helper raw backing hash remained unchanged.
 - This was intended as a transient custom parser test using the stock public `BlkRead` API. It was not a test of stock ISO filesystem support. The HelloWorld source was not compiled or executed.

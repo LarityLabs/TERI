@@ -1,1 +1,1 @@
-D:\TERI\templeos\runs\original-templeos-iso1file-readback-retry-20261128T065050-b62c91
+.\templeos\runs\original-templeos-iso1file-readback-retry-20261128T065050-b62c91

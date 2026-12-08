@@ -102,6 +102,55 @@
         "training_used": false
       },
       "notes": "Five source files were extracted from the local official-checksum-matching ISO and their exact lengths and SHA-256 values match the pinned GitHub revision. They remain a research candidate only: not trained on and not cleared for redistribution."
+    },
+    {
+      "id": "teri-cpython-docs-code-v1",
+      "status": "source_review_cleared_for_training_model_artifact_rights_pending",
+      "source_repository": "https://github.com/python/cpython",
+      "source_release": "CPython documentation v3.13.18",
+      "source_tag_object_sha": "c4aea32388690378deb747cd4afe01e3253f0696",
+      "source_commit_sha": "0d4bd512fc429e3d4eacdd113c975e161f21644d",
+      "license_basis": "Zero-Clause BSD for selected code examples in covered CPython documentation; retained full RST source files separately remain under PSF License Version 2 documentation terms",
+      "license_notice": "datasets/cleanroom-teri-cpython-v1/notices/CPython-Doc-license-v3.13.18.rst",
+      "source_corpus_manifest": "datasets/cleanroom-teri-cpython-v1/manifest.json",
+      "source_corpus_manifest_sha256": "E6E85BA0557C44C0B4C1F6AC7D006BF278D46805A555A31B8370DA64B67E5E55",
+      "source_records_manifest": "datasets/cleanroom-teri-cpython-v1/records.jsonl",
+      "source_records_manifest_sha256": "0517D55EA9E6E27A520AE48426A29016B73E59EA71AB69F63332819379B4C79B",
+      "training_manifest": "datasets/cleanroom-teri-cpython-v1/training_manifest.json",
+      "training_manifest_sha256": "FE5D6B9DBDDCAD8E88B3B207E68300C165F0B8CFD063CDB91AFCBE02D6912993",
+      "records": {
+        "train": {"count": 224, "bytes": 8572, "sha256": "eca507921e85f0e73ad2a948cbb24a962ed7685314ddb87e9fd61b6e3c818e17"},
+        "validation": {"count": 31, "bytes": 2774, "sha256": "72cd6bcde31fcab1d7675d98c11536725396ee6b7d8ff1e4b6d719eb8c9eb25f"},
+        "final_eval": {"count": 22, "bytes": 390, "sha256": "a0ebd878a9db749a1e346a0cf2a710777ba99cdc3ebd25524e35216cc5cadb72"}
+      },
+      "training_clearance_scope": "277 extracted code records reconstructed from pinned tutorial source line ranges; final_eval is evaluation-only",
+      "trained_model_weights_rights": "separate review pending; source license review alone does not assign a model artifact license",
+      "report": "research/cleanroom-source-tranche-cpython-2026-11-29/SOURCE_TRANCHE_REPORT.md",
+      "experiment": "experiments/cleanroom-cpython-v1-2026-11-29/RESULTS.md"
+    },
+    {
+      "id": "teri-wordnet-language-math-v1",
+      "status": "source_records_reviewed_for_training_notice_required_weights_pending",
+      "source_repository": "https://wordnet.princeton.edu/",
+      "source_release": "WordNet 3.0",
+      "source_archive_url": "https://wordnetcode.princeton.edu/3.0/WordNet-3.0.tar.gz",
+      "source_archive_bytes": 11537239,
+      "source_archive_sha256": "640db279c949a88f61f851dd54ebbb22d003f8b90b85267042ef85a3781d3a52",
+      "license_basis": "Princeton WordNet License: use, copy, modify and distribute software/database and documentation for any purpose without fee, subject to preserving copyright notice, disclaimer and license; Princeton name not for advertising/publicity",
+      "license_notice": "datasets/cleanroom-teri-wordnet-v1/notices/WORDNET-LICENSE.txt",
+      "source_manifest": "datasets/cleanroom-teri-wordnet-v1/manifest.json",
+      "source_review_report": "research/cleanroom-source-tranche-wordnet-2026-11-29/SOURCE_TRANCHE_REPORT.md",
+      "attribution_record": "research/cleanroom-source-tranche-wordnet-2026-11-29/SOURCES.md",
+      "records": {
+        "train": {"count": 800, "bytes": 87658, "sha256": "ccee9ce84eeae2410d094ee0da82cf04b7dce00ff864f75c3c6a60fd8ec5f7cf"},
+        "validation": {"count": 180, "bytes": 17557, "sha256": "1dea2e100ce717244d8043199b554885478f43d88310cdc09f85125e56f5013a"},
+        "final_eval": {"count": 180, "bytes": 16989, "sha256": "249919a2a61733aa661e9c2b8983306da171c57da3c29484a7926b72efeefd54"}
+      },
+      "split_rule": "Whole WordNet lexicographer families; noun.quantity assigned to final_eval and noun.relation to validation; other families use the documented deterministic SHA-256 family rule",
+      "scope": "Selected lexical definitions labeled general_language or mathematics by a bounded lexicographer-family plus explicit-term classifier; no expected-answer checks because records are not problem/answer examples",
+      "training_clearance_scope": "Selected source records only, subject to WordNet notice/disclaimer preservation; no model training has occurred",
+      "trained_model_weights_rights": "not determined by source license; separate review required",
+      "source_report": "research/cleanroom-source-tranche-wordnet-2026-11-29/SOURCE_TRANCHE_REPORT.md"
     }
   ]
 }

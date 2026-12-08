@@ -4,7 +4,7 @@ Result: **the file check passed; the one `RunFile` invocation compiled and enter
 
 ## Run configuration
 
-- Fresh isolated folder: `D:\TERI\templeos\runs\original-templeos-runfile-20261128T132618Z-5c29a2`.
+- Fresh isolated folder: `.\templeos\runs\original-templeos-runfile-20261128T132618Z-5c29a2`.
 - Guest: supplied TempleOS V5.03 ISO; QEMU 11.1.3, TCG, 768 MiB, one CPU, `-net none`.
 - Original TempleOS boot ISO and Joliet test ISO attached explicitly `readonly=on`. Existing validated FAT32 raw helper image was attached only as the backing file of a fresh QCOW2 overlay. No guest partition, format, or file-write commands were issued; HELLO.HC was not compiled or executed.
 - Full QEMU command: `evidence/qemu-command.txt`. The helper base path is recorded in `helper-backing-path.txt`; QCOW2 create command/log and after-shutdown metadata are in `evidence/`.

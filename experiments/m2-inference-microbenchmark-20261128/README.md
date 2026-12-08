@@ -6,7 +6,7 @@ This isolated experiment measures three TERI runtime paths with Aiwnios on Windo
 
 ## Reproduce
 
-From `D:\TERI`, run:
+From the repository root, run:
 
 ```powershell
 python experiments\m2-inference-microbenchmark-20261128\run_microbenchmark.py
@@ -15,14 +15,14 @@ python experiments\m2-inference-microbenchmark-20261128\run_microbenchmark.py
 The runner starts Aiwnios three times with this command (absolute paths are expanded from the canonical TERI root):
 
 ```text
-D:\TERI\aiwnios\worktree\Aiwnios-main\aiwnios.exe -t D:/TERI/experiments/m2-inference-microbenchmark-20261128/run -c InferenceMicrobenchmark.HC
+.\aiwnios\worktree\Aiwnios-main\aiwnios.exe -t ./experiments/m2-inference-microbenchmark-20261128/run -c InferenceMicrobenchmark.HC
 ```
 
-It uses `D:\TERI\experiments\m2-inference-microbenchmark-20261128\run` as the working directory and prepends `D:\TERI\toolchain\msys64\mingw64\bin` to `PATH`. `run_microbenchmark.py` records each process output to `run-1.log` through `run-3.log` and writes machine-readable measurements and artifact hashes to `report.json`.
+It uses `.\experiments\m2-inference-microbenchmark-20261128\run` as the working directory and prepends `.\toolchain\msys64\mingw64\bin` to `PATH`. `run_microbenchmark.py` records each process output to `run-1.log` through `run-3.log` and writes machine-readable measurements and artifact hashes to `report.json`.
 
 ## Fixture and methods
 
-The fixture is copied from `D:\TERI\experiments\m1-format-smoke\aiwnios-generation-run\model.teri`, not generated or trained by this benchmark. Its dimensions are vocab 128, embedding 128, context 64, feed-forward 256, 172,544 parameters, float32 weights, and 690,176 payload bytes. The prompt is the fixed 12-token sequence `85,48,32,84,101,115,116,40,41,32,123,10`.
+The fixture is copied from `.\experiments\m1-format-smoke\aiwnios-generation-run\model.teri`, not generated or trained by this benchmark. Its dimensions are vocab 128, embedding 128, context 64, feed-forward 256, 172,544 parameters, float32 weights, and 690,176 payload bytes. The prompt is the fixed 12-token sequence `85,48,32,84,101,115,116,40,41,32,123,10`.
 
 `__GetTicksHP` is Aiwnios' Windows `QueryPerformanceCounter` wrapper converted to integer microseconds. Each process checks 1,000 back-to-back timer pairs, times 12 model loads (freeing the model after each timed load), warms forward once and times 25 same-input forwards, and times a batch of 200 sampler calls. The forward interval contains the repeated `TLMForwardLast` calls, per-call success checks, and loop control; logit comparison and checksum calculation happen after the timer stops, using the final output. The sampling interval contains the repeated `TLMSampleToken` calls, per-call success checks, and loop control; returned token IDs are stored, then bounds-checked and summed after the timer stops. Sampling is also replayed with seed 77 to check deterministic parity. All three runs must print `MICROBENCH_PASS`; the runner also verifies exit status and required measurement lines.
 
@@ -51,6 +51,6 @@ Correctness/parity markers were consistent across runs: the fixture loaded with 
 
 ## Provenance and integrity
 
-The run source files were copied from `D:\TERI\templeos\src\TLMSha256.HC`, `TLMModelV1.HC`, and `TLMGeneration.HC`. The fixture was copied from the path above. `HCRT2.BIN` and `Registry.HC.Z` are isolated copies from the same earlier Aiwnios generation-smoke run. The executable is the canonical rebuild at `D:\TERI\aiwnios\worktree\Aiwnios-main\aiwnios.exe`.
+The run source files were copied from `.\templeos\src\TLMSha256.HC`, `TLMModelV1.HC`, and `TLMGeneration.HC`. The fixture was copied from the path above. `HCRT2.BIN` and `Registry.HC.Z` are isolated copies from the same earlier Aiwnios generation-smoke run. The executable is the canonical rebuild at `.\aiwnios\worktree\Aiwnios-main\aiwnios.exe`.
 
 SHA-256 hashes for the executable, fixture, copied runtime files, benchmark source, runner, and each log are recorded in `report.json`. No checkpoint or dataset was added to Git by this experiment.

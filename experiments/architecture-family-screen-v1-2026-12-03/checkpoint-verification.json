@@ -1,0 +1,218 @@
+{
+  "campaign_id": "TERI-ARCHITECTURE-FAMILY-SCREEN-V1-20261203",
+  "format": "TERIArchitectureCheckpointV1",
+  "verified_checkpoint_count": 15,
+  "final_eval_payload_opened": false,
+  "results": [
+    {
+      "architecture_id": "transformer_causal_v1",
+      "checkpoint_sha256": "4809569034A7FFFDEC70BC2007564FF15131D8E6050F004E0E66BFEC28436BA9",
+      "tensor_count": 22,
+      "parameter_count": 173824,
+      "reference_forward_shape": [
+        2,
+        8,
+        128
+      ],
+      "reference_forward_sha256": "C724D0627777B1CF54449AB183A9EFF7058A2E41E24AC78709035E4371370B35",
+      "restored_tensors_exact": true,
+      "reference_forward_repeat_exact": true
+    },
+    {
+      "architecture_id": "transformer_sliding_window_v1",
+      "checkpoint_sha256": "87DFE4622A977A634970484E1B7231966D2DCD93AD6800AAB028C5549C315FF2",
+      "tensor_count": 22,
+      "parameter_count": 173824,
+      "reference_forward_shape": [
+        2,
+        8,
+        128
+      ],
+      "reference_forward_sha256": "2822E3E73D2CB147AA6349D08951FFD5EFD758D59B3C6252AAFEA4BA8588FA73",
+      "restored_tensors_exact": true,
+      "reference_forward_repeat_exact": true
+    },
+    {
+      "architecture_id": "transformer_grouped_query_v1",
+      "checkpoint_sha256": "7610A0789CABD9B508710984057F40E48741202BD59DE87B7AD8F0C5EBCEE708",
+      "tensor_count": 22,
+      "parameter_count": 170624,
+      "reference_forward_shape": [
+        2,
+        8,
+        128
+      ],
+      "reference_forward_sha256": "E9995716054DB912B1758E224983091C60E55B59838FE005F1A291BFF7341DAA",
+      "restored_tensors_exact": true,
+      "reference_forward_repeat_exact": true
+    },
+    {
+      "architecture_id": "linear_attention_causal_v1",
+      "checkpoint_sha256": "03476AFB201A722C63D40C1585E6AB92FC56CF80659282569B6AD65164687DF2",
+      "tensor_count": 22,
+      "parameter_count": 173824,
+      "reference_forward_shape": [
+        2,
+        8,
+        128
+      ],
+      "reference_forward_sha256": "1A4F373BE80262D27E548660A3791736D4AA105ABF5CB456C025C12CDE039AF8",
+      "restored_tensors_exact": true,
+      "reference_forward_repeat_exact": true
+    },
+    {
+      "architecture_id": "indexed_retrieval_attention_v1",
+      "checkpoint_sha256": "017D4D354E80FF523A24B6AD24E7D029AABC066D8B828D24879A22C3D6F03A21",
+      "tensor_count": 22,
+      "parameter_count": 173824,
+      "reference_forward_shape": [
+        2,
+        8,
+        128
+      ],
+      "reference_forward_sha256": "CECDDFF2548537B408421F092E401ABE8ACC8F31CA6BA1471FC784D72C5BA40B",
+      "restored_tensors_exact": true,
+      "reference_forward_repeat_exact": true
+    },
+    {
+      "architecture_id": "gated_recurrent_v1",
+      "checkpoint_sha256": "F05B548F996AE1B645B9D5DDDCA5FB87D9943A6473D0015E694849AD562EEB3B",
+      "tensor_count": 18,
+      "parameter_count": 175784,
+      "reference_forward_shape": [
+        2,
+        8,
+        128
+      ],
+      "reference_forward_sha256": "483AE64EF9D141A90E021A4458D5732B8CBDBCC88508E40273C629FEF714842B",
+      "restored_tensors_exact": true,
+      "reference_forward_repeat_exact": true
+    },
+    {
+      "architecture_id": "recurrent_attention_hybrid_v1",
+      "checkpoint_sha256": "5A2E96266DAB499595124682B025E67F39DAAA3C4DFCEC5FC05F0BF1E5163C6D",
+      "tensor_count": 24,
+      "parameter_count": 169352,
+      "reference_forward_shape": [
+        2,
+        8,
+        128
+      ],
+      "reference_forward_sha256": "CB7202AD277DB94EFCC4A3ACC4E1EDBF86AF8495188B7CF0E5C70FDFE50377E8",
+      "restored_tensors_exact": true,
+      "reference_forward_repeat_exact": true
+    },
+    {
+      "architecture_id": "shared_recursive_block_v1",
+      "checkpoint_sha256": "F3FB361D2D56A8964D03BBDA837DF6C0BF4D532E36056AE7FCA0B4018E19F405",
+      "tensor_count": 22,
+      "parameter_count": 173824,
+      "reference_forward_shape": [
+        2,
+        8,
+        128
+      ],
+      "reference_forward_sha256": "5D85E687EFC32657E4013E928AA70EBCE0142DE4C23CE6209E7CBF550D93E32F",
+      "restored_tensors_exact": true,
+      "reference_forward_repeat_exact": true
+    },
+    {
+      "architecture_id": "shared_block_lowrank_correction_v1",
+      "checkpoint_sha256": "BBBC3A76ED5C8E40D59E88E989A0C4CE11AAF84A6F1C981A3CE71EF6A5A14FF8",
+      "tensor_count": 25,
+      "parameter_count": 167568,
+      "reference_forward_shape": [
+        2,
+        8,
+        128
+      ],
+      "reference_forward_sha256": "92ED4F6516A7799EB6A7D847CE8284FD1959BCF0E5FC8C404799C96CF81B6A0E",
+      "restored_tensors_exact": true,
+      "reference_forward_repeat_exact": true
+    },
+    {
+      "architecture_id": "structured_lowrank_layers_v1",
+      "checkpoint_sha256": "ECC924CE81BDDE2785F9974276FDB54EDEBF631BCF77F1F480E73D19867132FB",
+      "tensor_count": 19,
+      "parameter_count": 171920,
+      "reference_forward_shape": [
+        2,
+        8,
+        128
+      ],
+      "reference_forward_sha256": "C6F79A8716906E9A48A5BD34E35B56572CB5C5FB7993BA232EEBD057D7FC84D2",
+      "restored_tensors_exact": true,
+      "reference_forward_repeat_exact": true
+    },
+    {
+      "architecture_id": "diagonal_lowrank_recurrence_v1",
+      "checkpoint_sha256": "626441F77A508BEAF22A9A28AB2EE674A4F0DD439B86E26965DA6ABA93A08680",
+      "tensor_count": 16,
+      "parameter_count": 170512,
+      "reference_forward_shape": [
+        2,
+        8,
+        128
+      ],
+      "reference_forward_sha256": "DE80ED14DBB677AB9BAD7E07631AE34A1BE5FA13CD27805853A4F8338A4A54FC",
+      "restored_tensors_exact": true,
+      "reference_forward_repeat_exact": true
+    },
+    {
+      "architecture_id": "block_structured_attention_v1",
+      "checkpoint_sha256": "28210439A400C7EECAF07DB58EFA1AEBCAA1087AE452A34A4F126922F499AE00",
+      "tensor_count": 22,
+      "parameter_count": 177104,
+      "reference_forward_shape": [
+        2,
+        8,
+        128
+      ],
+      "reference_forward_sha256": "0B6869C1D5D20B9423E41349746C324B90BCAC20A6AECEDA61C701C3614A8AE4",
+      "restored_tensors_exact": true,
+      "reference_forward_repeat_exact": true
+    },
+    {
+      "architecture_id": "dictionary_basis_layers_v1",
+      "checkpoint_sha256": "089B94C69C77C1C60A0296A1468AD7F814F6C1FE6700C5678FC744FCD27FC9A1",
+      "tensor_count": 18,
+      "parameter_count": 167184,
+      "reference_forward_shape": [
+        2,
+        8,
+        128
+      ],
+      "reference_forward_sha256": "7DCB395D859CA1B3FB702850A9B4619E63AE1C14A7B11E01A85BD7C49338A189",
+      "restored_tensors_exact": true,
+      "reference_forward_repeat_exact": true
+    },
+    {
+      "architecture_id": "sparse_modular_mlp_v1",
+      "checkpoint_sha256": "0B6662EC2DC1F70E82CE13F7CCE658EA757BEA3B2A7F8F4D0A99DDC1C02CBD4C",
+      "tensor_count": 28,
+      "parameter_count": 170932,
+      "reference_forward_shape": [
+        2,
+        8,
+        128
+      ],
+      "reference_forward_sha256": "EF00661E84A4C0E87ECF18850E70F467B2D5C6D9F673BE4D44583D92292607E8",
+      "restored_tensors_exact": true,
+      "reference_forward_repeat_exact": true
+    },
+    {
+      "architecture_id": "structured_recurrent_hybrid_v1",
+      "checkpoint_sha256": "FF97D5C8832E36437705F24267B96945ABC66E7773C33B471B936248F76A4567",
+      "tensor_count": 28,
+      "parameter_count": 173528,
+      "reference_forward_shape": [
+        2,
+        8,
+        128
+      ],
+      "reference_forward_sha256": "D9057837615235D8C0A92AD980370D8FD5EF56693AA02D6E11EFCD09497D23C0",
+      "restored_tensors_exact": true,
+      "reference_forward_repeat_exact": true
+    }
+  ]
+}

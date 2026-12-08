@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Normalize copied TERI configs and current artifact pointers to D:\\TERI."""
+"""Normalize copied TERI configs and current artifact pointers to the repo root."""
 
 from __future__ import annotations
 
@@ -10,11 +10,11 @@ from typing import Any
 
 
 ROOT = Path(__file__).resolve().parents[1]
-OLD_WIN = "D:\\Lari-workspace\\TERI"
-NEW_WIN = "D:\\TERI"
-OLD_POSIX = "D:/Lari-workspace/TERI"
-NEW_POSIX = "D:/TERI"
-ROOT_PATTERN = re.compile(r"(?i)(D\$?:)(\\+|/+)Lari-workspace(\\+|/+)TERI")
+OLD_WIN = "historical workspace (path omitted)"
+NEW_WIN = "."
+OLD_POSIX = "historical workspace (path omitted)"
+NEW_POSIX = "."
+ROOT_PATTERN = re.compile(r"(?i)[A-Z]:[\\/](?:[^\\/]+[\\/])*TERI(?=[\\/]|$)")
 TEXT_SUFFIXES = {
     ".txt", ".pc", ".cmake", ".ninja", ".yaml", ".yml", ".json", ".md",
     ".cfg", ".conf", ".ps1", ".sh", ".bat", ".make", ".mk", ".py",
@@ -22,7 +22,7 @@ TEXT_SUFFIXES = {
 
 
 def canonical(value: str) -> str:
-    return ROOT_PATTERN.sub(lambda match: match.group(1) + match.group(2) + "TERI", value)
+    return ROOT_PATTERN.sub(".", value)
 
 
 def normalize_value(value: Any, key: str = "") -> Any:

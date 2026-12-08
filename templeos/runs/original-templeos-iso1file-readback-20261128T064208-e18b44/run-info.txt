@@ -1,4 +1,4 @@
 StartedUTC=2026-11-28T11:43:45.8506301Z
-RunDir=D:\TERI\templeos\runs\original-templeos-iso1file-readback-20261128T064208-e18b44
+RunDir=.\templeos\runs\original-templeos-iso1file-readback-20261128T064208-e18b44
 Monitor=127.0.0.1:4454
 Snapshot=enabled; network=disabled; TCG=enabled

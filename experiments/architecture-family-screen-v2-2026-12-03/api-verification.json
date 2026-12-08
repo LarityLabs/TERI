@@ -1,0 +1,118 @@
+{
+  "status": "passed",
+  "api_version": 2,
+  "tested_experiment_ids": [
+    "transformer_causal_control_v1",
+    "transformer_sliding_window_control_v1",
+    "lstm_recurrence_v2",
+    "dilated_causal_depthwise_conv_v2",
+    "local_attention_summary_tokens_v2",
+    "persistent_key_value_memory_v2",
+    "gru_recurrent_control_v1"
+  ],
+  "checks": [
+    {
+      "experiment_id": "transformer_causal_control_v1",
+      "parameters": 173824,
+      "analytic_parameter_count_matches": true,
+      "within_15_percent_parameter_band": true,
+      "forward_shape": [
+        2,
+        32,
+        128
+      ],
+      "forward_finite": true,
+      "causal_prefix_max_absolute_delta_after_future_perturbation": 0.0,
+      "all_trainable_parameters_have_finite_gradients": true
+    },
+    {
+      "experiment_id": "transformer_sliding_window_control_v1",
+      "parameters": 173824,
+      "analytic_parameter_count_matches": true,
+      "within_15_percent_parameter_band": true,
+      "forward_shape": [
+        2,
+        32,
+        128
+      ],
+      "forward_finite": true,
+      "causal_prefix_max_absolute_delta_after_future_perturbation": 0.0,
+      "all_trainable_parameters_have_finite_gradients": true
+    },
+    {
+      "experiment_id": "lstm_recurrence_v2",
+      "parameters": 173440,
+      "analytic_parameter_count_matches": true,
+      "within_15_percent_parameter_band": true,
+      "forward_shape": [
+        2,
+        32,
+        128
+      ],
+      "forward_finite": true,
+      "causal_prefix_max_absolute_delta_after_future_perturbation": 0.0,
+      "all_trainable_parameters_have_finite_gradients": true
+    },
+    {
+      "experiment_id": "dilated_causal_depthwise_conv_v2",
+      "parameters": 174056,
+      "analytic_parameter_count_matches": true,
+      "within_15_percent_parameter_band": true,
+      "forward_shape": [
+        2,
+        32,
+        128
+      ],
+      "forward_finite": true,
+      "causal_prefix_max_absolute_delta_after_future_perturbation": 0.0,
+      "all_trainable_parameters_have_finite_gradients": true
+    },
+    {
+      "experiment_id": "local_attention_summary_tokens_v2",
+      "parameters": 157596,
+      "analytic_parameter_count_matches": true,
+      "within_15_percent_parameter_band": true,
+      "forward_shape": [
+        2,
+        32,
+        128
+      ],
+      "forward_finite": true,
+      "causal_prefix_max_absolute_delta_after_future_perturbation": 0.0,
+      "all_trainable_parameters_have_finite_gradients": true
+    },
+    {
+      "experiment_id": "persistent_key_value_memory_v2",
+      "parameters": 161571,
+      "analytic_parameter_count_matches": true,
+      "within_15_percent_parameter_band": true,
+      "forward_shape": [
+        2,
+        32,
+        128
+      ],
+      "forward_finite": true,
+      "causal_prefix_max_absolute_delta_after_future_perturbation": 0.0,
+      "all_trainable_parameters_have_finite_gradients": true
+    },
+    {
+      "experiment_id": "gru_recurrent_control_v1",
+      "parameters": 175784,
+      "analytic_parameter_count_matches": true,
+      "within_15_percent_parameter_band": true,
+      "forward_shape": [
+        2,
+        32,
+        128
+      ],
+      "forward_finite": true,
+      "causal_prefix_max_absolute_delta_after_future_perturbation": 0.0,
+      "all_trainable_parameters_have_finite_gradients": true
+    }
+  ],
+  "synthetic_integer_inputs_only": true,
+  "training_corpus_opened": false,
+  "final_eval_payload_opened": false,
+  "api_source_sha256": "CAE044EEA7D822135D110A96CF1AE59855DE73F6C2C7F8D177E2A5771940DD63",
+  "script_sha256": "7ADF643D7ACFAD21794D0AF24BBEAD44A403E2195B019DEDA69A5966B51E4285"
+}

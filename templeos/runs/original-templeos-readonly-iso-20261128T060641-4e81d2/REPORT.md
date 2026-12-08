@@ -12,7 +12,7 @@
 The image was made by the included `build_iso9660.py` using Python 3 standard library only (no COM or external ISO package). It creates a minimal 22-sector ISO9660 image with a Level 1 8.3 directory identifier `HELLO.HC;1`, and checks the primary volume descriptor, directory entry, file extent, size, and payload. The host-side file retains the name `HelloWorld.HC`. The exact builder invocation is recorded in `build-command.txt`:
 
 ```powershell
-python "D:\TERI\templeos\runs\original-templeos-readonly-iso-20261128T060641-4e81d2\build_iso9660.py" "D:\TERI\templeos\runs\original-templeos-readonly-iso-20261128T060641-4e81d2\HelloWorld.HC" "D:\TERI\templeos\runs\original-templeos-readonly-iso-20261128T060641-4e81d2\teri-hello.iso"
+python ".\templeos\runs\original-templeos-readonly-iso-20261128T060641-4e81d2\build_iso9660.py" ".\templeos\runs\original-templeos-readonly-iso-20261128T060641-4e81d2\HelloWorld.HC" ".\templeos\runs\original-templeos-readonly-iso-20261128T060641-4e81d2\teri-hello.iso"
 ```
 
 An earlier pre-guest image used an overlong Level 2 identifier. After it was flagged, I cleanly closed the initial QEMU boot before any guest keystrokes, changed the builder to `HELLO.HC;1`, regenerated the image, and launched the guest again. Only the corrected Level 1 image was used for the Mount/file-access attempt described below.

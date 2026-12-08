@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-03",
+  "method": "hash raw file bytes only; checkpoint contents were not loaded",
+  "verified_count": 8,
+  "total_count": 8,
+  "all_match": true,
+  "checkpoints": [
+    {
+      "id": "TERRY-v0.0.3-archive",
+      "path": "baseline/TERRY-v003/checkpoint.pt",
+      "expected_sha256": "CC6FEB44131FD265A7A0BC12217827A4876D2C5E3557160CF7CC7D9F8EFF4591",
+      "actual_sha256": "CC6FEB44131FD265A7A0BC12217827A4876D2C5E3557160CF7CC7D9F8EFF4591",
+      "expected_size_bytes": 2091189,
+      "actual_size_bytes": 2091189,
+      "sha256_match": true,
+      "size_match": true
+    },
+    {
+      "id": "TERRY-v0.0.3-resume-1100-local",
+      "path": "experiments/m0-reproduction/TERRY-v003/checkpoint.pt",
+      "expected_sha256": "284E9BF4152D76E0EBA8F5D0A9141BB2A7667BDE9ECA540DD605ED8C60CF2908",
+      "actual_sha256": "284E9BF4152D76E0EBA8F5D0A9141BB2A7667BDE9ECA540DD605ED8C60CF2908",
+      "expected_size_bytes": 2091317,
+      "actual_size_bytes": 2091317,
+      "sha256_match": true,
+      "size_match": true
+    },
+    {
+      "id": "TERI-M1-TRAINING-SMOKE-STEP-8-20261128",
+      "path": "experiments/training-smoke/checkpoint-8.pt",
+      "expected_sha256": "5593D90D8F18B6198E10A2813277F012AE28DD0D9827F5F640BBAE08F851D32A",
+      "actual_sha256": "5593D90D8F18B6198E10A2813277F012AE28DD0D9827F5F640BBAE08F851D32A",
+      "expected_size_bytes": 60541,
+      "actual_size_bytes": 60541,
+      "sha256_match": true,
+      "size_match": true
+    },
+    {
+      "id": "TERI-M1-TRAINING-SMOKE-STEP-10-20261128",
+      "path": "experiments/training-smoke/checkpoint-10.pt",
+      "expected_sha256": "28730B29C862D38464E696D5EE7A107B652C3F94DE399FFE40529361528BF4CD",
+      "actual_sha256": "28730B29C862D38464E696D5EE7A107B652C3F94DE399FFE40529361528BF4CD",
+      "expected_size_bytes": 60853,
+      "actual_size_bytes": 60853,
+      "sha256_match": true,
+      "size_match": true
+    },
+    {
+      "id": "TERI-cleanroom-v2-step-1000-20261128",
+      "path": "experiments/cleanroom-v2-2026-11-28/checkpoint-1000.pt",
+      "expected_sha256": "B8D586464FDDA7637414FE38DF6F9908C14FC0882681623556AD7EEFB3786D93",
+      "actual_sha256": "B8D586464FDDA7637414FE38DF6F9908C14FC0882681623556AD7EEFB3786D93",
+      "expected_size_bytes": 2148581,
+      "actual_size_bytes": 2148581,
+      "sha256_match": true,
+      "size_match": true
+    },
+    {
+      "id": "TERI-cleanroom-v2-resume-check-step-1001-20261128",
+      "path": "experiments/cleanroom-v2-2026-11-28/resume-smoke/checkpoint-1001.pt",
+      "expected_sha256": "46507C9796C6294EFAE84C0E56B776CE2AFB38021EF58F4E29666CBD88FAC1EF",
+      "actual_sha256": "46507C9796C6294EFAE84C0E56B776CE2AFB38021EF58F4E29666CBD88FAC1EF",
+      "expected_size_bytes": 2148773,
+      "actual_size_bytes": 2148773,
+      "sha256_match": true,
+      "size_match": true
+    },
+    {
+      "id": "TERI-cleanroom-cpython-v1-step-1000-20261129",
+      "path": "experiments/cleanroom-cpython-v1-2026-11-29/checkpoint-1000.pt",
+      "expected_sha256": "3EE329680820B81389A0963DED4B4F32C5693E33724F9FD471D5E85098175B94",
+      "actual_sha256": "3EE329680820B81389A0963DED4B4F32C5693E33724F9FD471D5E85098175B94",
+      "expected_size_bytes": 2148517,
+      "actual_size_bytes": 2148517,
+      "sha256_match": true,
+      "size_match": true
+    },
+    {
+      "id": "TERI-cleanroom-v2-continuation-candidate-step-1100-20261129",
+      "path": "experiments/cleanroom-v2-continued-2026-11-29/checkpoint-1100.pt",
+      "expected_sha256": "A96F831BE6BEAF79E2CF31DAB9188582D002D27CF69F2D1F859698B1A630FBD3",
+      "actual_sha256": "A96F831BE6BEAF79E2CF31DAB9188582D002D27CF69F2D1F859698B1A630FBD3",
+      "expected_size_bytes": 2153893,
+      "actual_size_bytes": 2153893,
+      "sha256_match": true,
+      "size_match": true
+    }
+  ]
+}

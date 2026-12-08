@@ -1,1 +1,1 @@
-D:\TERI\templeos\runs\original-templeos-rootblk-payload-check-20261128T155434Z-82ac91
+.\templeos\runs\original-templeos-rootblk-payload-check-20261128T155434Z-82ac91

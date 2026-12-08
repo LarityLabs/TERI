@@ -1,6 +1,6 @@
 import socket,time
 from pathlib import Path
-base=Path(r"D:\TERI\templeos\runs\original-templeos-inmemory-isofile-readback-20261128T070322-c71d3a")
+base=Path(r".\templeos\runs\original-templeos-inmemory-isofile-readback-20261128T070322-c71d3a")
 code=(base/"guest-source-presence-command.txt").read_text(encoding="ascii")
 symbols={" ":"spc","\"":"shift-apostrophe",";":"semicolon",",":"comma","(":"shift-9",")":"shift-0","*":"shift-8","/":"slash","&":"shift-7","%":"shift-5","{":"shift-bracketleft","}":"shift-bracketright","<":"shift-comma",">":"shift-dot","^":"shift-6","=":"equal","+":"shift-equal","-":"minus","_":"shift-minus",".":"dot",":":"shift-semicolon"}
 def key(c):

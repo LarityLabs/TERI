@@ -10,26 +10,26 @@ An isolated Aiwnios run passed with the existing small fixture. The harness fed 
 
 ## Reproduction
 
-From `D:\TERI`:
+From the repository root:
 
 ```powershell
 python experiments\m1-templelm-chat-smoke-20261128\run_smoke.py
 ```
 
-The runner prepends `D:\TERI\toolchain\msys64\mingw64\bin` to `PATH` and invokes:
+The runner prepends `.\toolchain\msys64\mingw64\bin` to `PATH` and invokes:
 
 ```text
-D:\TERI\aiwnios\worktree\Aiwnios-main\aiwnios.exe -t D:/TERI/experiments/m1-templelm-chat-smoke-20261128/run -c TempleLMAppSmoke.HC
+.\aiwnios\worktree\Aiwnios-main\aiwnios.exe -t ./experiments/m1-templelm-chat-smoke-20261128/run -c TempleLMAppSmoke.HC
 ```
 
-Working directory: `D:\TERI\experiments\m1-templelm-chat-smoke-20261128\run`.
+Working directory: `.\experiments\m1-templelm-chat-smoke-20261128\run`.
 
 The run log is [aiwnios-run.log](aiwnios-run.log). Machine-readable command, exit code, environment, checks, and SHA-256 inventory are in [report.json](report.json).
 
 ## Provenance and limitations
 
-- Fixture source: `D:\TERI\experiments\m1-format-smoke\aiwnios-generation-run\model.teri`, copied without modification. SHA-256: `66380B5E8EBF28134A3D18D602EB029F5E9FFFBA47872C6E8F8EE6FE8AFF4CE6`.
-- Runtime module copies came from `D:\TERI\templeos\src\`; the app copy came from `D:\TERI\templeos\apps\TempleLM.HC`.
+- Fixture source: `.\experiments\m1-format-smoke\aiwnios-generation-run\model.teri`, copied without modification. SHA-256: `66380B5E8EBF28134A3D18D602EB029F5E9FFFBA47872C6E8F8EE6FE8AFF4CE6`.
+- Runtime module copies came from `.\templeos\src\`; the app copy came from `.\templeos\apps\TempleLM.HC`.
 - `HCRT2.BIN` and `Registry.HC.Z` were copied from the existing isolated Aiwnios generation-smoke run to provide its runtime environment.
 - Aiwnios emitted its known missing `T:/Headers.HH` and `God` diagnostics and function-signature warnings, then exited 0 with `APP_SMOKE_PASS`.
 - This is Aiwnios-on-Windows evidence only. It does not demonstrate original TempleOS compatibility, which remains gated by separate VM tests.

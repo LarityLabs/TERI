@@ -2,11 +2,11 @@
 
 ## Current state
 
-This folder contains only a rights assessment and proposed manifest. No corpus source was downloaded, no samples or snippets were copied, no dataset was transformed, and no training or paid/cloud service was used. The initial lineage must not read from or derive from the historical Aiwnios corpus, TERRY v0.0.3 weights, or `D:\Lari-workspace\TERI`.
+This folder contains only a rights assessment and proposed manifest. No corpus source was downloaded, no samples or snippets were copied, no dataset was transformed, and no training or paid/cloud service was used. The initial lineage must not read from or derive from the historical Aiwnios corpus, TERRY v0.0.3 weights, or `<preserved-migration-source>`.
 
 ## Acquisition controls
 
-1. Work only from `D:\TERI`. Keep raw downloaded material under a new, source-specific staging path that is excluded from Git; do not modify original TERI archives or checkpoints.
+1. Work only from the repository root. Keep raw downloaded material under a new, source-specific staging path that is excluded from Git; do not modify original TERI archives or checkpoints.
 2. Before fetching a source, create a manifest row with source owner, exact official URL, title, release/tag/edition, visible rights notice, intended subset, cost (must be `$0`), and an approver/reviewer. Stop if an account, payment, paid API, cloud compute, or unclear license is required.
 3. Acquire only the selected small test slice needed to validate the parser. If the rights notice and source scope are clear, record retrieval UTC time, command, tool version, byte count, and SHA-256 of both the original container and the extracted files. A sample is not a proxy for the full source's rights or quality.
 4. Preserve the untouched source archive byte-for-byte. Never strip notices from a source copy. Store extraction and filtering outputs as separate derived files.

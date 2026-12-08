@@ -1,5 +1,5 @@
 attempt1_pid=37468 present=False
 attempt2_pid=30204 present=False
 global_qemu_processes=0
-attempt1_stderr=D:\TERI\toolchain\msys64\ucrt64\bin\qemu-system-x86_64.exe: Block node is read-only
-attempt2_stderr=D:\TERI\toolchain\msys64\ucrt64\bin\qemu-system-x86_64.exe: Block node is read-only
+attempt1_stderr=.\toolchain\msys64\ucrt64\bin\qemu-system-x86_64.exe: Block node is read-only
+attempt2_stderr=.\toolchain\msys64\ucrt64\bin\qemu-system-x86_64.exe: Block node is read-only

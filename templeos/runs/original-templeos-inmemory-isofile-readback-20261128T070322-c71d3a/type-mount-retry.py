@@ -1,6 +1,6 @@
 import socket,time
 from pathlib import Path
-p=Path(r"D:\TERI\templeos\runs\original-templeos-inmemory-isofile-readback-20261128T070322-c71d3a")
+p=Path(r".\templeos\runs\original-templeos-inmemory-isofile-readback-20261128T070322-c71d3a")
 s=socket.create_connection(("127.0.0.1",4456),timeout=5);s.setblocking(False)
 try:
  while s.recv(8192):pass

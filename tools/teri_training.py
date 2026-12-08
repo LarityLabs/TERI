@@ -37,6 +37,86 @@ class TrainingError(ValueError):
     """Raised for invalid configuration, data, or checkpoint state."""
 
 
+def _sha256_file(path: Path) -> str:
+    try:
+        return hashlib.sha256(path.read_bytes()).hexdigest().upper()
+    except OSError as error:
+        raise TrainingError(f"cannot hash file {path}: {error}") from error
+
+
+def _project_relative_file(value: Any, field: str, *, require_exists: bool = True) -> tuple[Path, str]:
+    """Resolve a project-relative provenance path without permitting escapes."""
+    if not isinstance(value, str) or not value.strip():
+        raise TrainingError(f"{field} must be a non-empty project-relative path")
+    candidate_text = value.strip()
+    candidate_input = Path(candidate_text)
+    if candidate_input.is_absolute():
+        raise TrainingError(f"{field} must be project-relative")
+    candidate = (ROOT / candidate_input).resolve()
+    try:
+        relative = candidate.relative_to(ROOT)
+    except ValueError as error:
+        raise TrainingError(f"{field} escapes the TERI project") from error
+    if require_exists and not candidate.is_file():
+        raise TrainingError(f"{field} must refer to an existing file under the TERI project")
+    return candidate, relative.as_posix()
+
+
+def _digest_field(value: Any, field: str) -> str:
+    if not isinstance(value, str) or len(value) != 64:
+        raise TrainingError(f"{field} must be a 64-character SHA-256 digest")
+    try:
+        int(value, 16)
+    except ValueError as error:
+        raise TrainingError(f"{field} must be a hexadecimal SHA-256 digest") from error
+    return value.upper()
+
+
+def _dataset_transition(config: dict[str, Any]) -> dict[str, Any] | None:
+    """Validate and return the opt-in dataset-transition declaration."""
+    declaration = config.get("dataset_transition")
+    if declaration is None:
+        return None
+    if not isinstance(declaration, dict):
+        raise TrainingError("dataset_transition must be an object")
+    expected_fields = {
+        "enabled",
+        "parent_checkpoint_sha256",
+        "parent_dataset_manifest",
+        "parent_dataset_manifest_sha256",
+        "rationale",
+        "evidence_path",
+    }
+    unexpected = set(declaration) - expected_fields
+    if unexpected:
+        raise TrainingError(f"dataset_transition contains unsupported fields: {sorted(unexpected)!r}")
+    if declaration.get("enabled") is not True:
+        raise TrainingError("dataset_transition.enabled must be true for an explicit transition")
+    parent_manifest, parent_manifest_relative = _project_relative_file(
+        declaration.get("parent_dataset_manifest"), "dataset_transition.parent_dataset_manifest"
+    )
+    evidence_path, evidence_relative = _project_relative_file(
+        declaration.get("evidence_path"), "dataset_transition.evidence_path"
+    )
+    rationale = declaration.get("rationale")
+    if not isinstance(rationale, str) or not rationale.strip():
+        raise TrainingError("dataset_transition.rationale must be non-empty")
+    return {
+        "parent_checkpoint_sha256": _digest_field(
+            declaration.get("parent_checkpoint_sha256"), "dataset_transition.parent_checkpoint_sha256"
+        ),
+        "parent_dataset_manifest": parent_manifest,
+        "parent_dataset_manifest_relative": parent_manifest_relative,
+        "parent_dataset_manifest_sha256": _digest_field(
+            declaration.get("parent_dataset_manifest_sha256"),
+            "dataset_transition.parent_dataset_manifest_sha256",
+        ),
+        "rationale": rationale.strip(),
+        "evidence_path": evidence_path,
+        "evidence_relative": evidence_relative,
+    }
+
+
 class TeriLM(nn.Module):
     """Single-layer decoder matching TERIModel architecture code 1."""
 
@@ -174,9 +254,39 @@ def _manifest_records(manifest: dict[str, Any]) -> list[dict[str, Any]]:
     return manifest["records"]
 
 
+def _check_current_use_hold(manifest_path: Path, manifest_sha256: str) -> None:
+    """Fail closed when a dataset directory carries a current-use rights hold."""
+    hold_path = manifest_path.parent / "CURRENT_USE_HOLD.json"
+    if not hold_path.exists():
+        return
+    hold = _load_json(hold_path)
+    if hold.get("schema_version") != 1:
+        raise TrainingError(f"dataset rights hold has unsupported schema: {hold_path}")
+    status = hold.get("status")
+    if status == "cleared_for_training":
+        approved_hashes = hold.get("cleared_manifest_sha256")
+        if not isinstance(approved_hashes, list) or manifest_sha256.upper() not in {
+            item.upper() for item in approved_hashes if isinstance(item, str)
+        }:
+            raise TrainingError("dataset rights hold does not clear this manifest SHA-256")
+        review_record = hold.get("review_record")
+        _project_relative_file(review_record, "dataset rights hold review_record")
+        return
+    held_hashes = hold.get("held_manifest_sha256")
+    if not isinstance(held_hashes, dict) or manifest_sha256.upper() not in {
+        item.upper() for item in held_hashes.values() if isinstance(item, str)
+    }:
+        raise TrainingError("manifest SHA-256 is not listed in the active dataset rights hold")
+    reason = hold.get("reason")
+    suffix = f": {reason}" if isinstance(reason, str) and reason.strip() else ""
+    raise TrainingError(f"dataset is on current-use rights hold ({status!r}){suffix}")
+
+
 def load_dataset(manifest_path: Path, context_len: int) -> tuple[dict[str, list[torch.Tensor]], str, dict[str, Any]]:
     manifest_path = manifest_path.resolve()
     manifest_bytes = manifest_path.read_bytes()
+    manifest_sha256 = hashlib.sha256(manifest_bytes).hexdigest().upper()
+    _check_current_use_hold(manifest_path, manifest_sha256)
     manifest = _load_json(manifest_path)
     records = _manifest_records(manifest)
     root = manifest_path.parent.resolve()
@@ -340,6 +450,7 @@ def run_training(config_path: str | Path, resume_override: str | Path | None = N
     config_path = Path(config_path).resolve()
     config = _load_json(config_path)
     dimensions, training = validate_config(config)
+    transition = _dataset_transition(config)
     base_dir = config_path.parent
     manifest_path = (base_dir / config.get("dataset_manifest", "")).resolve()
     if not config.get("dataset_manifest"):
@@ -359,6 +470,31 @@ def run_training(config_path: str | Path, resume_override: str | Path | None = N
         raise TrainingError("checkpoint and metrics output paths must not overwrite configuration or dataset inputs")
     if output_path == log_path or (resume_path is not None and log_path == resume_path):
         raise TrainingError("checkpoint and metrics log must use different paths")
+    parent_checkpoint_relative = None
+    child_manifest_relative = None
+    if transition is not None:
+        if resume_path is None:
+            raise TrainingError("dataset transition requires a parent resume checkpoint")
+        _, parent_checkpoint_relative = _project_relative_file(
+            str(resume_path.relative_to(ROOT)) if resume_path.is_relative_to(ROOT) else str(resume_path),
+            "resume_checkpoint",
+        )
+        _, child_manifest_relative = _project_relative_file(
+            str(manifest_path.relative_to(ROOT)) if manifest_path.is_relative_to(ROOT) else str(manifest_path),
+            "dataset_manifest",
+        )
+        if output_path == resume_path:
+            raise TrainingError("dataset transition requires a distinct output checkpoint path")
+        if not output_path.is_relative_to(ROOT):
+            raise TrainingError("dataset transition output_checkpoint must stay under the TERI project")
+        if output_path.exists():
+            raise TrainingError("dataset transition output checkpoint must be a new path")
+        parent_checkpoint_hash = _sha256_file(resume_path)
+        if parent_checkpoint_hash != transition["parent_checkpoint_sha256"]:
+            raise TrainingError("parent checkpoint SHA-256 does not match dataset_transition declaration")
+        parent_manifest_hash = _sha256_file(transition["parent_dataset_manifest"])
+        if parent_manifest_hash != transition["parent_dataset_manifest_sha256"]:
+            raise TrainingError("parent dataset manifest SHA-256 does not match its declared hash")
     if output_path.exists() and resume_path != output_path:
         raise TrainingError(f"output checkpoint already exists; choose a new path or resume into the same file: {output_path}")
     if output_path.exists() and resume_path is None:
@@ -381,13 +517,22 @@ def run_training(config_path: str | Path, resume_override: str | Path | None = N
     history: list[dict[str, Any]] = []
     if resume_path:
         checkpoint = torch.load(resume_path, map_location="cpu", weights_only=True)
-        if not isinstance(checkpoint, dict) or not isinstance(checkpoint.get("model"), dict):
+        if not isinstance(checkpoint, dict):
             raise TrainingError("resume checkpoint must contain a model state mapping")
         checkpoint_manifest_sha = checkpoint.get("dataset_manifest_sha256")
+        if transition is not None:
+            if not isinstance(checkpoint_manifest_sha, str) or checkpoint_manifest_sha.upper() != transition[
+                "parent_dataset_manifest_sha256"
+            ]:
+                raise TrainingError(
+                    "parent checkpoint dataset manifest SHA-256 does not match the declared parent manifest"
+                )
         if checkpoint_manifest_sha is None and not training.get("allow_legacy_resume", False):
             raise TrainingError("legacy checkpoint resume requires training.allow_legacy_resume=true")
-        if checkpoint_manifest_sha is not None and checkpoint_manifest_sha != manifest_sha:
+        if transition is None and checkpoint_manifest_sha is not None and checkpoint_manifest_sha != manifest_sha:
             raise TrainingError("resume checkpoint dataset manifest SHA-256 does not match this run")
+        if not isinstance(checkpoint.get("model"), dict):
+            raise TrainingError("resume checkpoint must contain a model state mapping")
         model.load_state_dict(checkpoint["model"], strict=True)
         if not isinstance(checkpoint.get("opt"), dict):
             raise TrainingError("resume checkpoint must contain optimizer state 'opt'")
@@ -472,6 +617,17 @@ def run_training(config_path: str | Path, resume_override: str | Path | None = N
                     "dimensions": dimensions,
                     "training_configuration": config,
                 }
+                if transition is not None:
+                    checkpoint_payload["dataset_transition"] = {
+                        "parent_checkpoint": parent_checkpoint_relative,
+                        "parent_checkpoint_sha256": transition["parent_checkpoint_sha256"],
+                        "parent_dataset_manifest": transition["parent_dataset_manifest_relative"],
+                        "parent_dataset_manifest_sha256": transition["parent_dataset_manifest_sha256"],
+                        "child_dataset_manifest": child_manifest_relative,
+                        "child_dataset_manifest_sha256": manifest_sha,
+                        "rationale": transition["rationale"],
+                        "evidence_path": transition["evidence_relative"],
+                    }
                 atomic_torch_save(checkpoint_payload, output_path)
     elapsed = time.perf_counter() - started
     return {

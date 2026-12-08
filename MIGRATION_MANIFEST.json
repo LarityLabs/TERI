@@ -7,7 +7,7 @@
   "previous_version": "TERRY v0.0.3",
   "new_version": "TERI v0.0.3 identity migration",
   "original_archive": {
-    "source_path": "D:\\TERI\\TERRY-v003.zip",
+    "source_path": ".\\TERRY-v003.zip",
     "workspace_path": "baseline/TERRY-v003.zip",
     "sha256": "C90DF4A66380398BB4A48D177054446151BEBD7BC9060463103AD6C327AEA6C5",
     "matches_downloads_copy": true

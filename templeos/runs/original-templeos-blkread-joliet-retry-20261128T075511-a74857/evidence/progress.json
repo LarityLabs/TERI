@@ -1,5 +1,5 @@
 {
-  "run": "D:\\TERI\\templeos\\runs\\original-templeos-blkread-joliet-retry-20261128T075511-a74857",
+  "run": ".\\templeos\\runs\\original-templeos-blkread-joliet-retry-20261128T075511-a74857",
   "qemu_pid": 27880,
   "qemu_pid_absent": true,
   "include_command": "#include \"C:/ISOPROBE.HC\"",

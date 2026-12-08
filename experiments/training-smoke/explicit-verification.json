@@ -7,7 +7,7 @@
       "vocab_size": 128
     },
     "parameter_count": 2772,
-    "path": "D:\\TERI\\experiments\\training-smoke\\checkpoint-10.pt",
+    "path": ".\\experiments\\training-smoke\\checkpoint-10.pt",
     "step": 10
   },
   "checks": {

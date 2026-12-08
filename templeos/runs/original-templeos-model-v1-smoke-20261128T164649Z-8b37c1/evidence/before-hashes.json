@@ -2,16 +2,16 @@
   {
     "Algorithm": "SHA256",
     "Hash": "3C68CA395D0B64F779F1FFA330E2685798B17862E3C36AE4E349537FD676B40B",
-    "Path": "D:\\TERI\\templeos\\iso\\TempleOS_v5-03.ISO"
+    "Path": ".\\templeos\\iso\\TempleOS_v5-03.ISO"
   },
   {
     "Algorithm": "SHA256",
     "Hash": "7D9407DB8FEDF1A4518568663DF2C9A49EC01F6133748543D9D1C78B12FA4695",
-    "Path": "D:\\TERI\\templeos\\runs\\original-templeos-blkread-joliet-probe-20261128T074146-e70db2\\helper-fat32.raw"
+    "Path": ".\\templeos\\runs\\original-templeos-blkread-joliet-probe-20261128T074146-e70db2\\helper-fat32.raw"
   },
   {
     "Algorithm": "SHA256",
     "Hash": "0DDA5EE426C0595A4377E7606ACA86CEFD2010C10758E82DB6A4EAF663AFAFBF",
-    "Path": "D:\\TERI\\templeos\\runs\\original-templeos-model-v1-smoke-20261128T164649Z-8b37c1\\helper-fat32-overlay.qcow2"
+    "Path": ".\\templeos\\runs\\original-templeos-model-v1-smoke-20261128T164649Z-8b37c1\\helper-fat32-overlay.qcow2"
   }
 ]

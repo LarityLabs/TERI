@@ -6,7 +6,7 @@
 
 - Repository: https://github.com/cia-foundation/TempleOS
 - Pinned commit: c26482bb6ad3f80106d28504ec5db3c6a360732c
-- Local detached source checkout: [D:\TERI\templeos\research\interactive-compiler-include-audit-20261128T081617-1572df\source](source)
+- Local detached source checkout: [.\templeos\research\interactive-compiler-include-audit-20261128T081617-1572df\source](source)
 - The lines below link to this exact commit, not a moving branch.
 
 ## Findings

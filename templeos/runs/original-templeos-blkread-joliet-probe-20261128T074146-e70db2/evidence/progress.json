@@ -1,5 +1,5 @@
 {
-  "run": "D:\\TERI\\templeos\\runs\\original-templeos-blkread-joliet-probe-20261128T074146-e70db2",
+  "run": ".\\templeos\\runs\\original-templeos-blkread-joliet-probe-20261128T074146-e70db2",
   "host_parse_passed": true,
   "root_extent_2048": 24,
   "root_size_bytes": 122,

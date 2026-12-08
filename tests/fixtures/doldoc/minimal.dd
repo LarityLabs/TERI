@@ -1,0 +1,7 @@
+TERI DolDoc parser fixture
+$FG,7$Title
+$TX+CX,"Centered note"$
+$UL,1$Underlined text$UL,0$
+$ID,2$Indented text
+$LK,"FI::/TERI/Guide.DD",A="Open guide"$
+$SP,"TERI sample graphic",BI=17$

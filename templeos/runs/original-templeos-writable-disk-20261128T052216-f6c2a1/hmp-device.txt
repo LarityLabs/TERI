@@ -1,15 +1,15 @@
 QEMU 11.1.3 monitor - type 'help' for more information
 (qemu) i[K[Din[K[D[Dinf[K[D[D[Dinfo[K[D[D[D[Dinfo [K[D[D[D[D[Dinfo b[K[D[D[D[D[D[Dinfo bl[K[D[D[D[D[D[D[Dinfo blo[K[D[D[D[D[D[D[D[Dinfo bloc[K[D[D[D[D[D[D[D[D[Dinfo block[K
-ide1-cd0 (#block646): json:{"backing": {"driver": "raw", "file": {"driver": "file", "filename": "D:\\TERI\\templeos\\iso\\TempleOS_v5-03.ISO"}}, "driver": "qcow2", "file": {"driver": "file", "filename": "C:\\Users\\goryg\\AppData\\Local\\Temp/vl.59N7Y3"}} (qcow2, read-only)
+ide1-cd0 (#block646): json:{"backing": {"driver": "raw", "file": {"driver": "file", "filename": ".\\templeos\\iso\\TempleOS_v5-03.ISO"}}, "driver": "qcow2", "file": {"driver": "file", "filename": "%USERPROFILE%\\AppData\\Local\\Temp/vl.59N7Y3"}} (qcow2, read-only)
     Attached to:      /machine/unattached/device[5]
     Removable device: not locked, tray closed
     Cache mode:       writeback, ignore flushes
-    Backing file:     D:\TERI\templeos\iso\TempleOS_v5-03.ISO (chain depth: 1)
+    Backing file:     .\templeos\iso\TempleOS_v5-03.ISO (chain depth: 1)
 
-ide0-hd0 (#block1327): json:{"backing": {"driver": "raw", "file": {"driver": "file", "filename": "D:\\TERI\\templeos\\runs\\original-templeos-writable-disk-20261128T052216-f6c2a1\\disposable-128MiB.raw"}}, "driver": "qcow2", "file": {"driver": "file", "filename": "C:\\Users\\gor... (qcow2)
+ide0-hd0 (#block1327): json:{"backing": {"driver": "raw", "file": {"driver": "file", "filename": ".\\templeos\\runs\\original-templeos-writable-disk-20261128T052216-f6c2a1\\disposable-128MiB.raw"}}, "driver": "qcow2", "file": {"driver": "file", "filename": "C:\\Users\\gor... (qcow2)
     Attached to:      /machine/unattached/device[4]
     Cache mode:       writeback, ignore flushes
-    Backing file:     D:\TERI\templeos\runs\original-templeos-writable-disk-20261128T052216-f6c2a1\disposable-128MiB.raw (chain depth: 1)
+    Backing file:     .\templeos\runs\original-templeos-writable-disk-20261128T052216-f6c2a1\disposable-128MiB.raw (chain depth: 1)
 
 floppy0: [not inserted]
     Attached to:      /machine/unattached/device[15]
